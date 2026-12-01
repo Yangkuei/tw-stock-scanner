@@ -1,0 +1,55 @@
+name: 盤後批次
+
+on:
+  schedule:
+    - cron: "10 7 * * 1-5"    # 台北 15:10：收盤行情
+    - cron: "0 9 * * 1-5"     # 台北 17:00：補法人、上櫃等較晚公布的資料後重算
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "指定日期 YYYY-MM-DD（空白＝今天）"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: batch
+  cancel-in-progress: false
+
+jobs:
+  batch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: 執行盤後批次
+        env:
+          RUN_DATE: ${{ inputs.date }}
+        run: |
+          if [ -n "$RUN_DATE" ]; then
+            python -m scanner.batch --date "$RUN_DATE"
+          else
+            python -m scanner.batch
+          fi
+
+      - name: 存回專案
+        if: always()
+        run: |
+          git config user.name "tw-scanner-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data public
+          if git diff --cached --quiet; then
+            echo "沒有新資料"
+          else
+            git commit -m "盤後資料 $(TZ=Asia/Taipei date +%F)"
+            git push
+          fi
