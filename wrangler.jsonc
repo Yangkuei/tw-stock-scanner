@@ -1,0 +1,9 @@
+{
+  // Cloudflare Workers 設定：把 public/ 資料夾當成網站發布
+  // 第 3 段的盤中報價程式之後也會加在這個專案
+  "name": "tw-stock-scanner",
+  "compatibility_date": "2026-06-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
