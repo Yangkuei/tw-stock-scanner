@@ -285,7 +285,7 @@ def analyze_report(ind, names, markets, problems, insti_hist, news):
 
         if severe or len(warnings) >= 2:
             group = "警報"
-        elif len(positives) >= 3 and "RSI 過熱" not in warnings:
+        elif len(positives) >= 3 and "RSI 過熱" not in warnings and r5 >= C.VOL_SHRINK_RATIO:
             group = "優質觀察"
         else:
             group = "待觀察"

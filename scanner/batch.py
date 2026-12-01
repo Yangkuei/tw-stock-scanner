@@ -62,13 +62,31 @@ def save_day(d, rows, tpex_rows, taiex, status):
     status["tpex_missing"] = sorted(miss)
 
 
+_tpex_fails = 0          # 櫃買連續失敗次數；達 3 次就本次執行不再抓櫃買，避免拖到逾時
+
+
+def tpex_ok():
+    return _tpex_fails < 3
+
+
+def get_tpex(d):
+    global _tpex_fails
+    if not tpex_ok():
+        return None
+    rows = fetch.tpex_daily(d)
+    _tpex_fails = 0 if rows else _tpex_fails + 1
+    if not tpex_ok():
+        log.error("櫃買連續 3 天抓不到（可能擋 GitHub 主機），本次跳過上櫃，下次再試")
+    return rows
+
+
 def fetch_day(d, status):
     """抓一天的上市＋上櫃。回傳 True=有資料、False=休市、None=失敗"""
     res = fetch.twse_daily(d)
     if res is None or res is False:
         return res
     rows, taiex = res
-    tpex_rows = fetch.tpex_daily(d)
+    tpex_rows = get_tpex(d)
     if not tpex_rows:
         log.warning("%s 上櫃資料抓不到，先存上市，之後重試", d)
     save_day(d, rows, tpex_rows, taiex, status)
@@ -79,7 +97,7 @@ def fetch_day(d, status):
 def retry_tpex(status, limit=10):
     for ds in list(status.get("tpex_missing", []))[-limit:]:
         d = dt.date.fromisoformat(ds)
-        tpex_rows = fetch.tpex_daily(d)
+        tpex_rows = get_tpex(d)
         if tpex_rows:
             path = DAILY / f"{d:%Y%m%d}.csv"
             df = pd.read_csv(path, dtype={"code": str})
@@ -124,6 +142,8 @@ def ensure_insti(trading_days):
         saved = load_json(path, {"twse": None, "tpex": None})
         changed = False
         for mk, fn in (("twse", fetch.twse_insti), ("tpex", fetch.tpex_insti)):
+            if mk == "tpex" and not tpex_ok():
+                continue
             if not saved.get(mk):
                 saved[mk] = fn(d)
                 changed = changed or bool(saved[mk])
