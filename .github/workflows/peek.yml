@@ -1,0 +1,43 @@
+name: 查看資料格式（除錯用）
+
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "要查看的網址"
+        required: true
+
+jobs:
+  peek:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 抓取並顯示開頭
+        env:
+          URL: ${{ inputs.url }}
+        run: |
+          curl -sS -m 60 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" "$URL" -o out.txt -w "HTTP %{http_code}\n" || true
+          python3 - <<'EOF'
+          import json
+          t = open("out.txt", encoding="utf-8", errors="replace").read()
+          try:
+              js = json.loads(t)
+          except ValueError:
+              print("非 JSON:", t[:1500]); raise SystemExit
+          def show(o, depth=0):
+              if isinstance(o, dict):
+                  for k, v in o.items():
+                      if isinstance(v, list):
+                          print("  " * depth + f"{k}: list[{len(v)}]")
+                          if v and k in ("data", "aaData"):
+                              print("  " * depth + "  first:", json.dumps(v[0], ensure_ascii=False)[:800])
+                          elif v and isinstance(v[0], dict):
+                              show(v[0], depth + 1)
+                          elif v:
+                              print("  " * depth + "  ", json.dumps(v, ensure_ascii=False)[:1200])
+                      elif isinstance(v, dict):
+                          print("  " * depth + f"{k}:"); show(v, depth + 1)
+                      else:
+                          print("  " * depth + f"{k}: {str(v)[:200]}")
+          show(js if isinstance(js, dict) else {"list": js})
+          EOF

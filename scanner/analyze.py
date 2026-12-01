@@ -106,7 +106,8 @@ def insti_streak(insti_hist, code):
 
 def bad_news(news, code):
     return [n["title"] for n in news
-            if n["code"] == code and any(k in n["title"] for k in C.BAD_NEWS_KEYWORDS)]
+            if n["code"] == code and any(k in n["title"] for k in C.BAD_NEWS_KEYWORDS)
+            and not any(x in n["title"] for x in C.BAD_NEWS_EXCLUDE)]
 
 
 # ---------------------------------------------------------------- 盤中候選池
