@@ -210,6 +210,10 @@ def tpex_insti(d):
             i_dealer = _field_index(f, "自營商", "買賣超", exclude=("外資", "自行", "避險"))
             if None not in (i_code, i_for, i_trust):
                 return _insti_rows(t["data"], i_code, i_for, i_trust, i_dealer)
+            # 櫃買欄位名稱只寫「買賣超股數」，看不出是誰 → 依固定位置：
+            # 4 外資(不含自營商)、7 外資自營商、10 外資合計、13 投信、16/19 自營(自行/避險)、22 自營合計、23 三大合計
+            if i_code == 0 and len(f) >= 24 and "合計" in _clean(f[-1]):
+                return _insti_rows(t["data"], 0, 4, 13, 22)
     js = get_json("https://www.tpex.org.tw/web/stock/3insti/daily_trade/3itrade_hedge_result.php",
                   "tpex", params={"l": "zh-tw", "se": "EW", "t": "D", "d": roc(d), "o": "json"})
     if js and js.get("aaData"):
