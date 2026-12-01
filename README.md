@@ -7,7 +7,7 @@
 | 段 | 跑在哪 | 做什麼 | 狀態 |
 |---|---|---|---|
 | 1 盤後批次 | GitHub Actions（平日 15:10、17:00） | 補 130 個交易日歷史、算指標，輸出 `public/data/pool.json`（明天盤中候選池）與 `public/data/report.json`（今日盤後分析） | ✅ 完成 |
-| 2 網頁 | Cloudflare Pages（發布 `public/`） | 盤中掃描畫面＋盤後報告 | 待討論畫面 |
+| 2 網頁 | Cloudflare Pages（發布 `public/`） | 盤後報告（三組分類、昨日驗證、K 線＋前高線）＋候選池列表 | ✅ 完成 |
 | 3 盤中報價中繼 | Cloudflare Worker | 每 3 分鐘用 MIS 抓候選池報價，亮燈推 Telegram | 待做 |
 
 另外現有的 Claude 排程「台股盤後日報」之後改成讀 `report.json` 再補題材、利空、大盤解讀。

@@ -302,6 +302,8 @@ def main():
         "note": "本報告為公開資料的程式篩選結果，非投資建議。",
     }
     save_json(OUT / "report.json", report)
+    bars = analyze.bars_for(ind, {i["code"] for i in items} | {s["code"] for s in pool})
+    (OUT / "bars.json").write_text(json.dumps(bars, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
     save_json(ARCHIVE / f"report_{today:%Y%m%d}.json", {k: report[k] for k in ("date", "items")})
     if not args.offline:
         prune(days)

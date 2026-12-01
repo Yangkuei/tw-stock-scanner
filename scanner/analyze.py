@@ -312,6 +312,19 @@ def analyze_report(ind, names, markets, problems, insti_hist, news):
     return items
 
 
+def bars_for(ind, codes, n=60):
+    """網頁 K 線圖用：最近 n 天 [開, 高, 低, 收, 量] ＋ MA20 ＋ 前高"""
+    dates = ind["close"].index[-n:]
+    out = {"dates": [d.strftime("%m/%d") for d in dates], "stocks": {}}
+    for code in sorted(codes):
+        rows = []
+        for k in ("open", "high", "low", "raw_close", "vol", "ma20"):
+            rows.append([_f(x, 0 if k == "vol" else 2) for x in ind[k][code].iloc[-n:]])
+        out["stocks"][code] = {"o": rows[0], "h": rows[1], "l": rows[2], "c": rows[3], "v": rows[4],
+                               "ma20": rows[5], "high60_prev": _f(ind["high60_prev"][code].iloc[-1])}
+    return out
+
+
 def market_summary(ind, taiex_series):
     t = -1
     close = ind["raw_close"].iloc[t]
