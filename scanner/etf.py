@@ -5,12 +5,15 @@ import math
 from . import analyze, config as C
 
 OVERSEA = ("美國", "美股", "日本", "日經", "中國", "滬深", "上証", "全球", "標普", "S&P", "那斯達克", "NASDAQ",
-           "費城", "歐洲", "印度", "越南", "韓國", "香港", "恒生", "道瓊", "MSCI全球", "新興", "東協", "德國")
-HIGH_DIV = ("高股息", "高息", "股息", "優息", "息收", "收益", "月月", "填息")
-TECH = ("半導體", "科技", "電子", "5G", "AI", "IC", "網通", "晶片", "創新", "電動車", "雲端", "資安", "機器人")
-MARKET = ("台灣50", "臺灣50", "台灣中型100", "臺灣中型100", "TOP50", "市值", "加權", "台灣領袖", "富櫃50",
-          "MSCI台灣", "台灣大", "臺灣大", "公司治理", "ESG")
-CATS = ["市值型", "高股息", "科技主題", "主動式", "海外", "債券", "槓桿反向", "其他"]
+           "費城", "歐洲", "印度", "越南", "韓國", "香港", "恒生", "道瓊", "MSCI全球", "新興", "東協", "德國",
+           "世界", "深証", "深100", "中証", "上證", "A股", "納斯達克", "亞洲")
+HIGH_DIV = ("高股息", "高息", "股息", "股利", "優息", "息收", "收益", "月月", "填息")
+THEME = ("半導體", "科技", "電子", "5G", "AI", "IC", "網通", "晶片", "晶圓", "創新", "電動車", "未來車", "智能車",
+         "雲端", "資安", "機器人", "太空", "衛星", "數位", "數據", "電力", "電池", "儲能", "能源", "元宇宙",
+         "基因", "生技", "醫療", "金融", "REITs", "工業", "綠能")
+MARKET = ("台灣50", "臺灣50", "台50", "中型100", "TOP50", "旗艦50", "市值", "加權", "台灣領袖", "富櫃50",
+          "MSCI台灣", "摩台", "台灣大", "臺灣大", "公司治理", "ESG", "藍籌", "龍頭", "中小", "精彩50", "智慧50", "優選50")
+CATS = ["市值型", "高股息", "產業主題", "主動式", "海外", "債券", "槓桿反向", "其他"]
 
 
 def classify(code, name, info):
@@ -18,7 +21,7 @@ def classify(code, name, info):
     tags = (info or {}).get("tags", [])
     if code[-1] in "LR" or "槓反" in t or "正2" in name or "反1" in name:
         return "槓桿反向"
-    if code.endswith("B") or "債" in t or "債" in name:
+    if code[-1] in "BD" or "債" in t or "債" in name or "非投" in name or "投等" in name:
         return "債券"
     if code.endswith("A") or "主動" in name or "主動" in t:
         return "主動式"
@@ -26,8 +29,8 @@ def classify(code, name, info):
         return "海外"
     if "高股息" in tags or any(k in name for k in HIGH_DIV):
         return "高股息"
-    if any(k in name for k in TECH) or any(k in "".join(tags) for k in ("科技", "半導體")):
-        return "科技主題"
+    if any(k in name for k in THEME) or any(k in "".join(tags) for k in ("科技", "半導體", "產業")):
+        return "產業主題"
     if any(k in name for k in MARKET) or any(k in "".join(tags) for k in ("市值",)):
         return "市值型"
     return "其他"

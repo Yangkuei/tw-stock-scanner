@@ -201,7 +201,7 @@ async function renderETF() {
   }
   const cats = ["全部", ...S.etf.cats];
   $("#main").innerHTML = subHTML() +
-    `<input id="etfq" class="search" type="search" placeholder="搜尋代號或名稱，例如 0056、高股息" value="${esc(S.etfQuery)}" autocomplete="off">
+    `<input id="etfq" class="search" type="search" placeholder="搜尋代號、名稱或分類，例如 0056、高股息" value="${esc(S.etfQuery)}" autocomplete="off">
      <div class="pills">${cats.map((c) => `<button data-cat="${c}" class="${c === S.etfCat ? "on" : ""}">${c}</button>`).join("")}</div>
      <div id="etfBody">${etfBodyHTML()}</div>`;
 }
@@ -288,7 +288,7 @@ function etfDetailHTML(code) {
         h += y.items.map((it) => `<div class="row sub" style="padding:2px 0 2px 48px"><span>除息 ${md(it.ex)}・發放 ${md(it.pay)}</span><span>${num(it.amt, 3)}</span></div>`).join("");
       }
     });
-    h += `<div class="mute" style="margin-top:4px">${new Date().getFullYear()} 年為今年至今合計。</div></div>`;
+    h += `<div class="mute" style="margin-top:4px">${new Date().getFullYear()} 年為今年至今合計。金額為當時公告的每單位配息，股票分割（例如 0050 在 2025 年分割）前的金額沒有調整。</div></div>`;
   }
 
   const R = inf.returns || {};
