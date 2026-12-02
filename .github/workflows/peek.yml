@@ -6,6 +6,9 @@ on:
       url:
         description: "要查看的網址"
         required: true
+      grep:
+        description: "（非 JSON 時）在網頁原始碼裡找這些字，用 | 分隔，例如 api|rwd|json"
+        required: false
 
 jobs:
   peek:
@@ -15,22 +18,38 @@ jobs:
       - name: 抓取並顯示開頭
         env:
           URL: ${{ inputs.url }}
+          GREP: ${{ inputs.grep }}
         run: |
-          curl -sS -m 60 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" "$URL" -o out.txt -w "HTTP %{http_code}\n" || true
+          curl -sS -L -m 60 -A "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0" "$URL" -o out.txt -w "HTTP %{http_code}\n" || true
           python3 - <<'EOF'
-          import json
+          import json, os, re
           t = open("out.txt", encoding="utf-8", errors="replace").read()
+          print("長度", len(t))
           try:
               js = json.loads(t)
           except ValueError:
-              print("非 JSON:", t[:1500]); raise SystemExit
+              g = os.environ.get("GREP", "").strip()
+              if not g:
+                  print("非 JSON:", t[:1500]); raise SystemExit
+              seen = set()
+              for m in re.finditer(g, t):
+                  s = t[max(0, m.start() - 120): m.end() + 160].replace("\n", " ")
+                  key = s[100:200]
+                  if key in seen:
+                      continue
+                  seen.add(key)
+                  print("…", s)
+                  if len(seen) >= 40:
+                      break
+              raise SystemExit
           def show(o, depth=0):
               if isinstance(o, dict):
                   for k, v in o.items():
                       if isinstance(v, list):
                           print("  " * depth + f"{k}: list[{len(v)}]")
                           if v and k in ("data", "aaData"):
-                              print("  " * depth + "  first:", json.dumps(v[0], ensure_ascii=False)[:800])
+                              for row in v[:3]:
+                                  print("  " * depth + "  row:", json.dumps(row, ensure_ascii=False)[:600])
                           elif v and isinstance(v[0], dict):
                               show(v[0], depth + 1)
                           elif v:
