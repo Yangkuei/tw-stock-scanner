@@ -16,12 +16,13 @@ from zoneinfo import ZoneInfo
 
 import pandas as pd
 
-from . import analyze, config as C, fetch
+from . import analyze, config as C, etf, fetch
 
 TPE = ZoneInfo("Asia/Taipei")
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 DAILY = DATA / "daily"
+ETF_DAILY = DATA / "etf_daily"
 INSTI = DATA / "insti"
 OUT = ROOT / "public" / "data"
 ARCHIVE = OUT / "archive"
@@ -47,10 +48,27 @@ def stored_dates(folder):
     return sorted(dt.datetime.strptime(p.stem, "%Y%m%d").date() for p in folder.glob("*.csv"))
 
 
+COLS = ["code", "name", "market", "open", "high", "low", "close", "vol", "value"]
+
+
+def split_kind(rows):
+    df = pd.DataFrame(rows)
+    if "kind" not in df:
+        df["kind"] = "stock"
+    return df[df.kind == "stock"][COLS], df[df.kind == "etf"][COLS]
+
+
+def save_etf_day(d, rows):
+    ETF_DAILY.mkdir(parents=True, exist_ok=True)
+    split_kind(rows)[1].to_csv(ETF_DAILY / f"{d:%Y%m%d}.csv", index=False)
+
+
 def save_day(d, rows, tpex_rows, taiex, status):
-    df = pd.DataFrame(rows + (tpex_rows or []))
+    all_rows = rows + (tpex_rows or [])
+    stocks, _ = split_kind(all_rows)
     DAILY.mkdir(parents=True, exist_ok=True)
-    df.to_csv(DAILY / f"{d:%Y%m%d}.csv", index=False)
+    stocks.to_csv(DAILY / f"{d:%Y%m%d}.csv", index=False)
+    save_etf_day(d, all_rows)
     mk = status.setdefault("taiex", {})
     if taiex:
         mk[d.isoformat()] = taiex
@@ -101,8 +119,12 @@ def retry_tpex(status, limit=10):
         if tpex_rows:
             path = DAILY / f"{d:%Y%m%d}.csv"
             df = pd.read_csv(path, dtype={"code": str})
-            df = pd.concat([df[df.market != "上櫃"], pd.DataFrame(tpex_rows)])
-            df.to_csv(path, index=False)
+            tp_stock, tp_etf = split_kind(tpex_rows)
+            pd.concat([df[df.market != "上櫃"], tp_stock]).to_csv(path, index=False)
+            epath = ETF_DAILY / f"{d:%Y%m%d}.csv"
+            if epath.exists():
+                edf = pd.read_csv(epath, dtype={"code": str})
+                pd.concat([edf[edf.market != "上櫃"], tp_etf]).to_csv(epath, index=False)
             status["tpex_missing"].remove(ds)
             log.info("%s 上櫃補抓成功", d)
 
@@ -141,6 +163,9 @@ def ensure_insti(trading_days):
         path = INSTI / f"{d:%Y%m%d}.json"
         saved = load_json(path, {"twse": None, "tpex": None})
         changed = False
+        if saved.get("v") != 2:             # v2 起含 ETF 法人資料，舊檔重抓一次
+            saved = {"v": 2, "twse": None, "tpex": None}
+            changed = True
         for mk, fn in (("twse", fetch.twse_insti), ("tpex", fetch.tpex_insti)):
             if mk == "tpex" and not tpex_ok():
                 continue
@@ -167,6 +192,9 @@ def prune(trading_days):
     for p in DAILY.glob("*.csv"):
         if dt.datetime.strptime(p.stem, "%Y%m%d").date() not in keep:
             p.unlink()
+    for p in ETF_DAILY.glob("*.csv"):
+        if dt.datetime.strptime(p.stem, "%Y%m%d").date() not in keep:
+            p.unlink()
     keep_i = set(sorted(trading_days)[-C.INSTI_DAYS - 2:])
     for p in INSTI.glob("*.json"):
         if dt.datetime.strptime(p.stem, "%Y%m%d").date() not in keep_i:
@@ -174,6 +202,94 @@ def prune(trading_days):
     arch = sorted(ARCHIVE.glob("report_*.json"))
     for p in arch[:-30]:
         p.unlink()
+
+
+# ---------------------------------------------------------------- ETF
+def backfill_etf(days):
+    """股票歷史已有、但 ETF 歷史還沒有的日子，重抓一次全市場只存 ETF"""
+    have = set(stored_dates(ETF_DAILY))
+    fails = 0
+    for d in sorted(days, reverse=True)[: C.HISTORY_DAYS]:
+        if d in have:
+            continue
+        res = fetch.twse_daily(d)
+        if not res:
+            fails += 1
+            if fails >= 5:
+                log.error("ETF 回補連續失敗，先停止，下次再繼續")
+                break
+            continue
+        fails = 0
+        rows, _ = res
+        save_etf_day(d, rows + (get_tpex(d) or []))
+        log.info("%s ETF 歷史補齊", d)
+
+
+def refresh_etf_meta(today, etf_today):
+    """配息：每週重抓一次；基本資料：每次最多更新 N 檔（缺的、成交值大的優先）"""
+    div = load_json(DATA / "etf_div.json", {})
+    fetched = div.get("fetched")
+    if not fetched or (today - dt.date.fromisoformat(fetched)).days >= C.ETF_DIV_REFRESH_DAYS:
+        rows = fetch.etf_dividends(dt.date.fromisoformat(C.ETF_DIV_START), today + dt.timedelta(days=180))
+        if rows:
+            div = {"fetched": today.isoformat(), "rows": rows}
+            save_json(DATA / "etf_div.json", div)
+            log.info("ETF 配息資料更新：%d 檔", len(rows))
+        else:
+            log.warning("ETF 配息資料抓不到，沿用舊資料")
+
+    info = load_json(DATA / "etf_info.json", {})
+    order = etf_today.sort_values("value", ascending=False)
+    todo = []
+    for _, r in order.iterrows():
+        if r.market != "上市":
+            continue                    # e添富 只有上市 ETF
+        old = info.get(r.code)
+        if old is None:
+            todo.append((0, r.code))
+        elif (today - dt.date.fromisoformat(old.get("fetched", "2000-01-01"))).days >= C.ETF_INFO_REFRESH_DAYS:
+            todo.append((1, r.code))
+    todo.sort(key=lambda x: x[0])
+    n = 0
+    for _, code in todo[: C.ETF_INFO_PER_RUN]:
+        got = fetch.etf_info(code)
+        if got:
+            got["fetched"] = today.isoformat()
+            info[code] = got
+            n += 1
+        else:
+            info.setdefault(code, {})["fetched"] = today.isoformat()   # 抓不到也記一下，避免每次重試
+    if todo:
+        save_json(DATA / "etf_info.json", info)
+        log.info("e添富 基本資料更新 %d/%d 檔（尚待更新 %d 檔）", n, min(len(todo), C.ETF_INFO_PER_RUN),
+                 max(0, len(todo) - C.ETF_INFO_PER_RUN))
+    return info, div.get("rows", {})
+
+
+def run_etf(days, today, insti_hist, offline):
+    edays = [d for d in stored_dates(ETF_DAILY) if d <= today]
+    if len(edays) < C.HIGH_LOOKBACK + 2:
+        log.warning("ETF 歷史只有 %d 天，先不產生 ETF 專區", len(edays))
+        return
+    frames = []
+    for d in edays[-C.HISTORY_DAYS:]:
+        df = pd.read_csv(ETF_DAILY / f"{d:%Y%m%d}.csv", dtype={"code": str})
+        df["date"] = pd.Timestamp(d)
+        frames.append(df)
+    daily = pd.concat(frames, ignore_index=True)
+    today_df = daily[daily.date == pd.Timestamp(edays[-1])]
+    if offline:
+        info = load_json(DATA / "etf_info.json", {})
+        div = load_json(DATA / "etf_div.json", {}).get("rows", {})
+    else:
+        info, div = refresh_etf_meta(today, today_df)
+    ind = analyze.build_panel(daily)
+    etf_json, detail, codes = etf.build(ind, today_df, info, div, insti_hist, edays[-1])
+    save_json(OUT / "etf.json", etf_json)
+    (OUT / "etf_detail.json").write_text(json.dumps(detail, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    bars = analyze.bars_for(ind, set(codes))
+    (OUT / "etf_bars.json").write_text(json.dumps(bars, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    log.info("ETF 專區：%d 檔，接近前高 %d 檔", len(codes), len(etf_json["near"]))
 
 
 # ---------------------------------------------------------------- 驗證昨天的分類
@@ -304,6 +420,14 @@ def main():
     save_json(OUT / "report.json", report)
     bars = analyze.bars_for(ind, {i["code"] for i in items} | {s["code"] for s in pool})
     (OUT / "bars.json").write_text(json.dumps(bars, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    if not args.offline:
+        backfill_etf(days)
+    try:
+        run_etf(days, today, insti_hist, args.offline)
+    except Exception:
+        log.exception("ETF 專區產生失敗（不影響個股報告）")
+        run_info["warnings"].append("ETF 專區今日更新失敗")
+        save_json(OUT / "report.json", report)
     save_json(ARCHIVE / f"report_{today:%Y%m%d}.json", {k: report[k] for k in ("date", "items")})
     if not args.offline:
         prune(days)

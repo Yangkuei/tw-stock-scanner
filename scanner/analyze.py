@@ -158,18 +158,21 @@ def make_pool(ind, names, markets, problems, insti_hist, news):
 
 
 # ---------------------------------------------------------------- 盤後分析
-def analyze_report(ind, names, markets, problems, insti_hist, news):
+def analyze_report(ind, names, markets, problems, insti_hist, news, min_vol=None, is_etf=False, codes=None):
+    min_vol = C.MIN_AVG_VOL if min_vol is None else min_vol
     t = len(ind["close"]) - 1
     dates = ind["close"].index
     items = []
     today_insti = insti_hist[0] if insti_hist else {}
     for code in ind["close"].columns:
+        if codes is not None and code not in codes:
+            continue
         c = ind["raw_close"][code].iloc[t]
         hp = ind["high60_prev"][code].iloc[t]
         if np.isnan(c) or np.isnan(hp) or c < hp * (1 - C.REPORT_MAX_DIST):
             continue
         vol5p = ind["vol5_prev"][code].iloc[t]
-        if np.isnan(vol5p) or vol5p < C.MIN_AVG_VOL:
+        if np.isnan(vol5p) or vol5p < min_vol:
             continue
         o, h, l = (ind[k][code].iloc[t] for k in ("open", "high", "low"))
         v = ind["vol"][code].iloc[t]
@@ -244,7 +247,7 @@ def analyze_report(ind, names, markets, problems, insti_hist, news):
         ma20 = ind["ma20"][code].iloc[t]
         ma60 = ind["ma60"][code].iloc[t]
         news_bad = bad_news(news, code)
-        hot = c >= C.HOT_PRICE and ind["ret20"][code].iloc[t] >= C.HOT_RET20
+        hot = not is_etf and c >= C.HOT_PRICE and ind["ret20"][code].iloc[t] >= C.HOT_RET20
         locked = c >= limit_up(prev) and c == h
 
         positives, warnings, severe = [], [], []

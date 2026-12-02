@@ -20,7 +20,16 @@ SESSION.headers.update({
 MIN_GAP = {"twse": 3.5, "tpex": 2.5, "openapi": 1.0}
 _last_call = {}
 
-STOCK_CODE = re.compile(r"^[1-9]\d{3}$")   # 只要 4 碼普通股，排除 ETF、權證、特別股
+STOCK_CODE = re.compile(r"^[1-9]\d{3}$")   # 4 碼普通股（排除權證、特別股）
+ETF_CODE = re.compile(r"^00\d{2,4}[A-Z]?$")  # ETF：0050、00631L、00679B、00981A、009816
+
+
+def kind_of(code):
+    if STOCK_CODE.match(code):
+        return "stock"
+    if ETF_CODE.match(code):
+        return "etf"
+    return None
 
 
 def get_json(url, host, params=None, tries=3, referer=None):
@@ -100,10 +109,11 @@ def twse_daily(d):
     rows = []
     for r in qt["data"]:
         code = str(r[ix["證券代號"]]).strip()
-        if not STOCK_CODE.match(code):
+        kind = kind_of(code)
+        if not kind:
             continue
         rows.append({
-            "code": code, "name": str(r[ix["證券名稱"]]).strip(), "market": "上市",
+            "code": code, "name": str(r[ix["證券名稱"]]).strip(), "market": "上市", "kind": kind,
             "open": num(r[ix["開盤價"]]), "high": num(r[ix["最高價"]]),
             "low": num(r[ix["最低價"]]), "close": num(r[ix["收盤價"]]),
             "vol": num(r[ix["成交股數"]]) / 1000, "value": num(r[ix["成交金額"]]),
@@ -169,10 +179,11 @@ def _tpex_rows(data, i_code, i_close, ix):
     rows = []
     for r in data:
         code = str(r[i_code]).strip()
-        if not STOCK_CODE.match(code):
+        kind = kind_of(code)
+        if not kind:
             continue
         rows.append({
-            "code": code, "name": str(r[ix["name"]]).strip(), "market": "上櫃",
+            "code": code, "name": str(r[ix["name"]]).strip(), "market": "上櫃", "kind": kind,
             "open": num(r[ix["open"]]), "high": num(r[ix["high"]]), "low": num(r[ix["low"]]),
             "close": num(r[i_close]), "vol": num(r[ix["vol"]]) / 1000, "value": num(r[ix["value"]]),
         })
@@ -225,7 +236,7 @@ def _insti_rows(data, i_code, i_for, i_trust, i_dealer):
     out = {}
     for r in data:
         code = str(r[i_code]).strip()
-        if not STOCK_CODE.match(code):
+        if not kind_of(code):
             continue
         out[code] = {
             "foreign": round(num(r[i_for]) / 1000),
@@ -291,3 +302,82 @@ def material_news():
             if STOCK_CODE.match(code):
                 out.append({"code": code, "date": date, "title": str(title).strip()})
     return out, failed
+
+
+# ---------------------------------------------------------------- ETF：配息、基本資料
+def roc_date(s):
+    """'115年10月22日' → '2026-10-22'"""
+    m = re.match(r"(\d+)年(\d+)月(\d+)日", str(s or ""))
+    if not m:
+        return None
+    return f"{int(m.group(1)) + 1911:04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}"
+
+
+def etf_dividends(start, end):
+    """證交所 ETF 收益分配 → {code: [[除息日, 發放日, 金額或None], ...]}；失敗回傳 None"""
+    js = get_json("https://www.twse.com.tw/rwd/zh/ETF/etfDiv", "twse",
+                  params={"stkNo": "", "startDate": start.strftime("%Y%m%d"),
+                          "endDate": end.strftime("%Y%m%d"), "response": "json"})
+    if not js or not isinstance(js.get("data"), list):
+        return None
+    f = js.get("fields") or []
+    i_ex = _field_index(f, "除息交易日")
+    i_pay = _field_index(f, "發放日")
+    i_amt = _field_index(f, "分配金額")
+    if None in (i_ex, i_pay, i_amt):
+        i_ex, i_pay, i_amt = 2, 4, 5
+    out = {}
+    for r in js["data"]:
+        code = str(r[0]).strip()
+        if not ETF_CODE.match(code):
+            continue
+        amt = num(r[i_amt])
+        out.setdefault(code, []).append([roc_date(r[i_ex]), roc_date(r[i_pay]),
+                                         None if math.isnan(amt) else amt])
+    for v in out.values():
+        v.sort(key=lambda x: x[0] or "", reverse=True)
+    return out
+
+
+def _html_text(s):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", "", s)).strip()
+
+
+def etf_info(code):
+    """證交所 e添富 個別 ETF 頁面的基本資料；抓不到回傳 None"""
+    url = f"https://www.twse.com.tw/zh/ETFortune/etfInfo/{code}"
+    for attempt in range(2):
+        wait = _last_call.get("twse", 0) + MIN_GAP["twse"] - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        try:
+            r = SESSION.get(url, timeout=30, headers={"Accept": "text/html"})
+            _last_call["twse"] = time.time()
+            if r.status_code == 200 and "stkNo" in r.text:
+                return _parse_etf_info(r.text)
+        except requests.RequestException as e:
+            _last_call["twse"] = time.time()
+            log.warning("e添富 %s 連線失敗: %s", code, e)
+        time.sleep(5)
+    return None
+
+
+def _parse_etf_info(html):
+    info = {}
+    for label, val in re.findall(r"<p>\s*([^<]{2,16}?)\s*</p>\s*<p>\s*<b>\s*([^<]+?)\s*</b>", html):
+        info[label] = val
+    for label, val in re.findall(r"<p>\s*([^<]{2,16}?)\s*</p>\s*<span>\s*([\d.,]+)\s*</span>", html):
+        info[label] = num(val)
+    m = re.search(r"主題/因子[：:]?\s*</div>(.*?)</div>", html, re.S)
+    info["tags"] = [_html_text(t) for t in re.findall(r"<a[^>]*>(.*?)</a>", m.group(1))] if m else []
+    m = re.search(r"<th>一日</th>(.*?)</thead>\s*<tbody>\s*<tr>(.*?)</tr>", html, re.S)
+    if m:
+        heads = ["一日"] + [_html_text(h) for h in re.findall(r"<th>(.*?)</th>", m.group(1))]
+        vals = [_html_text(v) for v in re.findall(r"<td[^>]*>(.*?)</td>", m.group(2))]
+        info["returns"] = {h: v for h, v in zip(heads, vals)}
+    keep = {"證券類別": "type", "發行公司": "issuer", "基金經理人": "manager", "標的指數": "index",
+            "資產規模(億元)": "aum", "受益人次(萬人)": "holders"}
+    out = {v: info[k] for k, v in keep.items() if k in info}
+    out["tags"] = info.get("tags", [])
+    out["returns"] = info.get("returns", {})
+    return out if len(out) > 2 else None

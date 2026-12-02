@@ -43,3 +43,11 @@ BAD_NEWS_EXCLUDE = ["註銷", "庫藏股", "限制員工權利", "員工認股",
 PLATFORM_DAYS = 15          # 平台整理：近 15 日（不含今日）高低振幅
 PLATFORM_RANGE = 0.10       #           <= 10%
 LONG_RED_CHG = 0.04         # 長紅：漲幅 >= 4% 且實體 >= 60% 振幅
+
+# ---- ETF 專區 ----
+ETF_MIN_AVG_VOL = 1000      # 接近前高分析：5 日均量 >= 1000 張
+ETF_EXCLUDE_NEAR = ("槓桿反向", "債券")   # 這兩類只列成交值排行，不做前高分析
+ETF_INFO_PER_RUN = 60       # 每次更新最多抓幾檔 e添富 基本資料（約一週輪完）
+ETF_INFO_REFRESH_DAYS = 7
+ETF_DIV_REFRESH_DAYS = 7    # 配息資料每週重抓
+ETF_DIV_START = "2020-01-01"

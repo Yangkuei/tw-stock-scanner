@@ -43,6 +43,16 @@ canvas{width:100%;height:230px;display:block}
 .lrow{display:flex;justify-content:space-between;gap:8px;padding:9px 2px;border-bottom:1px solid var(--line);cursor:pointer}
 .empty{text-align:center;color:var(--sub);padding:28px 0}
 footer{color:var(--mute);font-size:12px;text-align:center;margin-top:18px}
+.pills{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px}
+.pills button{font:inherit;font-size:13px;padding:4px 12px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--sub);cursor:pointer}
+.pills button.on{background:var(--accent);color:var(--on-accent);border-color:transparent}
+.search{width:100%;font:inherit;font-size:15px;padding:10px 12px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--text);margin-bottom:10px;outline:none}
+.lbl{font-size:13px;color:var(--sub);margin:12px 2px 6px}
+.ybar{display:flex;align-items:center;gap:8px;padding:5px 0;cursor:pointer}
+.ybar i{display:block;height:10px;border-radius:3px;background:var(--up);opacity:.55}
+.ybar span{white-space:nowrap}
+.back{font:inherit;font-size:14px;border:none;background:none;color:var(--sub);padding:4px 0 10px;cursor:pointer}
+.etfpick{cursor:pointer}
 </style>
 </head>
 <body>
@@ -57,8 +67,9 @@ footer{color:var(--mute);font-size:12px;text-align:center;margin-top:18px}
 </div>
 <script>
 const GROUPS = ["優質觀察", "警報", "待觀察"];
-const S = { tab: "post", group: null, open: null, report: null, pool: null, bars: null };
-try { S.tab = localStorage.getItem("tab") || "post"; } catch (e) {}
+const S = { tab: "post", sub: "stock", group: null, open: null, report: null, pool: null, bars: null,
+  etf: null, etfDetail: null, etfBars: null, etfCat: "全部", etfQuery: "", etfOpen: null, yearOpen: null };
+try { S.tab = localStorage.getItem("tab") || "post"; S.sub = localStorage.getItem("sub") || "stock"; } catch (e) {}
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
@@ -96,7 +107,8 @@ function setTab(t) {
 
 function render() {
   document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === S.tab));
-  $("#main").innerHTML = S.tab === "post" ? postHTML() : intraHTML();
+  if (S.tab === "post" && S.sub === "etf") return renderETF();
+  $("#main").innerHTML = S.tab === "post" ? subHTML() + postHTML() : intraHTML();
   if (S.open) drawChart(S.open, openLevel());
 }
 
@@ -162,6 +174,150 @@ function stockCard(i) {
   return h + `</div>`;
 }
 
+
+/* ---------------- 盤後：個股 / ETF 切換 ---------------- */
+function subHTML() {
+  return `<div class="seg" style="margin-top:0">
+    <button data-sub="stock" class="${S.sub === "stock" ? "on" : ""}">個股</button>
+    <button data-sub="etf" class="${S.sub === "etf" ? "on" : ""}">ETF</button></div>`;
+}
+
+async function renderETF() {
+  document.querySelectorAll("#tabs button").forEach((b) => b.classList.toggle("on", b.dataset.tab === S.tab));
+  if (!S.etf) {
+    $("#main").innerHTML = subHTML() + `<div class="empty">ETF 資料載入中…</div>`;
+    try {
+      [S.etf, S.etfDetail] = await Promise.all([getJSON("data/etf.json"), getJSON("data/etf_detail.json")]);
+    } catch (e) {
+      $("#main").innerHTML = subHTML() + `<div class="empty">ETF 專區資料還沒產生，等下一次盤後更新後再看。</div>`;
+      return;
+    }
+    if (!(S.tab === "post" && S.sub === "etf")) return;
+  }
+  if (S.etfOpen) {
+    $("#main").innerHTML = subHTML() + etfDetailHTML(S.etfOpen);
+    drawChart(S.etfOpen, null, "etf");
+    return;
+  }
+  const cats = ["全部", ...S.etf.cats];
+  $("#main").innerHTML = subHTML() +
+    `<input id="etfq" class="search" type="search" placeholder="搜尋代號或名稱，例如 0056、高股息" value="${esc(S.etfQuery)}" autocomplete="off">
+     <div class="pills">${cats.map((c) => `<button data-cat="${c}" class="${c === S.etfCat ? "on" : ""}">${c}</button>`).join("")}</div>
+     <div id="etfBody">${etfBodyHTML()}</div>`;
+}
+
+const byCat = (x) => S.etfCat === "全部" || x.cat === S.etfCat;
+
+function etfBodyHTML() {
+  const E = S.etf;
+  const q = S.etfQuery.toUpperCase();
+  if (q) {
+    const hits = E.list.filter((x) => x.code.includes(q) || x.name.toUpperCase().includes(q) || x.cat.includes(S.etfQuery)).slice(0, 30);
+    if (!hits.length) return `<div class="empty">找不到「${esc(S.etfQuery)}」。</div>`;
+    return `<div class="lbl">搜尋結果 ${hits.length} 檔</div>` + listHTML(hits, false);
+  }
+  let h = "";
+  if (S.etfCat === "槓桿反向" || S.etfCat === "債券") {
+    h += `<div class="mute" style="margin:0 2px 6px">「${S.etfCat}」不做前高分析，只列成交值排行。</div>`;
+  } else {
+    const near = E.near.filter(byCat);
+    h += `<div class="lbl">接近前高的 ETF（距 60 日前高 5% 內・5 日均量 ≥ ${int(E.min_vol)} 張）</div>`;
+    h += near.length ? near.map(etfCardHTML).join("") : `<div class="card sub">今天沒有符合條件的 ETF。</div>`;
+  }
+  const top = E.list.filter(byCat).slice(0, 10);
+  h += `<div class="lbl">今日成交值前 ${top.length}</div>` + listHTML(top, true);
+  return h + `<div class="mute" style="margin:8px 2px">${esc(E.note)}</div>`;
+}
+
+function listHTML(rows, rank) {
+  return `<div class="card" style="padding:2px 12px">` + rows.map((x, i) =>
+    `<div class="lrow" data-etf="${x.code}"><div><span class="name">${rank ? i + 1 + ". " : ""}${x.code} ${esc(x.name)}</span>
+      <div class="mute">${esc(x.cat)}・成交值 ${num(x.value, 1)} 億</div></div>
+      <div style="text-align:right;white-space:nowrap"><div class="price">${num(x.close)}</div><div class="${cls(x.chg)}">${sign(x.chg)}%</div></div></div>`
+  ).join("") + `</div>`;
+}
+
+function etfCardHTML(i) {
+  const chips = i.positives.map((t) => `<span class="chip g">${esc(t)}</span>`).join("") +
+    i.warnings.map((t) => `<span class="chip w">${esc(t)}</span>`).join("");
+  return `<div class="card etfpick" data-etf="${i.code}">
+    <div class="row"><span><span class="name">${i.code} ${esc(i.name)}</span><span class="state">${esc(i.state)}</span></span>
+    <span class="price ${cls(i.chg)}">${num(i.close)} ${sign(i.chg)}%</span></div>
+    <div class="row sub"><span>${esc(i.cat)}・${i.dist <= 0 ? "已突破 " + num(-i.dist) : "距前高 " + num(i.dist)}%</span><span>量比 ${num(i.vol_r5, 1)}</span></div>
+    <div class="row sub"><span>外資 ${net(i.foreign)}・投信 ${net(i.trust)}</span><span>${esc(i.group)}</span></div>${chips}</div>`;
+}
+
+const md = (d) => (d ? d.slice(5).replace("-", "/") : "—");
+const ymd = (d) => (d ? d.replace(/-/g, "/") : "—");
+
+function etfDetailHTML(code) {
+  const x = S.etf.list.find((r) => r.code === code) || { code, name: "", cat: "" };
+  const d = S.etfDetail[code] || {};
+  const inf = d.info || {}, dv = d.div;
+  const an = S.etf.near.find((r) => r.code === code);
+  let h = `<button class="back" data-back>‹ 返回 ETF 列表</button>
+    <div class="card"><div class="row"><span class="name" style="font-size:17px">${code} ${esc(x.name)}</span>
+      <span class="price ${cls(x.chg)}">${num(x.close)} ${sign(x.chg)}%</span></div>
+    <div class="sub">${[x.cat, dv && dv.freq, inf.aum != null ? "規模 " + num(inf.aum, 0) + " 億" : null,
+      inf.holders != null ? "受益人 " + num(inf.holders, 1) + " 萬" : null].filter(Boolean).map(esc).join("・")}</div></div>`;
+
+  h += `<div class="card"><div class="name" style="margin-bottom:4px">配息</div>`;
+  if (!dv) {
+    h += `<div class="sub">${x.market === "上櫃" ? "上櫃 ETF 目前沒有配息資料來源。" : "查無配息紀錄（可能是不配息的 ETF）。"}</div>`;
+  } else {
+    const L = dv.last;
+    h += `<div class="kv">
+      <div><span>最近一次</span><span>${L ? num(L.amt, 3) + " 元" : "—"}</span></div>
+      <div><span>除息日</span><span>${L ? ymd(L.ex) : "—"}</span></div>
+      <div><span>發放日</span><span>${L ? ymd(L.pay) : "—"}</span></div>
+      <div><span>近 12 月合計</span><span>${num(dv.ttm, 3)} 元</span></div>
+      <div><span>近 12 月殖利率</span><span>${dv.yield_ttm != null ? num(dv.yield_ttm) + "%" : "—"}</span></div>
+      <div><span>近 12 月次數</span><span>${dv.ttm_count} 次</span></div></div>`;
+    if (dv.next) h += `<div class="sub" style="margin-top:6px">下次除息：${ymd(dv.next.ex)}，發放 ${ymd(dv.next.pay)}，${dv.next.amt != null ? "每單位 " + num(dv.next.amt, 3) + " 元" : "金額尚未公告"}</div>`;
+    else if (dv.next_est_month) h += `<div class="sub" style="margin-top:6px">下次除息：約 ${dv.next_est_month.replace("-", " 年 ")} 月（依過去間隔推估，未公告）</div>`;
+  }
+  h += `</div>`;
+
+  if (dv && dv.years.length) {
+    const max = Math.max(...dv.years.map((y) => y.total), 0.0001);
+    h += `<div class="card"><div class="row"><span class="name">歷年配息</span><span class="mute">點年份看每次明細</span></div>`;
+    dv.years.forEach((y) => {
+      h += `<div class="ybar" data-year="${y.year}"><span class="mute" style="width:40px">${y.year}</span>
+        <i style="width:${Math.max(4, (y.total / max) * 42)}%"></i><span>${num(y.total, 3)} 元</span><span class="mute">（${y.items.length} 次）</span></div>`;
+      if (S.yearOpen === y.year) {
+        h += y.items.map((it) => `<div class="row sub" style="padding:2px 0 2px 48px"><span>除息 ${md(it.ex)}・發放 ${md(it.pay)}</span><span>${num(it.amt, 3)}</span></div>`).join("");
+      }
+    });
+    h += `<div class="mute" style="margin-top:4px">${new Date().getFullYear()} 年為今年至今合計。</div></div>`;
+  }
+
+  const R = inf.returns || {};
+  const rk = ["一個月", "三個月", "六個月", "一年", "三年", "五年"].filter((k) => R[k]);
+  if (rk.length) {
+    h += `<div class="card"><div class="name" style="margin-bottom:4px">報酬率</div><div class="kv">` +
+      rk.map((k) => { const v = parseFloat(R[k]); return `<div><span>${k}</span><span class="${cls(v)}">${esc(R[k])}</span></div>`; }).join("") +
+      `</div></div>`;
+  }
+
+  h += `<div class="card"><div class="name" style="margin-bottom:6px">走勢（60 日）</div><canvas id="chart"></canvas>`;
+  if (an) {
+    h += `<div class="kv">
+      <div><span>前高</span><span>${num(an.high60_prev)}</span></div><div><span>距前高</span><span>${an.dist <= 0 ? "已突破 " + num(-an.dist) : num(an.dist)}%</span></div>
+      <div><span>量比 5 日</span><span>${num(an.vol_r5)}</span></div><div><span>RSI</span><span>${num(an.rsi6, 0)}/${num(an.rsi12, 0)}</span></div>
+      <div><span>外資</span><span>${net(an.foreign)}</span></div><div><span>投信</span><span>${net(an.trust)}</span></div></div>`;
+  } else {
+    h += `<div class="kv"><div><span>成交量</span><span>${int(x.vol)} 張</span></div><div><span>5 日均量</span><span>${int(x.vol5)} 張</span></div></div>`;
+  }
+  h += `</div>`;
+
+  const rows = [["證券類別", inf.type], ["標的指數", inf.index], ["發行公司", inf.issuer], ["基金經理人", inf.manager],
+    ["主題", (inf.tags || []).join("、")], ["市場", x.market]].filter((r) => r[1]);
+  h += `<div class="card"><div class="name" style="margin-bottom:4px">基本資料</div>` +
+    rows.map((r) => `<div class="row sub" style="padding:2px 0"><span>${r[0]}</span><span style="text-align:right">${esc(r[1])}</span></div>`).join("") +
+    `<div class="mute" style="margin-top:4px">${d.info_date ? "基本資料更新：" + ymd(d.info_date) + "・" : ""}來源：證交所 e添富、ETF 收益分配公告</div></div>`;
+  return h;
+}
+
 /* ---------------- 盤中掃描 ---------------- */
 function intraHTML() {
   const P = S.pool;
@@ -190,14 +346,15 @@ function openLevel() {
   return (S.report.items.find((i) => i.code === S.open) || {}).high60_prev;
 }
 
-async function drawChart(code, level) {
+async function drawChart(code, level, which = "stock") {
   const cv = document.getElementById("chart");
   if (!cv) return;
-  if (!S.bars) {
-    try { S.bars = await getJSON("data/bars.json"); } catch (e) { return; }
-    if (S.open !== code) return;
+  const key = which === "etf" ? "etfBars" : "bars";
+  if (!S[key]) {
+    try { S[key] = await getJSON(which === "etf" ? "data/etf_bars.json" : "data/bars.json"); } catch (e) { return; }
+    if ((which === "etf" ? S.etfOpen : S.open) !== code) return;
   }
-  const b = S.bars.stocks[code];
+  const B = S[key], b = B.stocks[code];
   if (!b) return;
   const css = getComputedStyle(document.documentElement);
   const C = (n) => css.getPropertyValue(n).trim();
@@ -238,8 +395,8 @@ async function drawChart(code, level) {
   g.fillStyle = C("--sub");
   if (Math.abs(y(hi - pad) - ly) > 13) g.fillText(num(hi - pad), W - padR + 4, y(hi - pad));
   if (Math.abs(y(lo + pad) - ly) > 13) g.fillText(num(lo + pad), W - padR + 4, y(lo + pad));
-  g.fillText(S.bars.dates[0], 0, H - 8);
-  g.textAlign = "right"; g.fillText(S.bars.dates[n - 1], W - padR, H - 8);
+  g.fillText(B.dates[0], 0, H - 8);
+  g.textAlign = "right"; g.fillText(B.dates[n - 1], W - padR, H - 8);
   g.textAlign = "left"; g.fillStyle = C("--hi"); g.fillText("--- 前高", 2, 8);
   g.fillStyle = C("--ma"); g.fillText("— 月線", 52, 8);
 }
@@ -248,12 +405,29 @@ async function drawChart(code, level) {
 document.addEventListener("click", (e) => {
   const tab = e.target.closest("[data-tab]");
   if (tab) return setTab(tab.dataset.tab);
+  const sub = e.target.closest("[data-sub]");
+  if (sub) { S.sub = sub.dataset.sub; S.open = null; try { localStorage.setItem("sub", S.sub); } catch (er) {} return render(); }
+  const cat = e.target.closest("[data-cat]");
+  if (cat) { S.etfCat = cat.dataset.cat; return renderETF(); }
+  const pick = e.target.closest("[data-etf]");
+  if (pick) { S.etfOpen = pick.dataset.etf; S.yearOpen = null; window.scrollTo(0, 0); return renderETF(); }
+  if (e.target.closest("[data-back]")) { S.etfOpen = null; return renderETF(); }
+  const yr = e.target.closest("[data-year]");
+  if (yr) { S.yearOpen = S.yearOpen === yr.dataset.year ? null : yr.dataset.year; return renderETF(); }
   const grp = e.target.closest("[data-group]");
   if (grp) { S.group = grp.dataset.group; S.open = null; return render(); }
   const st = e.target.closest(".stock");
   if (st) { S.open = S.open === st.dataset.code ? null : st.dataset.code; render(); }
 });
-window.addEventListener("resize", () => S.open && drawChart(S.open, openLevel()));
+window.addEventListener("resize", () => {
+  if (S.tab === "post" && S.sub === "etf") { if (S.etfOpen) drawChart(S.etfOpen, null, "etf"); }
+  else if (S.open) drawChart(S.open, openLevel());
+});
+document.addEventListener("input", (e) => {
+  if (e.target.id !== "etfq") return;
+  S.etfQuery = e.target.value.trim();
+  $("#etfBody").innerHTML = etfBodyHTML();
+});
 load();
 </script>
 </body>
