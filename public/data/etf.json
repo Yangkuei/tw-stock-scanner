@@ -32,9 +32,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 20,
+   "trust": 250,
+   "insti3": 666,
    "rsi6": 62.8,
    "rsi12": 52.9,
    "rsi_cross": "走平向上",
@@ -50,6 +50,7 @@
    "prev_high_date": "2026-11-05",
    "positives": [
     "增量 2.0 倍",
+    "外資＋投信買超",
     "RSI 走平向上",
     "MACD 紅柱放大",
     "型態佳"
@@ -74,9 +75,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 35,
+   "trust": 0,
+   "insti3": 3974,
    "rsi6": 65.9,
    "rsi12": 54.3,
    "rsi_cross": "走平向上",
@@ -94,6 +95,7 @@
    "ma60": 10.01,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "外資＋投信買超",
     "RSI 走平向上",
     "MACD 紅柱放大",
     "型態佳"
@@ -101,6 +103,48 @@
    "warnings": [
     "RSI頂背離",
     "MACD頂背離"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
+   "code": "00897",
+   "name": "富邦基因免疫生技",
+   "market": "上市",
+   "group": "待觀察",
+   "state": "即將挑戰",
+   "close": 14.41,
+   "chg": 2.93,
+   "high60_prev": 15.06,
+   "dist": 4.32,
+   "vol": 1717.0,
+   "vol_r5": 1.7,
+   "vol_r10": 1.52,
+   "patterns": [],
+   "foreign": 135,
+   "trust": 0,
+   "insti3": 1054,
+   "rsi6": 74.4,
+   "rsi12": 59.5,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": -0.005,
+    "dea": -0.063,
+    "osc": 0.057,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 13.96,
+   "ma60": 13.84,
+   "prev_high_date": "2026-11-05",
+   "positives": [
+    "增量 1.7 倍",
+    "外資＋投信買超",
+    "MACD 紅柱放大",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI 過熱"
    ],
    "news": [],
    "cat": "海外"
@@ -144,47 +188,6 @@
    ],
    "warnings": [
     "外資＋投信賣超"
-   ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "00897",
-   "name": "富邦基因免疫生技",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 14.41,
-   "chg": 2.93,
-   "high60_prev": 15.06,
-   "dist": 4.32,
-   "vol": 1717.0,
-   "vol_r5": 1.7,
-   "vol_r10": 1.52,
-   "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 74.4,
-   "rsi12": 59.5,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": -0.005,
-    "dea": -0.063,
-    "osc": 0.057,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 13.96,
-   "ma60": 13.84,
-   "prev_high_date": "2026-11-05",
-   "positives": [
-    "增量 1.7 倍",
-    "MACD 紅柱放大",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱"
    ],
    "news": [],
    "cat": "海外"
@@ -244,9 +247,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -228,
+   "trust": 0,
+   "insti3": -223,
    "rsi6": 61.6,
    "rsi12": 52.9,
    "rsi_cross": "走平向上",
@@ -265,7 +268,9 @@
     "MACD 紅柱放大",
     "型態佳"
    ],
-   "warnings": [],
+   "warnings": [
+    "外資＋投信賣超"
+   ],
    "news": [],
    "cat": "其他"
   },
@@ -283,9 +288,9 @@
    "vol_r5": 1.58,
    "vol_r10": 1.34,
    "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 3332,
+   "trust": 0,
+   "insti3": 9729,
    "rsi6": 76.9,
    "rsi12": 62.7,
    "rsi_cross": "走平向上",
@@ -301,6 +306,7 @@
    "prev_high_date": "2026-10-07",
    "positives": [
     "增量 1.6 倍",
+    "外資＋投信買超",
     "MACD 紅柱放大"
    ],
    "warnings": [
@@ -325,9 +331,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 506,
+   "trust": 0,
+   "insti3": 1516,
    "rsi6": 37.9,
    "rsi12": 44.2,
    "rsi_cross": null,
@@ -342,6 +348,7 @@
    "ma60": 15.08,
    "prev_high_date": "2026-11-06",
    "positives": [
+    "外資＋投信買超",
     "型態佳"
    ],
    "warnings": [
@@ -3040,7 +3047,7 @@
    "code": "00737",
    "name": "國泰AI機器人",
    "market": "上市",
-   "cat": "產業主題",
+   "cat": "海外",
    "close": 37.98,
    "chg": 0.85,
    "vol": 130.0,
@@ -3062,7 +3069,7 @@
    "code": "00902",
    "name": "中信電池及儲能",
    "market": "上市",
-   "cat": "產業主題",
+   "cat": "海外",
    "close": 10.92,
    "chg": 1.3,
    "vol": 415.0,
@@ -4206,7 +4213,7 @@
    "code": "00771",
    "name": "元大US高息特別股",
    "market": "上市",
-   "cat": "高股息",
+   "cat": "海外",
    "close": 14.8,
    "chg": 0.48,
    "vol": 24.0,
@@ -4217,7 +4224,7 @@
    "code": "00899",
    "name": "FT潔淨能源",
    "market": "上市",
-   "cat": "產業主題",
+   "cat": "海外",
    "close": 21.35,
    "chg": 1.86,
    "vol": 21.0,
@@ -4228,7 +4235,7 @@
    "code": "00903",
    "name": "富邦元宇宙",
    "market": "上市",
-   "cat": "產業主題",
+   "cat": "海外",
    "close": 18.41,
    "chg": -0.27,
    "vol": 18.0,
