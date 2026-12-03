@@ -151,6 +151,7 @@ def make_pool(ind, names, markets, problems, insti_hist, news):
                                   "al": _f(ind[f"al{n}"][code].iloc[t], 6)}
                          for n in (C.RSI_FAST, C.RSI_SLOW)},
             "limit_up": limit_up(c),
+            "open_last": _f(ind["open"][code].iloc[t]), "high_last": _f(ind["high"][code].iloc[t]),
             "below_ma20": bool(not np.isnan(ma20) and c < ma20),
         })
     out.sort(key=lambda x: x["dist"])

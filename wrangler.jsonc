@@ -1,9 +1,15 @@
 {
-  // Cloudflare Workers 設定：把 public/ 資料夾當成網站發布
-  // 第 3 段的盤中報價程式之後也會加在這個專案
+  // Cloudflare Workers 設定：public/ 是網站；src/worker.js 處理 /api/*（盤中即時掃描、Telegram）
   "name": "tw-stock-scanner",
+  "main": "src/worker.js",
   "compatibility_date": "2026-06-01",
   "assets": {
-    "directory": "./public"
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": ["/api/*"]
+  },
+  "triggers": {
+    // 平日 12:00 台北時間（UTC 04:00）盤中掃描，有亮燈推 Telegram
+    "crons": ["0 4 * * 1-5"]
   }
 }
