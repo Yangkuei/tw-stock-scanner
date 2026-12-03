@@ -53,6 +53,9 @@ footer{color:var(--mute);font-size:12px;text-align:center;margin-top:18px}
 .ybar span{white-space:nowrap}
 .back{font:inherit;font-size:14px;border:none;background:none;color:var(--sub);padding:4px 0 10px;cursor:pointer}
 .etfpick{cursor:pointer}
+.scanbtn{display:block;width:100%;font:inherit;font-size:16px;font-weight:600;padding:12px 0;border-radius:12px;border:none;background:var(--accent);color:var(--on-accent);cursor:pointer}
+.scanbtn:disabled{opacity:.55;cursor:default}
+.card.lit{border-left:4px solid var(--up)}
 </style>
 </head>
 <body>
@@ -319,25 +322,85 @@ function etfDetailHTML(code) {
 }
 
 /* ---------------- 盤中掃描 ---------------- */
+const COOLDOWN = 30;
+S.live = null; S.scanning = false; S.cool = 0; S.scanErr = null;
+
+async function runScan() {
+  if (S.scanning || S.cool > 0) return;
+  S.scanning = true; S.scanErr = null; render();
+  try {
+    const r = await fetch(`/api/scan?t=${Date.now()}`);
+    const js = await r.json();
+    if (js.error) throw new Error(js.error);
+    S.live = js;
+  } catch (e) {
+    S.scanErr = "掃描失敗：" + (e.message || e) + "。請稍後再試。";
+  }
+  S.scanning = false; S.cool = COOLDOWN; render();
+  const t = setInterval(() => {
+    S.cool--;
+    const b = document.getElementById("scanBtn");
+    if (b) b.textContent = S.cool > 0 ? `${S.cool} 秒後可再掃描` : "立即掃描";
+    if (S.cool <= 0) { clearInterval(t); if (b) b.disabled = false; }
+  }, 1000);
+}
+
+function scanBtnHTML() {
+  const label = S.scanning ? "掃描中…" : S.cool > 0 ? `${S.cool} 秒後可再掃描` : "立即掃描";
+  return `<button id="scanBtn" class="scanbtn" data-scan ${S.scanning || S.cool > 0 ? "disabled" : ""}>${label}</button>`;
+}
+
+function liveCard(x, kind) {
+  const chips = [];
+  if (kind === "lit") {
+    if (x.rsiState) chips.push(`<span class="chip g">RSI ${esc(x.rsiState)}</span>`);
+    if (x.volRatio >= 1.5) chips.push(`<span class="chip g">量增</span>`);
+  }
+  if (x.locked) chips.push(`<span class="chip w">漲停鎖死${kind === "broke" ? "，不列亮燈" : ""}</span>`);
+  if (kind === "broke" && x.rsi6 >= 70) chips.push(`<span class="chip w">RSI 過熱</span>`);
+  const open = S.open === x.code;
+  return `<div class="card stock ${kind === "lit" ? "lit" : ""}" data-code="${x.code}">
+    <div class="row"><span><span class="name">${x.code} ${esc(x.name)}</span> <span class="mute">${esc(x.market)}</span></span>
+      <span class="price ${cls(x.chg)}">${num(x.price)} ${sign(x.chg)}%</span></div>
+    <div class="row sub"><span>${x.dist <= 0 ? "已突破 " + num(-x.dist) : "距前高 " + num(x.dist)}%（${num(x.high60)}）</span><span>預估量比 ${num(x.volRatio, 1)}</span></div>
+    <div class="row sub"><span>目前 ${int(x.vol)} 張 → 預估全天 ${int(x.estVol)} 張</span><span>RSI6 ${num(x.rsi6, 0)}</span></div>
+    ${chips.join("")}${open ? `<div class="detail"><canvas id="chart"></canvas></div>` : ""}</div>`;
+}
+
 function intraHTML() {
-  const P = S.pool;
-  let h = `<div class="banner">盤中即時報價與亮燈（第 3 段）製作中。目前先顯示「明天盤中要盯的候選池」，依 ${esc(P.date.slice(5).replace("-", "/"))} 收盤計算。</div>`;
-  h += `<div class="sub" style="margin:0 2px 6px">候選池 ${P.count} 檔・距 60 日前高 8% 內・5 日均量 ≥ 500 張</div>`;
-  if (!P.stocks.length) return h + `<div class="empty">今天沒有符合條件的股票。</div>`;
-  h += `<div class="card" style="padding:2px 12px">`;
-  P.stocks.forEach((s) => {
-    const near = s.dist <= 3;
-    const tags = [near ? `<span class="chip g">距前高 3% 內</span>` : "",
-      s.rsi6 >= 70 ? `<span class="chip w">RSI 過熱</span>` : "",
-      s.below_ma20 ? `<span class="chip w">跌破月線</span>` : ""].join("");
-    h += `<div class="lrow stock" data-code="${s.code}" style="${S.open === s.code ? "border-bottom:none" : ""}"><div>
+  const L = S.live;
+  let h = scanBtnHTML();
+  if (S.scanErr) h += `<div class="banner">${esc(S.scanErr)}</div>`;
+  if (!L) {
+    const P = S.pool;
+    h += `<div class="sub" style="margin:8px 2px">按「立即掃描」撈候選池 ${P.count} 檔的最新報價（約 2～3 秒）。候選池＝${esc(md(P.date))} 收盤距 60 日前高 12% 內的股票，今天可能亮燈的都在裡面。</div>`;
+    h += `<div class="lbl">候選池（依 ${esc(md(P.date))} 收盤）</div><div class="card" style="padding:2px 12px">`;
+    P.stocks.forEach((s) => {
+      h += `<div class="lrow stock" data-code="${s.code}" style="${S.open === s.code ? "border-bottom:none" : ""}"><div>
         <div><span class="name">${s.code} ${esc(s.name)}</span> <span class="mute">${esc(s.market)}</span></div>
-        <div class="sub">收 ${num(s.close)}・前高 ${num(s.high60)}・RSI6 ${num(s.rsi6, 0)}</div>${tags}</div>
-        <div style="text-align:right;white-space:nowrap"><div class="price">${num(s.dist, 1)}%</div><div class="mute">均量 ${int(s.vol5)}</div></div>
-      </div>`;
-    if (S.open === s.code) h += `<div style="padding-bottom:10px;border-bottom:1px solid var(--line)"><canvas id="chart"></canvas></div>`;
+        <div class="sub">收 ${num(s.close)}・前高 ${num(s.high60)}・RSI6 ${num(s.rsi6, 0)}</div></div>
+        <div style="text-align:right;white-space:nowrap"><div class="price">${num(s.dist, 1)}%</div><div class="mute">均量 ${int(s.vol5)}</div></div></div>`;
+      if (S.open === s.code) h += `<div style="padding-bottom:10px;border-bottom:1px solid var(--line)"><canvas id="chart"></canvas></div>`;
+    });
+    return h + `</div>`;
+  }
+  const ix = L.index || {};
+  h += `<div class="row sub" style="margin:6px 2px 0"><span>上次 ${esc(L.scannedAt)}・報價 ${esc(L.quoteTime || "—")}</span>
+    <span>加權 <span class="${cls(ix.taiexChg)}">${sign(ix.taiexChg)}%</span>・櫃買 <span class="${cls(ix.otcChg)}">${sign(ix.otcChg)}%</span></span></div>`;
+  h += `<div class="mute" style="margin:0 2px 6px">已更新 ${L.updated}/${L.poolCount} 檔${L.trading ? `・已過交易時間 ${L.elapsedPct}%，量依分時權重預估（此時約累積全天 ${L.volFracPct}%）` : ""}</div>`;
+  if (!L.trading) h += `<div class="banner">目前非交易時間，以下為最近一個交易日（${esc((L.quoteDate || "").slice(4, 6))}/${esc((L.quoteDate || "").slice(6))}）收盤資料。</div>`;
+  h += `<div class="lbl">亮燈 ${L.lit.length} 檔（${esc(L.rule)}）</div>`;
+  h += L.lit.length ? L.lit.map((x) => liveCard(x, "lit")).join("") : `<div class="card sub">目前沒有符合亮燈條件的股票。</div>`;
+  if (L.broke.length) h += `<div class="lbl">盤中已突破前高 ${L.broke.length} 檔</div>` + L.broke.map((x) => liveCard(x, "broke")).join("");
+  h += `<div class="lbl">接近中 ${L.near.length} 檔（差在哪個條件）</div><div class="card" style="padding:2px 12px">`;
+  L.near.forEach((x) => {
+    h += `<div class="lrow stock" data-code="${x.code}" style="${S.open === x.code ? "border-bottom:none" : ""}"><div>
+      <div><span class="name">${x.code} ${esc(x.name)}</span> <span class="mute">距 ${num(x.dist, 1)}%</span></div>
+      <div>${x.reasons.map((r) => `<span class="chip ${r.startsWith("距") ? "" : "w"}">${esc(r)}</span>`).join("")}</div></div>
+      <div style="text-align:right;white-space:nowrap"><div class="price ${cls(x.chg)}">${num(x.price)}</div><div class="${cls(x.chg)}">${sign(x.chg)}%</div></div></div>`;
+    if (S.open === x.code) h += `<div style="padding-bottom:10px;border-bottom:1px solid var(--line)"><canvas id="chart"></canvas></div>`;
   });
-  return h + `</div><div class="mute" style="margin:6px 2px">右側百分比＝收盤距 60 日前高。點一下看 K 線。</div>`;
+  return h + `</div><div class="mute" style="margin:6px 2px">報價來源：證交所基本市況報導，約延遲 5～20 秒。程式篩選結果，非投資建議。</div>`;
 }
 
 /* ---------------- K 線圖 ---------------- */
@@ -354,8 +417,17 @@ async function drawChart(code, level, which = "stock") {
     try { S[key] = await getJSON(which === "etf" ? "data/etf_bars.json" : "data/bars.json"); } catch (e) { return; }
     if ((which === "etf" ? S.etfOpen : S.open) !== code) return;
   }
-  const B = S[key], b = B.stocks[code];
+  const B = S[key];
+  let b = B.stocks[code], dates = B.dates;
   if (!b) return;
+  const lv = which === "stock" && S.tab === "intra" && S.live &&
+    [...S.live.lit, ...S.live.broke, ...S.live.near].find((x) => x.code === code);
+  const qd = S.live && S.live.quoteDate ? `${S.live.quoteDate.slice(4, 6)}/${S.live.quoteDate.slice(6)}` : null;
+  if (lv && qd && dates[dates.length - 1] !== qd && lv.open != null) {     // 盤中：補上今天這根
+    b = { ...b, o: [...b.o.slice(1), lv.open], h: [...b.h.slice(1), lv.high], l: [...b.l.slice(1), lv.low],
+      c: [...b.c.slice(1), lv.price], v: [...b.v.slice(1), lv.vol], ma20: [...b.ma20.slice(1), null] };
+    dates = [...dates.slice(1), qd + "（今）"];
+  }
   const css = getComputedStyle(document.documentElement);
   const C = (n) => css.getPropertyValue(n).trim();
   const dpr = window.devicePixelRatio || 1, W = cv.clientWidth, H = cv.clientHeight;
@@ -395,14 +467,15 @@ async function drawChart(code, level, which = "stock") {
   g.fillStyle = C("--sub");
   if (Math.abs(y(hi - pad) - ly) > 13) g.fillText(num(hi - pad), W - padR + 4, y(hi - pad));
   if (Math.abs(y(lo + pad) - ly) > 13) g.fillText(num(lo + pad), W - padR + 4, y(lo + pad));
-  g.fillText(B.dates[0], 0, H - 8);
-  g.textAlign = "right"; g.fillText(B.dates[n - 1], W - padR, H - 8);
+  g.fillText(dates[0], 0, H - 8);
+  g.textAlign = "right"; g.fillText(dates[n - 1], W - padR, H - 8);
   g.textAlign = "left"; g.fillStyle = C("--hi"); g.fillText("--- 前高", 2, 8);
   g.fillStyle = C("--ma"); g.fillText("— 月線", 52, 8);
 }
 
 /* ---------------- 事件 ---------------- */
 document.addEventListener("click", (e) => {
+  if (e.target.closest("[data-scan]")) return runScan();
   const tab = e.target.closest("[data-tab]");
   if (tab) return setTab(tab.dataset.tab);
   const sub = e.target.closest("[data-sub]");

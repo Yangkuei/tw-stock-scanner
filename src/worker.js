@@ -32,7 +32,8 @@ export default {
   },
 
   async scheduled(event, env, ctx) {
-    ctx.waitUntil(noonPush(env));
+    if (event.cron === "0 4 * * 1-5") ctx.waitUntil(noonPush(env));
+    else ctx.waitUntil(kickBatch(env));      // 15:25、17:10：叫 GitHub 跑盤後批次（GitHub 自己的排程常漏跑）
   },
 };
 
@@ -139,17 +140,20 @@ export function evaluate(stocks, q, poolDate, now) {
     if (!m || m.price == null) continue;
     updated++;
     const sameDay = m.date === today;
-    const prevClose = s.close;                     // 候選池＝前一交易日收盤
+    // 盤後批次若已含這一天（收盤後按掃描），漲跌與 RSI 直接用當天收盤算好的值，不重複計算
+    const poolHasDay = poolDate && m.date && m.date <= poolDate.replace(/-/g, "");
+    const prevClose = s.close;                     // 候選池＝最近一次盤後收盤
     const price = m.price;
-    const chg = prevClose ? (price / prevClose - 1) * 100 : null;
+    const base = poolHasDay ? m.prev : prevClose;
+    const chg = base ? (price / base - 1) * 100 : null;
     const high60 = s.high60;
     const dist = (high60 - price) / high60;
     const estVol = m.vol != null ? m.vol / (trading && sameDay ? frac : 1) : null;   // 非交易時間＝當天全天量
     const volRatio = estVol != null && s.vol5 ? estVol / s.vol5 : null;
-    const r6 = rsiNow(s.rsi_seed?.["6"], 6, prevClose, price);
-    const r12 = rsiNow(s.rsi_seed?.["12"], 12, prevClose, price);
+    const r6 = poolHasDay ? s.rsi6 : rsiNow(s.rsi_seed?.["6"], 6, prevClose, price);
+    const r12 = poolHasDay ? s.rsi12 : rsiNow(s.rsi_seed?.["12"], 12, prevClose, price);
     let rsiState = null;
-    if (r6 != null && r12 != null && s.rsi6 != null && s.rsi12 != null) {
+    if (!poolHasDay && r6 != null && r12 != null && s.rsi6 != null && s.rsi12 != null) {
       if (s.rsi6 <= s.rsi12 && r6 > r12) rsiState = r6 < LIGHT.crossMax ? "低檔正交叉" : "正交叉";
       else if (r6 >= s.rsi6 - 0.5) rsiState = "走平向上";
     }
@@ -223,4 +227,14 @@ async function noonPush(env) {
     (res.broke.length ? `\n已突破前高：${res.broke.slice(0, 5).map((x) => `${x.code} ${x.name}${x.locked ? "（漲停鎖死）" : ""}`).join("、")}` : "") +
     `\n詳細：${SITE}\n（程式篩選結果，非投資建議）`;
   await tg(env, "sendMessage", { chat_id: env.TELEGRAM_CHAT_ID, text, disable_web_page_preview: true });
+}
+
+/* ---------------- 備援：定時叫 GitHub 跑盤後批次 ---------------- */
+async function kickBatch(env) {
+  if (!env.GITHUB_TOKEN) return;
+  await fetch("https://api.github.com/repos/Yangkuei/tw-stock-scanner/actions/workflows/batch.yml/dispatches", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "tw-stock-scanner" },
+    body: JSON.stringify({ ref: "main" }),
+  });
 }
