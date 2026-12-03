@@ -5,6 +5,10 @@
   "compatibility_date": "2026-06-01",
   // 保留在 Cloudflare 後台設定的變數（Telegram、GitHub 金鑰），GitHub 自動部署時不會被清掉
   "keep_vars": true,
+  "vars": {
+    // 貴的 Telegram 帳號（只是收訊對象的編號，不是密碼；沒有機器人 token 無法用它傳訊息）
+    "TELEGRAM_CHAT_ID": "9119060436"
+  },
   "assets": {
     "directory": "./public",
     "binding": "ASSETS",
