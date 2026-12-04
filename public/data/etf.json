@@ -17,6 +17,49 @@
  ],
  "near": [
   {
+   "code": "009823",
+   "name": "群益S&P500",
+   "market": "上櫃",
+   "group": "警報",
+   "state": "即將挑戰",
+   "close": 10.31,
+   "chg": -0.77,
+   "high60_prev": 10.81,
+   "dist": 4.63,
+   "vol": 1946.0,
+   "vol_r5": 0.74,
+   "vol_r10": 0.64,
+   "patterns": [
+    "平台整理"
+   ],
+   "foreign": -307,
+   "trust": 0,
+   "insti3": -304,
+   "rsi6": 51.4,
+   "rsi12": 47.8,
+   "rsi_cross": null,
+   "macd": {
+    "dif": -0.063,
+    "dea": -0.084,
+    "osc": 0.021,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 10.33,
+   "ma60": 10.47,
+   "prev_high_date": "2026-10-21",
+   "positives": [
+    "MACD 紅柱放大",
+    "型態佳"
+   ],
+   "warnings": [
+    "外資＋投信賣超",
+    "跌破月線、季線"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
    "code": "009826",
    "name": "貝萊德世界股票",
    "market": "上市",
@@ -99,44 +142,40 @@
    "cat": "海外"
   },
   {
-   "code": "009823",
-   "name": "群益S&P500",
+   "code": "00955",
+   "name": "中信日本商社",
    "market": "上櫃",
    "group": "待觀察",
    "state": "即將挑戰",
-   "close": 10.31,
-   "chg": -0.77,
-   "high60_prev": 10.81,
-   "dist": 4.63,
-   "vol": 1946.0,
-   "vol_r5": 0.74,
-   "vol_r10": 0.64,
-   "patterns": [
-    "平台整理"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 51.4,
-   "rsi12": 47.8,
+   "close": 16.21,
+   "chg": -0.31,
+   "high60_prev": 17.0,
+   "dist": 4.65,
+   "vol": 2636.0,
+   "vol_r5": 1.47,
+   "vol_r10": 0.97,
+   "patterns": [],
+   "foreign": 233,
+   "trust": 0,
+   "insti3": -313,
+   "rsi6": 60.2,
+   "rsi12": 53.0,
    "rsi_cross": null,
    "macd": {
-    "dif": -0.063,
-    "dea": -0.084,
-    "osc": 0.021,
+    "dif": -0.042,
+    "dea": -0.093,
+    "osc": 0.051,
     "state": "紅柱放大"
    },
    "divergence": [],
-   "ma20": 10.33,
-   "ma60": 10.47,
-   "prev_high_date": "2026-10-21",
+   "ma20": 16.11,
+   "ma60": 16.21,
+   "prev_high_date": "2026-11-05",
    "positives": [
-    "MACD 紅柱放大",
-    "型態佳"
+    "外資＋投信買超",
+    "MACD 紅柱放大"
    ],
-   "warnings": [
-    "跌破月線、季線"
-   ],
+   "warnings": [],
    "news": [],
    "cat": "海外"
   },
@@ -178,43 +217,6 @@
    "warnings": [
     "跌破月線、季線"
    ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "00955",
-   "name": "中信日本商社",
-   "market": "上櫃",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 16.21,
-   "chg": -0.31,
-   "high60_prev": 17.0,
-   "dist": 4.65,
-   "vol": 2636.0,
-   "vol_r5": 1.47,
-   "vol_r10": 0.97,
-   "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 60.2,
-   "rsi12": 53.0,
-   "rsi_cross": null,
-   "macd": {
-    "dif": -0.042,
-    "dea": -0.093,
-    "osc": 0.051,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 16.11,
-   "ma60": 16.21,
-   "prev_high_date": "2026-11-05",
-   "positives": [
-    "MACD 紅柱放大"
-   ],
-   "warnings": [],
    "news": [],
    "cat": "海外"
   }
