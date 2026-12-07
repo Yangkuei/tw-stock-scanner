@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "run_at": "2026-12-07T15:25:28+08:00",
+ "run_at": "2026-12-07T17:10:44+08:00",
  "warnings": [],
  "market": {
   "up": 201,
@@ -15,8 +15,8 @@
  },
  "counts": {
   "優質觀察": 1,
-  "警報": 9,
-  "待觀察": 9
+  "警報": 11,
+  "待觀察": 7
  },
  "previous_check": {
   "date": "2026-12-04",
@@ -188,9 +188,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 1495,
+   "trust": 4,
+   "insti3": 3118,
    "rsi6": 69.0,
    "rsi12": 60.6,
    "rsi_cross": "走平向上",
@@ -206,6 +206,7 @@
    "prev_high_date": "2026-09-07",
    "positives": [
     "增量 1.9 倍",
+    "外資＋投信買超",
     "RSI 走平向上",
     "MACD 紅柱放大（零軸上）",
     "型態佳"
@@ -256,6 +257,55 @@
     "注意股",
     "RSI 過熱",
     "高價飆股"
+   ],
+   "news": []
+  },
+  {
+   "code": "2412",
+   "name": "中華電",
+   "market": "上市",
+   "group": "警報",
+   "state": "即將挑戰",
+   "close": 166.0,
+   "chg": 3.11,
+   "high60_prev": 171.0,
+   "dist": 2.92,
+   "vol": 15305.0,
+   "vol_r5": 0.48,
+   "vol_r10": 0.37,
+   "patterns": [
+    "平台整理",
+    "底部墊高"
+   ],
+   "foreign": 3229,
+   "trust": 1586,
+   "insti3": 19812,
+   "rsi6": 63.8,
+   "rsi12": 60.3,
+   "rsi_cross": "正交叉",
+   "macd": {
+    "dif": 1.615,
+    "dea": 2.31,
+    "osc": -0.695,
+    "state": "綠柱縮小（零軸上）"
+   },
+   "divergence": [
+    "RSI頂背離",
+    "MACD頂背離"
+   ],
+   "ma20": 163.4,
+   "ma60": 154.24,
+   "prev_high_date": "2026-11-19",
+   "positives": [
+    "外資＋投信買超",
+    "RSI 正交叉",
+    "MACD 綠柱縮小（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI頂背離",
+    "MACD頂背離"
    ],
    "news": []
   },
@@ -402,6 +452,53 @@
    "news": []
   },
   {
+   "code": "2254",
+   "name": "巨鎧精密-創",
+   "market": "上市",
+   "group": "警報",
+   "state": "觸壓回落",
+   "close": 114.5,
+   "chg": 0.44,
+   "high60_prev": 114.5,
+   "dist": 0.0,
+   "vol": 2586.0,
+   "vol_r5": 0.87,
+   "vol_r10": 0.81,
+   "patterns": [
+    "平台整理"
+   ],
+   "foreign": 265,
+   "trust": 0,
+   "insti3": 841,
+   "rsi6": 88.9,
+   "rsi12": 81.6,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 3.325,
+    "dea": 3.675,
+    "osc": -0.35,
+    "state": "綠柱縮小（零軸上）"
+   },
+   "divergence": [
+    "MACD頂背離"
+   ],
+   "ma20": 111.0,
+   "ma60": 97.45,
+   "prev_high_date": "2026-12-04",
+   "positives": [
+    "外資＋投信買超",
+    "MACD 綠柱縮小（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "縮量試壓",
+    "MACD頂背離",
+    "RSI 過熱"
+   ],
+   "news": []
+  },
+  {
    "code": "8099",
    "name": "大世科",
    "market": "上櫃",
@@ -447,96 +544,43 @@
    "news": []
   },
   {
-   "code": "2412",
-   "name": "中華電",
+   "code": "3029",
+   "name": "零壹",
    "market": "上市",
    "group": "警報",
-   "state": "即將挑戰",
-   "close": 166.0,
-   "chg": 3.11,
-   "high60_prev": 171.0,
-   "dist": 2.92,
-   "vol": 15305.0,
-   "vol_r5": 0.48,
-   "vol_r10": 0.37,
-   "patterns": [
-    "平台整理",
-    "底部墊高"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 63.8,
-   "rsi12": 60.3,
-   "rsi_cross": "正交叉",
-   "macd": {
-    "dif": 1.615,
-    "dea": 2.31,
-    "osc": -0.695,
-    "state": "綠柱縮小（零軸上）"
-   },
-   "divergence": [
-    "RSI頂背離",
-    "MACD頂背離"
-   ],
-   "ma20": 163.4,
-   "ma60": 154.24,
-   "prev_high_date": "2026-11-19",
-   "positives": [
-    "RSI 正交叉",
-    "MACD 綠柱縮小（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI頂背離",
-    "MACD頂背離"
-   ],
-   "news": []
-  },
-  {
-   "code": "2254",
-   "name": "巨鎧精密-創",
-   "market": "上市",
-   "group": "警報",
-   "state": "觸壓回落",
-   "close": 114.5,
-   "chg": 0.44,
-   "high60_prev": 114.5,
-   "dist": 0.0,
-   "vol": 2586.0,
-   "vol_r5": 0.87,
-   "vol_r10": 0.81,
-   "patterns": [
-    "平台整理"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 88.9,
-   "rsi12": 81.6,
+   "state": "突破收盤",
+   "close": 152.0,
+   "chg": 0.33,
+   "high60_prev": 151.5,
+   "dist": -0.33,
+   "vol": 31719.0,
+   "vol_r5": 4.12,
+   "vol_r10": 5.96,
+   "patterns": [],
+   "foreign": -233,
+   "trust": 44,
+   "insti3": 2388,
+   "rsi6": 82.1,
+   "rsi12": 71.4,
    "rsi_cross": "走平向上",
    "macd": {
-    "dif": 3.325,
-    "dea": 3.675,
-    "osc": -0.35,
-    "state": "綠柱縮小（零軸上）"
+    "dif": 5.768,
+    "dea": 1.784,
+    "osc": 3.984,
+    "state": "紅柱放大（零軸上）"
    },
-   "divergence": [
-    "MACD頂背離"
-   ],
-   "ma20": 111.0,
-   "ma60": 97.45,
+   "divergence": [],
+   "ma20": 125.42,
+   "ma60": 121.0,
    "prev_high_date": "2026-12-04",
    "positives": [
-    "MACD 綠柱縮小（零軸上）",
-    "型態佳",
+    "增量 4.1 倍",
+    "MACD 紅柱放大（零軸上）",
     "站上月季線"
    ],
    "warnings": [
-    "縮量試壓",
-    "MACD頂背離",
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "news": []
   },
@@ -579,6 +623,46 @@
     "RSI 過熱",
     "外資＋投信賣超",
     "漲停鎖死"
+   ],
+   "news": []
+  },
+  {
+   "code": "5203",
+   "name": "訊連",
+   "market": "上市",
+   "group": "警報",
+   "state": "觸壓回落",
+   "close": 61.3,
+   "chg": 2.17,
+   "high60_prev": 62.0,
+   "dist": 1.13,
+   "vol": 6772.0,
+   "vol_r5": 9.51,
+   "vol_r10": 15.61,
+   "patterns": [],
+   "foreign": -330,
+   "trust": 0,
+   "insti3": -37,
+   "rsi6": 83.8,
+   "rsi12": 70.9,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 0.636,
+    "dea": -0.685,
+    "osc": 1.321,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 52.64,
+   "ma60": 55.91,
+   "prev_high_date": "2026-10-08",
+   "positives": [
+    "增量 9.5 倍",
+    "MACD 紅柱放大"
+   ],
+   "warnings": [
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "news": []
   },
@@ -635,9 +719,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 223,
+   "trust": 0,
+   "insti3": 535,
    "rsi6": 75.3,
    "rsi12": 64.5,
    "rsi_cross": "走平向上",
@@ -653,6 +737,7 @@
    "prev_high_date": "2026-11-16",
    "positives": [
     "增量 2.9 倍",
+    "外資＋投信買超",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
     "站上月季線"
@@ -747,46 +832,6 @@
    "news": []
   },
   {
-   "code": "3029",
-   "name": "零壹",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "突破收盤",
-   "close": 152.0,
-   "chg": 0.33,
-   "high60_prev": 151.5,
-   "dist": -0.33,
-   "vol": 31719.0,
-   "vol_r5": 4.12,
-   "vol_r10": 5.96,
-   "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 82.1,
-   "rsi12": 71.4,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 5.768,
-    "dea": 1.784,
-    "osc": 3.984,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 125.42,
-   "ma60": 121.0,
-   "prev_high_date": "2026-12-04",
-   "positives": [
-    "增量 4.1 倍",
-    "MACD 紅柱放大（零軸上）",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱"
-   ],
-   "news": []
-  },
-  {
    "code": "2548",
    "name": "華固",
    "market": "上市",
@@ -800,9 +845,9 @@
    "vol_r5": 1.19,
    "vol_r10": 1.25,
    "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 428,
+   "trust": 53,
+   "insti3": 1887,
    "rsi6": 71.5,
    "rsi12": 63.6,
    "rsi_cross": null,
@@ -817,47 +862,9 @@
    "ma60": 92.86,
    "prev_high_date": "2026-09-18",
    "positives": [
+    "外資＋投信買超",
     "MACD 紅柱放大（零軸上）",
     "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱"
-   ],
-   "news": []
-  },
-  {
-   "code": "5203",
-   "name": "訊連",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "觸壓回落",
-   "close": 61.3,
-   "chg": 2.17,
-   "high60_prev": 62.0,
-   "dist": 1.13,
-   "vol": 6772.0,
-   "vol_r5": 9.51,
-   "vol_r10": 15.61,
-   "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 83.8,
-   "rsi12": 70.9,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 0.636,
-    "dea": -0.685,
-    "osc": 1.321,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 52.64,
-   "ma60": 55.91,
-   "prev_high_date": "2026-10-08",
-   "positives": [
-    "增量 9.5 倍",
-    "MACD 紅柱放大"
    ],
    "warnings": [
     "RSI 過熱"
@@ -881,9 +888,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 248,
+   "trust": -37,
+   "insti3": 978,
    "rsi6": 46.3,
    "rsi12": 49.1,
    "rsi_cross": "正交叉",
@@ -898,6 +905,7 @@
    "ma60": 51.37,
    "prev_high_date": "2026-11-16",
    "positives": [
+    "外資＋投信買超",
     "RSI 正交叉",
     "型態佳"
    ],
@@ -920,9 +928,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 163,
+   "trust": 0,
+   "insti3": 780,
    "rsi6": 58.6,
    "rsi12": 66.3,
    "rsi_cross": null,
@@ -937,6 +945,7 @@
    "ma60": 173.27,
    "prev_high_date": "2026-12-04",
    "positives": [
+    "外資＋投信買超",
     "型態佳",
     "站上月季線"
    ],
@@ -959,9 +968,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 28,
+   "trust": 64,
+   "insti3": 213,
    "rsi6": 48.6,
    "rsi12": 53.5,
    "rsi_cross": null,
@@ -976,6 +985,7 @@
    "ma60": 61.3,
    "prev_high_date": "2026-10-27",
    "positives": [
+    "外資＋投信買超",
     "型態佳",
     "站上月季線"
    ],
