@@ -33,9 +33,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 1458,
+   "trust": 0,
+   "insti3": 2488,
    "rsi6": 49.9,
    "rsi12": 48.3,
    "rsi_cross": "低檔正交叉",
@@ -50,6 +50,7 @@
    "ma60": 15.09,
    "prev_high_date": "2026-11-06",
    "positives": [
+    "外資＋投信買超",
     "RSI 低檔正交叉",
     "MACD 綠柱縮小",
     "型態佳"
@@ -57,44 +58,6 @@
    "warnings": [
     "跌破月線"
    ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "00897",
-   "name": "富邦基因免疫生技",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 14.35,
-   "chg": -0.42,
-   "high60_prev": 15.06,
-   "dist": 4.71,
-   "vol": 1174.0,
-   "vol_r5": 0.91,
-   "vol_r10": 0.96,
-   "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 63.6,
-   "rsi12": 56.8,
-   "rsi_cross": null,
-   "macd": {
-    "dif": 0.067,
-    "dea": -0.01,
-    "osc": 0.076,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 13.91,
-   "ma60": 13.9,
-   "prev_high_date": "2026-11-05",
-   "positives": [
-    "MACD 紅柱放大",
-    "站上月季線"
-   ],
-   "warnings": [],
    "news": [],
    "cat": "海外"
   },
@@ -114,9 +77,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 3,
+   "trust": 0,
+   "insti3": 26,
    "rsi6": 42.6,
    "rsi12": 44.5,
    "rsi_cross": null,
@@ -131,10 +94,51 @@
    "ma60": 10.0,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "外資＋投信買超",
     "型態佳"
    ],
    "warnings": [
     "跌破月線、季線"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
+   "code": "00897",
+   "name": "富邦基因免疫生技",
+   "market": "上市",
+   "group": "待觀察",
+   "state": "即將挑戰",
+   "close": 14.35,
+   "chg": -0.42,
+   "high60_prev": 15.06,
+   "dist": 4.71,
+   "vol": 1174.0,
+   "vol_r5": 0.91,
+   "vol_r10": 0.96,
+   "patterns": [],
+   "foreign": -137,
+   "trust": 0,
+   "insti3": 856,
+   "rsi6": 63.6,
+   "rsi12": 56.8,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 0.067,
+    "dea": -0.01,
+    "osc": 0.076,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 13.91,
+   "ma60": 13.9,
+   "prev_high_date": "2026-11-05",
+   "positives": [
+    "MACD 紅柱放大",
+    "站上月季線"
+   ],
+   "warnings": [
+    "外資＋投信賣超"
    ],
    "news": [],
    "cat": "海外"
