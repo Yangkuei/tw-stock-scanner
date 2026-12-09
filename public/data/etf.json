@@ -32,9 +32,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 9,
+   "trust": 0,
+   "insti3": 1087,
    "rsi6": 76.6,
    "rsi12": 71.4,
    "rsi_cross": "走平向上",
@@ -50,6 +50,7 @@
    "prev_high_date": "2026-12-04",
    "positives": [
     "增量 1.7 倍",
+    "外資＋投信買超",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
     "站上月季線"
@@ -77,9 +78,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 0,
+   "trust": 0,
+   "insti3": 2446,
    "rsi6": 42.6,
    "rsi12": 45.0,
    "rsi_cross": "低檔正交叉",
@@ -120,9 +121,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 5,
+   "trust": 0,
+   "insti3": 8,
    "rsi6": 39.1,
    "rsi12": 42.8,
    "rsi_cross": null,
@@ -137,6 +138,7 @@
    "ma60": 9.99,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "外資＋投信買超",
     "型態佳"
    ],
    "warnings": [
