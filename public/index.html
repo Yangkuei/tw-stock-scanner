@@ -334,9 +334,9 @@ async function runScan() {
     if (js.error) throw new Error(js.error);
     S.live = js;
   } catch (e) {
-    S.scanErr = "掃描失敗：" + (e.message || e) + "。請稍後再試。";
+    S.scanErr = "掃描失敗：" + (e.message || e) + "（證交所暫時沒回應，已自動重試 3 次）。5 秒後可再按一次。";
   }
-  S.scanning = false; S.cool = COOLDOWN; render();
+  S.scanning = false; S.cool = S.scanErr ? 5 : COOLDOWN; render();   // 失敗只等 5 秒就能再按
   const t = setInterval(() => {
     S.cool--;
     const b = document.getElementById("scanBtn");

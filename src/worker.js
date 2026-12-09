@@ -75,11 +75,18 @@ async function misFetch(chans, cookie) {
   const out = [];
   for (let i = 0; i < chans.length; i += 40) {
     const q = chans.slice(i, i + 40).join("|");
-    const r = await fetch(`${MIS}?ex_ch=${encodeURIComponent(q)}&json=1&delay=0&_=${Date.now()}`, {
-      headers: { "User-Agent": UA, "Referer": "https://mis.twse.com.tw/stock/index.jsp", ...(cookie ? { Cookie: cookie } : {}) },
-    });
-    if (!r.ok) throw new Error(`證交所即時報價回應 ${r.status}`);
-    const js = await r.json();
+    let js = null, lastErr = null;
+    for (let attempt = 0; attempt < 3 && !js; attempt++) {     // 證交所偶爾回 5xx，自動重試
+      if (attempt) await new Promise((res) => setTimeout(res, 800 * attempt));
+      try {
+        const r = await fetch(`${MIS}?ex_ch=${encodeURIComponent(q)}&json=1&delay=0&_=${Date.now()}`, {
+          headers: { "User-Agent": UA, "Referer": "https://mis.twse.com.tw/stock/index.jsp", ...(cookie ? { Cookie: cookie } : {}) },
+        });
+        if (!r.ok) { lastErr = `證交所即時報價回應 ${r.status}`; continue; }
+        js = await r.json();
+      } catch (e) { lastErr = String(e.message || e); }
+    }
+    if (!js) throw new Error(lastErr || "證交所即時報價沒有回應");
     out.push(...(js.msgArray || []));
   }
   return out;
