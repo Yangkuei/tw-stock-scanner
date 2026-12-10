@@ -33,9 +33,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 948,
+   "trust": 0,
+   "insti3": 2406,
    "rsi6": 56.8,
    "rsi12": 51.7,
    "rsi_cross": "正交叉",
@@ -51,6 +51,7 @@
    "prev_high_date": "2026-11-06",
    "positives": [
     "增量 1.5 倍",
+    "外資＋投信買超",
     "RSI 正交叉",
     "MACD 綠柱縮小",
     "型態佳"
@@ -65,7 +66,7 @@
    "code": "009826",
    "name": "貝萊德世界股票",
    "market": "上市",
-   "group": "待觀察",
+   "group": "優質觀察",
    "state": "即將挑戰",
    "close": 9.77,
    "chg": 0.1,
@@ -77,9 +78,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 2,
+   "trust": 0,
+   "insti3": 10,
    "rsi6": 41.0,
    "rsi12": 43.6,
    "rsi_cross": "走平向上",
@@ -94,6 +95,7 @@
    "ma60": 9.99,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "外資＋投信買超",
     "RSI 走平向上",
     "型態佳"
    ],
