@@ -20,12 +20,25 @@
    "code": "00882",
    "name": "中信中國高股息",
    "market": "上市",
-   "group": "優質觀察",
+   "group": "待觀察",
    "state": "即將挑戰",
    "close": 15.25,
    "chg": 0.0,
    "high60_prev": 15.75,
    "dist": 3.17,
+   "score": 77,
+   "score_breakdown": {
+    "距前高": 9.1,
+    "量能": 20,
+    "法人": 15.0,
+    "趨勢型態": 20,
+    "RSI健康": 12.6,
+    "警訊扣分": 0
+   },
+   "missing": [
+    "距前高超過 3%"
+   ],
+   "counter_trend": false,
    "vol": 11277.0,
    "vol_r5": 3.32,
    "vol_r10": 2.72,
@@ -50,13 +63,15 @@
    "prev_high_date": "2026-11-06",
    "positives": [
     "增量 3.3 倍",
-    "外資＋投信買超",
+    "法人買超",
     "RSI 正交叉",
     "MACD 綠柱縮小",
     "型態佳",
     "站上月季線"
    ],
    "warnings": [],
+   "red_warnings": [],
+   "yellow_warnings": [],
    "news": [],
    "cat": "海外"
   }

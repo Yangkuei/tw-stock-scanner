@@ -11,6 +11,19 @@
    "chg": 0.38,
    "high60_prev": 52.9,
    "dist": 0.38,
+   "score": 91,
+   "score_breakdown": {
+    "距前高": 23.1,
+    "量能": 20,
+    "法人": 20,
+    "趨勢型態": 20,
+    "RSI健康": 8.2,
+    "警訊扣分": 0
+   },
+   "missing": [
+    "收盤站上前高"
+   ],
+   "counter_trend": true,
    "vol": 2817.0,
    "vol_r5": 3.42,
    "vol_r10": 2.85,
@@ -36,95 +49,403 @@
    "prev_high_date": "2026-11-16",
    "positives": [
     "增量 3.4 倍",
-    "外資＋投信買超",
+    "法人買超",
     "RSI 走平向上",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
     "站上月季線"
    ],
    "warnings": [],
+   "red_warnings": [],
+   "yellow_warnings": [],
    "news": []
   },
   {
-   "code": "2501",
-   "name": "國建",
-   "market": "上市",
-   "group": "優質觀察",
-   "state": "即將挑戰",
-   "close": 22.0,
-   "chg": -3.72,
-   "high60_prev": 23.05,
-   "dist": 4.56,
-   "vol": 2540.0,
-   "vol_r5": 1.11,
-   "vol_r10": 1.25,
-   "patterns": [
-    "底部墊高"
+   "code": "1591",
+   "name": "駿吉-KY",
+   "market": "上櫃",
+   "group": "紅色警報",
+   "state": "突破收盤",
+   "close": 44.6,
+   "chg": 2.18,
+   "high60_prev": 43.65,
+   "dist": -2.18,
+   "score": 44,
+   "score_breakdown": {
+    "距前高": 25,
+    "量能": 16.4,
+    "法人": 9.8,
+    "趨勢型態": 5,
+    "RSI健康": 0,
+    "警訊扣分": -12
+   },
+   "missing": [
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有紅色警報"
    ],
-   "foreign": 227,
+   "counter_trend": false,
+   "vol": 1321.0,
+   "vol_r5": 1.64,
+   "vol_r10": 2.56,
+   "patterns": [],
+   "foreign": -81,
    "trust": 0,
-   "insti3": 1735,
-   "rsi6": 53.4,
-   "rsi12": 56.5,
-   "rsi_cross": null,
+   "insti3": -33,
+   "rsi6": 95.0,
+   "rsi12": 82.0,
+   "rsi_cross": "走平向上",
    "macd": {
-    "dif": 0.409,
-    "dea": 0.281,
-    "osc": 0.128,
-    "state": "紅柱縮小（零軸上）"
+    "dif": 2.202,
+    "dea": 0.247,
+    "osc": 1.955,
+    "state": "紅柱放大（零軸上）"
    },
    "divergence": [],
-   "ma20": 21.39,
-   "ma60": 20.93,
+   "ma20": 31.87,
+   "ma60": 35.59,
    "prev_high_date": "2026-12-10",
    "positives": [
-    "外資＋投信買超",
-    "型態佳",
-    "站上月季線"
+    "增量 1.6 倍",
+    "MACD 紅柱放大（零軸上）"
    ],
-   "warnings": [],
+   "warnings": [
+    "RSI 過熱",
+    "外資＋投信賣超"
+   ],
+   "red_warnings": [
+    "RSI 過熱"
+   ],
+   "yellow_warnings": [
+    "外資＋投信賣超"
+   ],
    "news": []
   },
   {
-   "code": "1477",
-   "name": "聚陽",
-   "market": "上市",
-   "group": "優質觀察",
-   "state": "觸壓回落",
-   "close": 267.5,
-   "chg": -1.65,
-   "high60_prev": 280.5,
-   "dist": 4.63,
-   "vol": 2396.0,
-   "vol_r5": 1.12,
-   "vol_r10": 0.79,
+   "code": "6199",
+   "name": "天品",
+   "market": "上櫃",
+   "group": "紅色警報",
+   "state": "即將挑戰",
+   "close": 183.0,
+   "chg": 0.0,
+   "high60_prev": 184.0,
+   "dist": 0.54,
+   "score": 42,
+   "score_breakdown": {
+    "距前高": 22.3,
+    "量能": 6.8,
+    "法人": 10.2,
+    "趨勢型態": 15,
+    "RSI健康": 0,
+    "警訊扣分": -12
+   },
+   "missing": [
+    "量比未達 1",
+    "RSI 過熱",
+    "有紅色警報"
+   ],
+   "counter_trend": false,
+   "vol": 5405.0,
+   "vol_r5": 0.68,
+   "vol_r10": 0.6,
    "patterns": [
-    "帶上影線測壓",
+    "平台整理",
     "底部墊高"
    ],
-   "foreign": 43,
-   "trust": -16,
-   "insti3": -232,
-   "rsi6": 65.0,
-   "rsi12": 68.6,
-   "rsi_cross": null,
+   "foreign": -1068,
+   "trust": 0,
+   "insti3": 113,
+   "rsi6": 95.2,
+   "rsi12": 87.4,
+   "rsi_cross": "走平向上",
    "macd": {
-    "dif": 14.634,
-    "dea": 11.925,
-    "osc": 2.71,
-    "state": "紅柱縮小（零軸上）"
+    "dif": 6.232,
+    "dea": 6.4,
+    "osc": -0.168,
+    "state": "綠柱縮小（零軸上）"
    },
    "divergence": [],
-   "ma20": 241.93,
-   "ma60": 216.08,
+   "ma20": 174.8,
+   "ma60": 152.61,
    "prev_high_date": "2026-12-10",
    "positives": [
-    "外資＋投信買超",
+    "MACD 綠柱縮小（零軸上）",
     "型態佳",
     "站上月季線"
    ],
    "warnings": [
-    "長上影回落"
+    "RSI 過熱",
+    "外資＋投信賣超"
+   ],
+   "red_warnings": [
+    "RSI 過熱"
+   ],
+   "yellow_warnings": [
+    "外資＋投信賣超"
+   ],
+   "news": []
+  },
+  {
+   "code": "2254",
+   "name": "巨鎧精密-創",
+   "market": "上市",
+   "group": "紅色警報",
+   "state": "觸壓回落",
+   "close": 124.5,
+   "chg": 0.0,
+   "high60_prev": 124.5,
+   "dist": 0.0,
+   "score": 41,
+   "score_breakdown": {
+    "距前高": 25,
+    "量能": 4.6,
+    "法人": 12.7,
+    "趨勢型態": 15,
+    "RSI健康": 0,
+    "警訊扣分": -16
+   },
+   "missing": [
+    "量比未達 1",
+    "RSI 過熱",
+    "有紅色警報"
+   ],
+   "counter_trend": false,
+   "vol": 1255.0,
+   "vol_r5": 0.46,
+   "vol_r10": 0.44,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": 155,
+   "trust": 0,
+   "insti3": 333,
+   "rsi6": 97.7,
+   "rsi12": 92.1,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 4.985,
+    "dea": 4.165,
+    "osc": 0.82,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 113.47,
+   "ma60": 101.32,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "法人買超",
+    "MACD 紅柱放大（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "縮量試壓",
+    "RSI 過熱"
+   ],
+   "red_warnings": [
+    "縮量試壓",
+    "RSI 過熱"
+   ],
+   "yellow_warnings": [],
+   "news": []
+  },
+  {
+   "code": "6590",
+   "name": "普鴻",
+   "market": "上櫃",
+   "group": "紅色警報",
+   "state": "突破收盤",
+   "close": 169.5,
+   "chg": 9.71,
+   "high60_prev": 154.5,
+   "dist": -9.71,
+   "score": 23,
+   "score_breakdown": {
+    "距前高": 25,
+    "量能": 8.6,
+    "法人": 12.2,
+    "趨勢型態": 15,
+    "RSI健康": 0,
+    "警訊扣分": -38
+   },
+   "missing": [
+    "量比未達 1",
+    "RSI 過熱",
+    "有紅色警報"
+   ],
+   "counter_trend": false,
+   "vol": 1118.0,
+   "vol_r5": 0.86,
+   "vol_r10": 1.05,
+   "patterns": [
+    "長紅突破"
+   ],
+   "foreign": -20,
+   "trust": 0,
+   "insti3": 250,
+   "rsi6": 95.9,
+   "rsi12": 88.4,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 18.49,
+    "dea": 10.523,
+    "osc": 7.966,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 99.81,
+   "ma60": 81.1,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "MACD 紅柱放大（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "縮量突破",
+    "RSI 過熱",
+    "注意股",
+    "處置股",
+    "外資＋投信賣超",
+    "漲停鎖死"
+   ],
+   "red_warnings": [
+    "縮量突破",
+    "RSI 過熱",
+    "注意股",
+    "處置股"
+   ],
+   "yellow_warnings": [
+    "外資＋投信賣超",
+    "漲停鎖死"
+   ],
+   "news": []
+  },
+  {
+   "code": "5490",
+   "name": "同亨",
+   "market": "上櫃",
+   "group": "紅色警報",
+   "state": "觸壓回落",
+   "close": 42.1,
+   "chg": 1.32,
+   "high60_prev": 42.7,
+   "dist": 1.41,
+   "score": 18,
+   "score_breakdown": {
+    "距前高": 18.0,
+    "量能": 2.4,
+    "法人": 12.5,
+    "趨勢型態": 15,
+    "RSI健康": 0,
+    "警訊扣分": -30
+   },
+   "missing": [
+    "量比未達 1",
+    "RSI 過熱",
+    "有紅色警報"
+   ],
+   "counter_trend": false,
+   "vol": 5309.0,
+   "vol_r5": 0.24,
+   "vol_r10": 0.44,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": 180,
+   "trust": 0,
+   "insti3": 1348,
+   "rsi6": 95.9,
+   "rsi12": 87.8,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 3.714,
+    "dea": 2.053,
+    "osc": 1.661,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 29.68,
+   "ma60": 26.79,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "法人買超",
+    "MACD 紅柱放大（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "縮量試壓",
+    "RSI 過熱",
+    "注意股",
+    "處置股"
+   ],
+   "red_warnings": [
+    "縮量試壓",
+    "RSI 過熱",
+    "注意股",
+    "處置股"
+   ],
+   "yellow_warnings": [],
+   "news": []
+  },
+  {
+   "code": "4105",
+   "name": "東洋",
+   "market": "上櫃",
+   "group": "黃色留意",
+   "state": "觸壓回落",
+   "close": 84.5,
+   "chg": -0.35,
+   "high60_prev": 84.9,
+   "dist": 0.47,
+   "score": 68,
+   "score_breakdown": {
+    "距前高": 22.6,
+    "量能": 19.0,
+    "法人": 13.6,
+    "趨勢型態": 10,
+    "RSI健康": 6.6,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 2242.0,
+   "vol_r5": 1.9,
+   "vol_r10": 2.49,
+   "patterns": [],
+   "foreign": 145,
+   "trust": -5,
+   "insti3": 806,
+   "rsi6": 74.1,
+   "rsi12": 64.8,
+   "rsi_cross": "低檔正交叉",
+   "macd": {
+    "dif": 0.547,
+    "dea": 0.176,
+    "osc": 0.371,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 81.05,
+   "ma60": 80.47,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "增量 1.9 倍",
+    "法人買超",
+    "MACD 紅柱放大（零軸上）",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
    ],
    "news": []
   },
@@ -132,12 +453,26 @@
    "code": "2412",
    "name": "中華電",
    "market": "上市",
-   "group": "警報",
+   "group": "黃色留意",
    "state": "即將挑戰",
    "close": 168.5,
    "chg": -0.3,
    "high60_prev": 171.0,
    "dist": 1.46,
+   "score": 64,
+   "score_breakdown": {
+    "距前高": 17.7,
+    "量能": 6.0,
+    "法人": 19.1,
+    "趨勢型態": 20,
+    "RSI健康": 9.0,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "量比未達 1",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 8850.0,
    "vol_r5": 0.6,
    "vol_r10": 0.34,
@@ -165,7 +500,7 @@
    "ma60": 156.08,
    "prev_high_date": "2026-11-19",
    "positives": [
-    "外資＋投信買超",
+    "法人買超",
     "RSI 正交叉",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
@@ -175,95 +510,10 @@
     "RSI頂背離",
     "MACD頂背離"
    ],
-   "news": []
-  },
-  {
-   "code": "2254",
-   "name": "巨鎧精密-創",
-   "market": "上市",
-   "group": "警報",
-   "state": "觸壓回落",
-   "close": 124.5,
-   "chg": 0.0,
-   "high60_prev": 124.5,
-   "dist": 0.0,
-   "vol": 1255.0,
-   "vol_r5": 0.46,
-   "vol_r10": 0.44,
-   "patterns": [
-    "底部墊高"
-   ],
-   "foreign": 155,
-   "trust": 0,
-   "insti3": 333,
-   "rsi6": 97.7,
-   "rsi12": 92.1,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 4.985,
-    "dea": 4.165,
-    "osc": 0.82,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 113.47,
-   "ma60": 101.32,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "外資＋投信買超",
-    "MACD 紅柱放大（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "縮量試壓",
-    "RSI 過熱"
-   ],
-   "news": []
-  },
-  {
-   "code": "5490",
-   "name": "同亨",
-   "market": "上櫃",
-   "group": "警報",
-   "state": "觸壓回落",
-   "close": 42.1,
-   "chg": 1.32,
-   "high60_prev": 42.7,
-   "dist": 1.41,
-   "vol": 5309.0,
-   "vol_r5": 0.24,
-   "vol_r10": 0.44,
-   "patterns": [
-    "底部墊高"
-   ],
-   "foreign": 180,
-   "trust": 0,
-   "insti3": 1348,
-   "rsi6": 95.9,
-   "rsi12": 87.8,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 3.714,
-    "dea": 2.053,
-    "osc": 1.661,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 29.68,
-   "ma60": 26.79,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "外資＋投信買超",
-    "MACD 紅柱放大（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "縮量試壓",
-    "注意股",
-    "處置股",
-    "RSI 過熱"
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI頂背離",
+    "MACD頂背離"
    ],
    "news": []
   },
@@ -271,12 +521,25 @@
    "code": "6150",
    "name": "撼訊",
    "market": "上櫃",
-   "group": "警報",
+   "group": "黃色留意",
    "state": "觸壓回落",
    "close": 88.0,
    "chg": 3.29,
    "high60_prev": 89.4,
    "dist": 1.57,
+   "score": 64,
+   "score_breakdown": {
+    "距前高": 17.2,
+    "量能": 20,
+    "法人": 10.3,
+    "趨勢型態": 15,
+    "RSI健康": 9.7,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 18251.0,
    "vol_r5": 4.9,
    "vol_r10": 5.67,
@@ -309,50 +572,9 @@
     "長上影回落",
     "外資＋投信賣超"
    ],
-   "news": []
-  },
-  {
-   "code": "1476",
-   "name": "儒鴻",
-   "market": "上市",
-   "group": "警報",
-   "state": "即將挑戰",
-   "close": 394.0,
-   "chg": 1.29,
-   "high60_prev": 401.5,
-   "dist": 1.87,
-   "vol": 2242.0,
-   "vol_r5": 1.02,
-   "vol_r10": 0.99,
-   "patterns": [
-    "底部墊高"
-   ],
-   "foreign": -705,
-   "trust": 291,
-   "insti3": -788,
-   "rsi6": 61.8,
-   "rsi12": 61.9,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 12.294,
-    "dea": 12.628,
-    "osc": -0.335,
-    "state": "綠柱縮小（零軸上）"
-   },
-   "divergence": [
-    "RSI頂背離"
-   ],
-   "ma20": 379.05,
-   "ma60": 333.38,
-   "prev_high_date": "2026-12-08",
-   "positives": [
-    "RSI 走平向上",
-    "MACD 綠柱縮小（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI頂背離",
+   "red_warnings": [],
+   "yellow_warnings": [
+    "長上影回落",
     "外資＋投信賣超"
    ],
    "news": []
@@ -361,12 +583,25 @@
    "code": "2597",
    "name": "潤弘",
    "market": "上市",
-   "group": "警報",
+   "group": "黃色留意",
    "state": "觸壓回落",
    "close": 202.0,
    "chg": -2.65,
    "high60_prev": 207.5,
    "dist": 2.65,
+   "score": 60,
+   "score_breakdown": {
+    "距前高": 11.7,
+    "量能": 11.8,
+    "法人": 20,
+    "趨勢型態": 15,
+    "RSI健康": 9.5,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 662.0,
    "vol_r5": 1.18,
    "vol_r10": 0.83,
@@ -393,7 +628,7 @@
    "ma60": 175.32,
    "prev_high_date": "2026-12-10",
    "positives": [
-    "外資＋投信買超",
+    "法人買超",
     "RSI 正交叉",
     "型態佳",
     "站上月季線"
@@ -402,139 +637,10 @@
     "RSI頂背離",
     "MACD頂背離"
    ],
-   "news": []
-  },
-  {
-   "code": "6590",
-   "name": "普鴻",
-   "market": "上櫃",
-   "group": "警報",
-   "state": "突破收盤",
-   "close": 169.5,
-   "chg": 9.71,
-   "high60_prev": 154.5,
-   "dist": -9.71,
-   "vol": 1118.0,
-   "vol_r5": 0.86,
-   "vol_r10": 1.05,
-   "patterns": [
-    "長紅突破"
-   ],
-   "foreign": -20,
-   "trust": 0,
-   "insti3": 250,
-   "rsi6": 95.9,
-   "rsi12": 88.4,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 18.49,
-    "dea": 10.523,
-    "osc": 7.966,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 99.81,
-   "ma60": 81.1,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "MACD 紅柱放大（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "縮量突破",
-    "注意股",
-    "處置股",
-    "RSI 過熱",
-    "外資＋投信賣超",
-    "漲停鎖死"
-   ],
-   "news": []
-  },
-  {
-   "code": "6199",
-   "name": "天品",
-   "market": "上櫃",
-   "group": "警報",
-   "state": "即將挑戰",
-   "close": 183.0,
-   "chg": 0.0,
-   "high60_prev": 184.0,
-   "dist": 0.54,
-   "vol": 5405.0,
-   "vol_r5": 0.68,
-   "vol_r10": 0.6,
-   "patterns": [
-    "平台整理",
-    "底部墊高"
-   ],
-   "foreign": -1068,
-   "trust": 0,
-   "insti3": 113,
-   "rsi6": 95.2,
-   "rsi12": 87.4,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 6.232,
-    "dea": 6.399,
-    "osc": -0.168,
-    "state": "綠柱縮小（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 174.8,
-   "ma60": 152.61,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "MACD 綠柱縮小（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱",
-    "外資＋投信賣超"
-   ],
-   "news": []
-  },
-  {
-   "code": "8272",
-   "name": "全景軟體",
-   "market": "上櫃",
-   "group": "警報",
-   "state": "觸壓回落",
-   "close": 125.5,
-   "chg": 0.4,
-   "high60_prev": 127.0,
-   "dist": 1.18,
-   "vol": 1307.0,
-   "vol_r5": 1.09,
-   "vol_r10": 1.7,
-   "patterns": [
-    "帶上影線測壓"
-   ],
-   "foreign": 7,
-   "trust": 0,
-   "insti3": 52,
-   "rsi6": 77.3,
-   "rsi12": 69.7,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 9.456,
-    "dea": 5.914,
-    "osc": 3.542,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 96.5,
-   "ma60": 79.98,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "外資＋投信買超",
-    "MACD 紅柱放大（零軸上）",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱",
-    "長上影回落"
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI頂背離",
+    "MACD頂背離"
    ],
    "news": []
   },
@@ -542,12 +648,25 @@
    "code": "1229",
    "name": "聯華",
    "market": "上市",
-   "group": "警報",
+   "group": "黃色留意",
    "state": "即將挑戰",
    "close": 41.05,
    "chg": -2.84,
    "high60_prev": 42.3,
    "dist": 2.96,
+   "score": 57,
+   "score_breakdown": {
+    "距前高": 10.2,
+    "量能": 12.6,
+    "法人": 20,
+    "趨勢型態": 10,
+    "RSI健康": 12.5,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 3823.0,
    "vol_r5": 1.26,
    "vol_r10": 1.71,
@@ -562,7 +681,7 @@
    "rsi12": 57.0,
    "rsi_cross": null,
    "macd": {
-    "dif": 0.502,
+    "dif": 0.503,
     "dea": 0.302,
     "osc": 0.201,
     "state": "紅柱縮小（零軸上）"
@@ -575,7 +694,7 @@
    "ma60": 39.91,
    "prev_high_date": "2026-12-10",
    "positives": [
-    "外資＋投信買超",
+    "法人買超",
     "型態佳",
     "站上月季線"
    ],
@@ -583,18 +702,102 @@
     "RSI頂背離",
     "MACD頂背離"
    ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI頂背離",
+    "MACD頂背離"
+   ],
+   "news": []
+  },
+  {
+   "code": "1476",
+   "name": "儒鴻",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 394.0,
+   "chg": 1.29,
+   "high60_prev": 401.5,
+   "dist": 1.87,
+   "score": 55,
+   "score_breakdown": {
+    "距前高": 15.7,
+    "量能": 10.2,
+    "法人": 6.5,
+    "趨勢型態": 20,
+    "RSI健康": 10.8,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 2242.0,
+   "vol_r5": 1.02,
+   "vol_r10": 0.99,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": -705,
+   "trust": 291,
+   "insti3": -788,
+   "rsi6": 61.8,
+   "rsi12": 61.9,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 12.293,
+    "dea": 12.628,
+    "osc": -0.335,
+    "state": "綠柱縮小（零軸上）"
+   },
+   "divergence": [
+    "RSI頂背離"
+   ],
+   "ma20": 379.05,
+   "ma60": 333.38,
+   "prev_high_date": "2026-12-08",
+   "positives": [
+    "RSI 走平向上",
+    "MACD 綠柱縮小（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI頂背離",
+    "外資＋投信賣超"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI頂背離",
+    "外資＋投信賣超"
+   ],
    "news": []
   },
   {
    "code": "1799",
    "name": "易威",
    "market": "上櫃",
-   "group": "警報",
+   "group": "黃色留意",
    "state": "突破收盤",
    "close": 31.7,
    "chg": 8.56,
    "high60_prev": 30.25,
    "dist": -4.79,
+   "score": 54,
+   "score_breakdown": {
+    "距前高": 25,
+    "量能": 20,
+    "法人": 8.5,
+    "趨勢型態": 5,
+    "RSI健康": 3.1,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 3253.0,
    "vol_r5": 6.51,
    "vol_r10": 10.95,
@@ -623,43 +826,8 @@
     "RSI 過熱",
     "外資＋投信賣超"
    ],
-   "news": []
-  },
-  {
-   "code": "1591",
-   "name": "駿吉-KY",
-   "market": "上櫃",
-   "group": "警報",
-   "state": "突破收盤",
-   "close": 44.6,
-   "chg": 2.18,
-   "high60_prev": 43.65,
-   "dist": -2.18,
-   "vol": 1321.0,
-   "vol_r5": 1.64,
-   "vol_r10": 2.56,
-   "patterns": [],
-   "foreign": -81,
-   "trust": 0,
-   "insti3": -33,
-   "rsi6": 95.0,
-   "rsi12": 82.0,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 2.202,
-    "dea": 0.247,
-    "osc": 1.955,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 31.87,
-   "ma60": 35.59,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "增量 1.6 倍",
-    "MACD 紅柱放大（零軸上）"
-   ],
-   "warnings": [
+   "red_warnings": [],
+   "yellow_warnings": [
     "RSI 過熱",
     "外資＋投信賣超"
    ],
@@ -669,12 +837,27 @@
    "code": "2548",
    "name": "華固",
    "market": "上市",
-   "group": "警報",
+   "group": "黃色留意",
    "state": "即將挑戰",
    "close": 99.2,
    "chg": -1.78,
    "high60_prev": 101.0,
    "dist": 1.78,
+   "score": 54,
+   "score_breakdown": {
+    "距前高": 16.1,
+    "量能": 6.5,
+    "法人": 20,
+    "趨勢型態": 5,
+    "RSI健康": 10.4,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "量比未達 1",
+    "好訊號不足 3 個",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 1442.0,
    "vol_r5": 0.65,
    "vol_r10": 0.89,
@@ -698,228 +881,43 @@
    "ma60": 93.19,
    "prev_high_date": "2026-12-09",
    "positives": [
-    "外資＋投信買超",
+    "法人買超",
     "站上月季線"
    ],
    "warnings": [
     "RSI頂背離"
    ],
-   "news": []
-  },
-  {
-   "code": "5213",
-   "name": "亞昕",
-   "market": "上櫃",
-   "group": "警報",
-   "state": "即將挑戰",
-   "close": 20.35,
-   "chg": -2.16,
-   "high60_prev": 21.25,
-   "dist": 4.24,
-   "vol": 2036.0,
-   "vol_r5": 3.53,
-   "vol_r10": 5.49,
-   "patterns": [],
-   "foreign": -235,
-   "trust": 0,
-   "insti3": 121,
-   "rsi6": 73.4,
-   "rsi12": 65.2,
-   "rsi_cross": null,
-   "macd": {
-    "dif": -0.075,
-    "dea": -0.41,
-    "osc": 0.335,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 18.47,
-   "ma60": 19.57,
-   "prev_high_date": "2026-09-18",
-   "positives": [
-    "增量 3.5 倍",
-    "MACD 紅柱放大"
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI頂背離"
    ],
-   "warnings": [
-    "RSI 過熱",
-    "外資＋投信賣超"
-   ],
-   "news": []
-  },
-  {
-   "code": "2849",
-   "name": "安泰銀",
-   "market": "上市",
-   "group": "警報",
-   "state": "觸壓回落",
-   "close": 16.8,
-   "chg": -1.18,
-   "high60_prev": 17.3,
-   "dist": 2.89,
-   "vol": 1340.0,
-   "vol_r5": 2.39,
-   "vol_r10": 3.6,
-   "patterns": [
-    "帶上影線測壓"
-   ],
-   "foreign": -564,
-   "trust": 0,
-   "insti3": -378,
-   "rsi6": 67.1,
-   "rsi12": 62.2,
-   "rsi_cross": null,
-   "macd": {
-    "dif": 0.349,
-    "dea": 0.151,
-    "osc": 0.198,
-    "state": "紅柱縮小（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 15.59,
-   "ma60": 15.62,
-   "prev_high_date": "2026-12-08",
-   "positives": [
-    "增量 2.4 倍"
-   ],
-   "warnings": [
-    "長上影回落",
-    "外資＋投信賣超"
-   ],
-   "news": []
-  },
-  {
-   "code": "3051",
-   "name": "力特",
-   "market": "上市",
-   "group": "警報",
-   "state": "觸壓回落",
-   "close": 23.9,
-   "chg": -2.85,
-   "high60_prev": 25.15,
-   "dist": 4.97,
-   "vol": 12009.0,
-   "vol_r5": 1.05,
-   "vol_r10": 2.05,
-   "patterns": [
-    "帶上影線測壓"
-   ],
-   "foreign": 351,
-   "trust": 0,
-   "insti3": 376,
-   "rsi6": 78.8,
-   "rsi12": 70.7,
-   "rsi_cross": null,
-   "macd": {
-    "dif": 0.961,
-    "dea": 0.002,
-    "osc": 0.959,
-    "state": "紅柱縮小（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 18.84,
-   "ma60": 20.5,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "外資＋投信買超"
-   ],
-   "warnings": [
-    "RSI 過熱",
-    "長上影回落"
-   ],
-   "news": []
-  },
-  {
-   "code": "4105",
-   "name": "東洋",
-   "market": "上櫃",
-   "group": "待觀察",
-   "state": "觸壓回落",
-   "close": 84.5,
-   "chg": -0.35,
-   "high60_prev": 84.9,
-   "dist": 0.47,
-   "vol": 2242.0,
-   "vol_r5": 1.9,
-   "vol_r10": 2.49,
-   "patterns": [],
-   "foreign": 145,
-   "trust": -5,
-   "insti3": 806,
-   "rsi6": 74.1,
-   "rsi12": 64.8,
-   "rsi_cross": "低檔正交叉",
-   "macd": {
-    "dif": 0.547,
-    "dea": 0.176,
-    "osc": 0.371,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 81.05,
-   "ma60": 80.47,
-   "prev_high_date": "2026-12-10",
-   "positives": [
-    "增量 1.9 倍",
-    "外資＋投信買超",
-    "MACD 紅柱放大（零軸上）",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱"
-   ],
-   "news": []
-  },
-  {
-   "code": "2633",
-   "name": "台灣高鐵",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 25.4,
-   "chg": -0.2,
-   "high60_prev": 26.65,
-   "dist": 4.69,
-   "vol": 3578.0,
-   "vol_r5": 0.67,
-   "vol_r10": 0.56,
-   "patterns": [
-    "平台整理"
-   ],
-   "foreign": 230,
-   "trust": 1036,
-   "insti3": 3481,
-   "rsi6": 56.6,
-   "rsi12": 50.5,
-   "rsi_cross": "低檔正交叉",
-   "macd": {
-    "dif": -0.152,
-    "dea": -0.174,
-    "osc": 0.022,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 25.33,
-   "ma60": 25.71,
-   "prev_high_date": "2026-10-27",
-   "positives": [
-    "外資＋投信買超",
-    "RSI 低檔正交叉",
-    "MACD 紅柱放大",
-    "型態佳"
-   ],
-   "warnings": [],
    "news": []
   },
   {
    "code": "8415",
    "name": "大國鋼",
    "market": "上櫃",
-   "group": "待觀察",
+   "group": "黃色留意",
    "state": "即將挑戰",
    "close": 50.7,
    "chg": 0.0,
    "high60_prev": 51.9,
    "dist": 2.31,
+   "score": 51,
+   "score_breakdown": {
+    "距前高": 13.4,
+    "量能": 9.1,
+    "法人": 15.2,
+    "趨勢型態": 10,
+    "RSI健康": 7.1,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "量比未達 1",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 3459.0,
    "vol_r5": 0.91,
    "vol_r10": 0.77,
@@ -943,94 +941,78 @@
    "ma60": 39.04,
    "prev_high_date": "2026-12-10",
    "positives": [
-    "外資＋投信買超",
+    "法人買超",
     "型態佳",
     "站上月季線"
    ],
    "warnings": [
     "RSI 過熱"
    ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
    "news": []
   },
   {
-   "code": "6782",
-   "name": "視陽",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 337.5,
-   "chg": -0.88,
-   "high60_prev": 351.5,
-   "dist": 3.98,
-   "vol": 605.0,
-   "vol_r5": 0.82,
-   "vol_r10": 0.87,
-   "patterns": [
-    "帶上影線測壓",
-    "底部墊高"
+   "code": "8272",
+   "name": "全景軟體",
+   "market": "上櫃",
+   "group": "黃色留意",
+   "state": "觸壓回落",
+   "close": 125.5,
+   "chg": 0.4,
+   "high60_prev": 127.0,
+   "dist": 1.18,
+   "score": 48,
+   "score_breakdown": {
+    "距前高": 19.1,
+    "量能": 10.9,
+    "法人": 10.4,
+    "趨勢型態": 10,
+    "RSI健康": 5.5,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
    ],
-   "foreign": -16,
-   "trust": 70,
-   "insti3": 182,
-   "rsi6": 71.8,
-   "rsi12": 69.4,
-   "rsi_cross": null,
+   "counter_trend": false,
+   "vol": 1307.0,
+   "vol_r5": 1.09,
+   "vol_r10": 1.7,
+   "patterns": [
+    "帶上影線測壓"
+   ],
+   "foreign": 7,
+   "trust": 0,
+   "insti3": 52,
+   "rsi6": 77.3,
+   "rsi12": 69.7,
+   "rsi_cross": "走平向上",
    "macd": {
-    "dif": 17.575,
-    "dea": 15.434,
-    "osc": 2.141,
-    "state": "紅柱縮小（零軸上）"
+    "dif": 9.456,
+    "dea": 5.914,
+    "osc": 3.542,
+    "state": "紅柱放大（零軸上）"
    },
    "divergence": [],
-   "ma20": 305.6,
-   "ma60": 270.1,
+   "ma20": 96.5,
+   "ma60": 79.98,
    "prev_high_date": "2026-12-10",
    "positives": [
-    "外資＋投信買超",
-    "型態佳",
+    "MACD 紅柱放大（零軸上）",
     "站上月季線"
    ],
    "warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "長上影回落"
    ],
-   "news": []
-  },
-  {
-   "code": "3609",
-   "name": "三一東林",
-   "market": "上櫃",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 36.5,
-   "chg": -0.14,
-   "high60_prev": 37.2,
-   "dist": 1.88,
-   "vol": 474.0,
-   "vol_r5": 0.64,
-   "vol_r10": 0.71,
-   "patterns": [],
-   "foreign": 116,
-   "trust": 0,
-   "insti3": 95,
-   "rsi6": 74.7,
-   "rsi12": 74.3,
-   "rsi_cross": "正交叉",
-   "macd": {
-    "dif": 2.49,
-    "dea": 2.136,
-    "osc": 0.354,
-    "state": "紅柱縮小（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 31.94,
-   "ma60": 27.33,
-   "prev_high_date": "2026-12-04",
-   "positives": [
-    "外資＋投信買超",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱"
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱",
+    "長上影回落"
    ],
    "news": []
   },
@@ -1038,12 +1020,28 @@
    "code": "5521",
    "name": "工信",
    "market": "上市",
-   "group": "待觀察",
+   "group": "黃色留意",
    "state": "即將挑戰",
    "close": 11.7,
    "chg": -1.27,
    "high60_prev": 12.15,
    "dist": 3.7,
+   "score": 43,
+   "score_breakdown": {
+    "距前高": 6.5,
+    "量能": 8.3,
+    "法人": 11.2,
+    "趨勢型態": 10,
+    "RSI健康": 10.7,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "量比未達 1",
+    "好訊號不足 3 個",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
    "vol": 1804.0,
    "vol_r5": 0.83,
    "vol_r10": 1.03,
@@ -1073,6 +1071,486 @@
    "warnings": [
     "外資＋投信賣超"
    ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "外資＋投信賣超"
+   ],
+   "news": []
+  },
+  {
+   "code": "3609",
+   "name": "三一東林",
+   "market": "上櫃",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 36.5,
+   "chg": -0.14,
+   "high60_prev": 37.2,
+   "dist": 1.88,
+   "score": 41,
+   "score_breakdown": {
+    "距前高": 15.6,
+    "量能": 6.4,
+    "法人": 12.0,
+    "趨勢型態": 5,
+    "RSI健康": 6.3,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "量比未達 1",
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 474.0,
+   "vol_r5": 0.64,
+   "vol_r10": 0.71,
+   "patterns": [],
+   "foreign": 116,
+   "trust": 0,
+   "insti3": 95,
+   "rsi6": 74.7,
+   "rsi12": 74.3,
+   "rsi_cross": "正交叉",
+   "macd": {
+    "dif": 2.49,
+    "dea": 2.136,
+    "osc": 0.354,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 31.94,
+   "ma60": 27.33,
+   "prev_high_date": "2026-12-04",
+   "positives": [
+    "法人買超",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
+   "news": []
+  },
+  {
+   "code": "6782",
+   "name": "視陽",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 337.5,
+   "chg": -0.88,
+   "high60_prev": 351.5,
+   "dist": 3.98,
+   "score": 40,
+   "score_breakdown": {
+    "距前高": 5.1,
+    "量能": 8.2,
+    "法人": 13.0,
+    "趨勢型態": 10,
+    "RSI健康": 7.4,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "量比未達 1",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 605.0,
+   "vol_r5": 0.82,
+   "vol_r10": 0.87,
+   "patterns": [
+    "帶上影線測壓",
+    "底部墊高"
+   ],
+   "foreign": -16,
+   "trust": 70,
+   "insti3": 182,
+   "rsi6": 71.8,
+   "rsi12": 69.4,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 17.575,
+    "dea": 15.434,
+    "osc": 2.141,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 305.6,
+   "ma60": 270.1,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "法人買超",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
+   "news": []
+  },
+  {
+   "code": "2849",
+   "name": "安泰銀",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "觸壓回落",
+   "close": 16.8,
+   "chg": -1.18,
+   "high60_prev": 17.3,
+   "dist": 2.89,
+   "score": 39,
+   "score_breakdown": {
+    "距前高": 10.5,
+    "量能": 20,
+    "法人": 7.2,
+    "趨勢型態": 0,
+    "RSI健康": 9.0,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "好訊號不足 3 個",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 1340.0,
+   "vol_r5": 2.39,
+   "vol_r10": 3.6,
+   "patterns": [
+    "帶上影線測壓"
+   ],
+   "foreign": -564,
+   "trust": 0,
+   "insti3": -378,
+   "rsi6": 67.1,
+   "rsi12": 62.2,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 0.349,
+    "dea": 0.151,
+    "osc": 0.198,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 15.59,
+   "ma60": 15.62,
+   "prev_high_date": "2026-12-08",
+   "positives": [
+    "增量 2.4 倍"
+   ],
+   "warnings": [
+    "長上影回落",
+    "外資＋投信賣超"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "長上影回落",
+    "外資＋投信賣超"
+   ],
+   "news": []
+  },
+  {
+   "code": "5213",
+   "name": "亞昕",
+   "market": "上櫃",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 20.35,
+   "chg": -2.16,
+   "high60_prev": 21.25,
+   "dist": 4.24,
+   "score": 38,
+   "score_breakdown": {
+    "距前高": 3.8,
+    "量能": 20,
+    "法人": 10.6,
+    "趨勢型態": 5,
+    "RSI健康": 6.8,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "距前高超過 3%",
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 2036.0,
+   "vol_r5": 3.53,
+   "vol_r10": 5.49,
+   "patterns": [],
+   "foreign": -235,
+   "trust": 0,
+   "insti3": 121,
+   "rsi6": 73.4,
+   "rsi12": 65.2,
+   "rsi_cross": null,
+   "macd": {
+    "dif": -0.075,
+    "dea": -0.41,
+    "osc": 0.335,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 18.47,
+   "ma60": 19.57,
+   "prev_high_date": "2026-09-18",
+   "positives": [
+    "增量 3.5 倍",
+    "MACD 紅柱放大"
+   ],
+   "warnings": [
+    "RSI 過熱",
+    "外資＋投信賣超"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱",
+    "外資＋投信賣超"
+   ],
+   "news": []
+  },
+  {
+   "code": "1477",
+   "name": "聚陽",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "觸壓回落",
+   "close": 267.5,
+   "chg": -1.65,
+   "high60_prev": 280.5,
+   "dist": 4.63,
+   "score": 36,
+   "score_breakdown": {
+    "距前高": 1.8,
+    "量能": 11.2,
+    "法人": 9.0,
+    "趨勢型態": 10,
+    "RSI健康": 8.5,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "好訊號不足 3 個",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 2396.0,
+   "vol_r5": 1.12,
+   "vol_r10": 0.79,
+   "patterns": [
+    "帶上影線測壓",
+    "底部墊高"
+   ],
+   "foreign": 43,
+   "trust": -16,
+   "insti3": -232,
+   "rsi6": 65.0,
+   "rsi12": 68.6,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 14.634,
+    "dea": 11.924,
+    "osc": 2.71,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 241.93,
+   "ma60": 216.08,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "長上影回落"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "長上影回落"
+   ],
+   "news": []
+  },
+  {
+   "code": "3051",
+   "name": "力特",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "觸壓回落",
+   "close": 23.9,
+   "chg": -2.85,
+   "high60_prev": 25.15,
+   "dist": 4.97,
+   "score": 18,
+   "score_breakdown": {
+    "距前高": 0.1,
+    "量能": 10.5,
+    "法人": 10.3,
+    "趨勢型態": 0,
+    "RSI健康": 4.9,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "距前高超過 3%",
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 12009.0,
+   "vol_r5": 1.05,
+   "vol_r10": 2.05,
+   "patterns": [
+    "帶上影線測壓"
+   ],
+   "foreign": 351,
+   "trust": 0,
+   "insti3": 376,
+   "rsi6": 78.8,
+   "rsi12": 70.7,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 0.961,
+    "dea": 0.002,
+    "osc": 0.959,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 18.84,
+   "ma60": 20.5,
+   "prev_high_date": "2026-12-10",
+   "positives": [],
+   "warnings": [
+    "RSI 過熱",
+    "長上影回落"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱",
+    "長上影回落"
+   ],
+   "news": []
+  },
+  {
+   "code": "2633",
+   "name": "台灣高鐵",
+   "market": "上市",
+   "group": "待觀察",
+   "state": "即將挑戰",
+   "close": 25.4,
+   "chg": -0.2,
+   "high60_prev": 26.65,
+   "dist": 4.69,
+   "score": 56,
+   "score_breakdown": {
+    "距前高": 1.5,
+    "量能": 6.7,
+    "法人": 19.7,
+    "趨勢型態": 15,
+    "RSI健康": 12.7,
+    "警訊扣分": 0
+   },
+   "missing": [
+    "距前高超過 3%",
+    "量比未達 1"
+   ],
+   "counter_trend": false,
+   "vol": 3578.0,
+   "vol_r5": 0.67,
+   "vol_r10": 0.56,
+   "patterns": [
+    "平台整理"
+   ],
+   "foreign": 230,
+   "trust": 1036,
+   "insti3": 3481,
+   "rsi6": 56.6,
+   "rsi12": 50.5,
+   "rsi_cross": "低檔正交叉",
+   "macd": {
+    "dif": -0.152,
+    "dea": -0.174,
+    "osc": 0.022,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 25.33,
+   "ma60": 25.71,
+   "prev_high_date": "2026-10-27",
+   "positives": [
+    "法人買超",
+    "RSI 低檔正交叉",
+    "MACD 紅柱放大",
+    "型態佳"
+   ],
+   "warnings": [],
+   "red_warnings": [],
+   "yellow_warnings": [],
+   "news": []
+  },
+  {
+   "code": "2501",
+   "name": "國建",
+   "market": "上市",
+   "group": "待觀察",
+   "state": "即將挑戰",
+   "close": 22.0,
+   "chg": -3.72,
+   "high60_prev": 23.05,
+   "dist": 4.56,
+   "score": 53,
+   "score_breakdown": {
+    "距前高": 2.2,
+    "量能": 11.1,
+    "法人": 16.8,
+    "趨勢型態": 10,
+    "RSI健康": 12.7,
+    "警訊扣分": 0
+   },
+   "missing": [
+    "距前高超過 3%"
+   ],
+   "counter_trend": false,
+   "vol": 2540.0,
+   "vol_r5": 1.11,
+   "vol_r10": 1.25,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": 227,
+   "trust": 0,
+   "insti3": 1735,
+   "rsi6": 53.4,
+   "rsi12": 56.5,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 0.409,
+    "dea": 0.281,
+    "osc": 0.128,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 21.39,
+   "ma60": 20.93,
+   "prev_high_date": "2026-12-10",
+   "positives": [
+    "法人買超",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [],
+   "red_warnings": [],
+   "yellow_warnings": [],
    "news": []
   },
   {
@@ -1085,6 +1563,20 @@
    "chg": -0.8,
    "high60_prev": 129.5,
    "dist": 3.86,
+   "score": 45,
+   "score_breakdown": {
+    "距前高": 5.7,
+    "量能": 17.0,
+    "法人": 13.5,
+    "趨勢型態": 0,
+    "RSI健康": 9.0,
+    "警訊扣分": 0
+   },
+   "missing": [
+    "距前高超過 3%",
+    "好訊號不足 3 個"
+   ],
+   "counter_trend": false,
    "vol": 1724.0,
    "vol_r5": 1.7,
    "vol_r10": 2.12,
@@ -1107,9 +1599,11 @@
    "prev_high_date": "2026-09-11",
    "positives": [
     "增量 1.7 倍",
-    "外資＋投信買超"
+    "法人買超"
    ],
    "warnings": [],
+   "red_warnings": [],
+   "yellow_warnings": [],
    "news": []
   }
  ]
