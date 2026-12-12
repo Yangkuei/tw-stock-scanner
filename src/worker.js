@@ -28,6 +28,7 @@ export default {
       }
     }
     if (url.pathname === "/api/telegram-test") return telegramTest(env);
+    if (url.pathname === "/api/status") return json(await status(env));
     return env.ASSETS.fetch(req);
   },
 
@@ -244,4 +245,25 @@ async function kickBatch(env) {
     headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "tw-stock-scanner" },
     body: JSON.stringify({ ref: "main" }),
   });
+}
+
+/* ---------------- 狀態檢查（不會觸發任何動作） ---------------- */
+async function status(env) {
+  const out = { checkedAt: taipeiNow().hms };
+  if (!env.GITHUB_TOKEN) out.github = "沒有設定 GITHUB_TOKEN";
+  else {
+    const r = await fetch("https://api.github.com/repos/Yangkuei/tw-stock-scanner/actions/workflows/batch.yml", {
+      headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "tw-stock-scanner" },
+    });
+    out.github = r.ok ? "金鑰有效" : `金鑰無效或過期（GitHub 回應 ${r.status}）`;
+    const exp = r.headers.get("github-authentication-token-expiration");
+    if (exp) out.githubTokenExpires = exp;
+  }
+  if (!env.TELEGRAM_BOT_TOKEN) out.telegram = "沒有設定 TELEGRAM_BOT_TOKEN";
+  else {
+    const t = await tg(env, "getMe", {});
+    out.telegram = t.ok ? `機器人正常（@${t.result.username}）` : `機器人金鑰有問題：${t.description || ""}`;
+  }
+  out.telegramChatId = env.TELEGRAM_CHAT_ID ? "已設定" : "沒有設定";
+  return out;
 }
