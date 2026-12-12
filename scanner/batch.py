@@ -318,7 +318,8 @@ def check_previous(report_items, ind, today):
     close = ind["raw_close"].iloc[-1]
     high = ind["high"].iloc[-1]
     result = {"date": prev.get("date"), "groups": {}}
-    for g in ("優質觀察", "警報"):
+    # 新分類四組；舊 archive 的「警報」也一併驗證，過渡期不漏
+    for g in ("優質觀察", "紅色警報", "黃色留意", "警報"):
         rows = []
         for it in prev.get("items", []):
             if it["group"] != g or it["code"] not in close.index:
@@ -338,6 +339,49 @@ def check_previous(report_items, ind, today):
             "stocks": rows,
         }
     return result
+
+
+def validation_stats(ind):
+    """累計驗證：歷次 archive 名單在 1／5／10 個交易日後，站上前高比例與平均漲跌。
+    只用已發生的行情；天數未到的名單不計。舊分類期間的優質定義與新版不同，介面會註明累積中。"""
+    dates = list(ind["close"].index)
+    pos = {d.strftime("%Y-%m-%d"): i for i, d in enumerate(dates)}
+    close = ind["raw_close"]
+    horizons = (1, 5, 10)
+    agg = {g: {h: {"n": 0, "broke": 0, "chg_sum": 0.0} for h in horizons}
+           for g in ("優質觀察", "紅色警報")}
+    reports = 0
+    for p in sorted(ARCHIVE.glob("report_*.json")):
+        rep = load_json(p, {})
+        i0 = pos.get(rep.get("date", ""))
+        if i0 is None:
+            continue
+        reports += 1
+        for it in rep.get("items", []):
+            g = it.get("group")
+            if g == "警報":
+                g = "紅色警報"          # 舊分類警報併入紅色警報統計（過渡期）
+            if g not in agg or it["code"] not in close.columns:
+                continue
+            for h in horizons:
+                j = i0 + h
+                if j >= len(dates):
+                    continue
+                c = close[it["code"]].iloc[j]
+                if pd.isna(c) or not it.get("close"):
+                    continue
+                a = agg[g][h]
+                a["n"] += 1
+                a["broke"] += int(c > it["high60_prev"])
+                a["chg_sum"] += (c / it["close"] - 1) * 100
+    out = {"reports": reports, "groups": {}}
+    for g, hs in agg.items():
+        out["groups"][g] = {str(h): {
+            "count": a["n"],
+            "broke_rate": round(a["broke"] / a["n"] * 100, 1) if a["n"] else None,
+            "avg_chg": round(a["chg_sum"] / a["n"], 2) if a["n"] else None,
+        } for h, a in hs.items()}
+    return out
 
 
 # ---------------------------------------------------------------- 主流程
@@ -419,8 +463,11 @@ def main():
     taiex = taiex[taiex.index <= pd.Timestamp(today)]
 
     pool = analyze.make_pool(ind, names, markets, problems, insti_hist, news)
-    items = analyze.analyze_report(ind, names, markets, problems, insti_hist, news)
     market = analyze.market_summary(ind, taiex)
+    market_weak = bool(market.get("taiex") and market.get("taiex_ma20")
+                       and market["taiex"] < market["taiex_ma20"])
+    items = analyze.analyze_report(ind, names, markets, problems, insti_hist, news,
+                                   market_weak=market_weak)
 
     if today.isoformat() in status.get("tpex_missing", []):
         run_info["warnings"].append("今日上櫃行情抓不到，報告只含上市股票")
@@ -432,10 +479,12 @@ def main():
     save_json(OUT / "pool.json", {
         "date": today.isoformat(), **run_info, "count": len(pool), "stocks": pool,
     })
-    groups = {g: sum(1 for i in items if i["group"] == g) for g in ("優質觀察", "警報", "待觀察")}
+    groups = {g: sum(1 for i in items if i["group"] == g)
+              for g in ("優質觀察", "紅色警報", "黃色留意", "待觀察")}
     report = {
         "date": today.isoformat(), **run_info, "market": market, "counts": groups,
         "previous_check": check_previous(items, ind, today),
+        "validation": validation_stats(ind),
         "items": items, "rules": rules,
         "note": "本報告為公開資料的程式篩選結果，非投資建議。",
     }

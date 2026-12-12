@@ -33,6 +33,16 @@ h1{font-size:19px;font-weight:600;margin:0}
 .name{font-weight:600}.price{font-weight:600;white-space:nowrap}
 .chip{display:inline-block;font-size:12px;padding:1px 9px;border-radius:999px;margin:6px 5px 0 0;background:var(--chip);color:var(--sub)}
 .chip.g{background:var(--up-bg);color:var(--up)}.chip.w{background:var(--warn-bg);color:var(--warn)}
+.chip.r{background:var(--up);color:#fff;font-weight:600}.chip.n{background:var(--chip);color:var(--sub)}
+.card.q{border-left:4px solid var(--up)}.card.red{border-left:4px solid var(--up);background:var(--up-bg)}
+.card.yellow{border-left:4px solid #e0a800}
+.score{display:flex;align-items:center;gap:8px;margin:7px 0 2px;font-size:12.5px;color:var(--sub)}
+.score .bar{flex:1;height:7px;border-radius:99px;background:var(--chip);overflow:hidden}
+.score .bar i{display:block;height:100%;background:var(--up);border-radius:99px}
+.score .bar i.y{background:#e0a800}.score .bar i.r{background:var(--up);opacity:.55}
+.gtabs{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:6px 0 10px}
+.gtabs button{font:inherit;font-size:13px;padding:7px 0;border-radius:9px;border:1px solid var(--line);background:var(--card);color:var(--sub);cursor:pointer}
+.gtabs button.on{font-weight:700;color:var(--text);border-color:var(--text);box-shadow:inset 0 -3px 0 var(--text)}
 .state{font-size:12px;padding:0 8px;border-radius:999px;background:var(--chip);color:var(--sub);margin-left:4px;font-weight:400}
 .stock{cursor:pointer}
 .detail{margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
@@ -69,8 +79,11 @@ footer{color:var(--mute);font-size:12px;text-align:center;margin-top:18px}
   <footer>資料來源：臺灣證券交易所、證券櫃檯買賣中心公開資料。程式篩選結果，非投資建議。</footer>
 </div>
 <script>
-const GROUPS = ["優質觀察", "警報", "待觀察"];
+const GROUPS = ["優質觀察", "紅色警報", "黃色留意", "待觀察"];
+const GLABEL = { "優質觀察": "優質", "紅色警報": "紅警", "黃色留意": "黃留意", "待觀察": "待觀察" };
+const SORTS = [["score", "評分"], ["dist", "距前高"], ["vol_r5", "量比"], ["insti3", "法人3日"], ["rsi6", "RSI"]];
 const S = { tab: "post", sub: "stock", group: null, open: null, report: null, pool: null, bars: null,
+  query: "", sort: "score",
   etf: null, etfDetail: null, etfBars: null, etfCat: "全部", etfQuery: "", etfOpen: null, yearOpen: null };
 try { S.tab = localStorage.getItem("tab") || "post"; S.sub = localStorage.getItem("sub") || "stock"; } catch (e) {}
 
@@ -96,7 +109,7 @@ async function load() {
     return;
   }
   const c = S.report.counts || {};
-  S.group = GROUPS.find((g) => c[g] > 0 && g !== "待觀察") || GROUPS.find((g) => c[g] > 0) || "優質觀察";
+  S.group = GROUPS.find((g) => c[g] > 0) || "優質觀察";
   const d = S.report.date.slice(5).replace("-", "/");
   $("#dataDate").textContent = `${d} 收盤資料`;
   render();
@@ -128,11 +141,46 @@ function postHTML() {
   </div>`;
   h += prevHTML(R.previous_check);
   const c = R.counts || {};
-  h += `<div class="seg">${GROUPS.map((g) => `<button data-group="${g}" class="${g === S.group ? "on" : ""}">${g === "優質觀察" ? "優質" : g} ${c[g] ?? 0}</button>`).join("")}</div>`;
-  const items = R.items.filter((i) => i.group === S.group);
-  if (!items.length) h += `<div class="empty">今天沒有「${S.group}」的股票。</div>`;
-  items.forEach((i) => (h += stockCard(i)));
+  h += `<input id="stockq" class="search" type="search" placeholder="搜尋代號或名稱，例如 1210、大成" value="${esc(S.query)}" autocomplete="off">`;
+  h += `<div class="pills">${SORTS.map(([k, label]) =>
+    `<button data-sort="${k}" class="${k === S.sort ? "on" : ""}">${label}</button>`).join("")}</div>`;
+  h += `<div class="gtabs">${GROUPS.map((g) =>
+    `<button data-group="${g}" class="${g === S.group ? "on" : ""}">${GLABEL[g]} ${c[g] ?? 0}</button>`).join("")}</div>`;
+  h += `<div id="stockBody">${stockBodyHTML()}</div>`;
+  h += validationHTML(R.validation);
   return h;
+}
+
+function stockBodyHTML() {
+  const R = S.report;
+  const q = S.query.trim().toUpperCase();
+  let items = q
+    ? R.items.filter((i) => i.code.includes(q) || i.name.toUpperCase().includes(q))
+    : R.items.filter((i) => i.group === S.group);
+  const key = S.sort;
+  items = [...items].sort((a, b) => key === "dist"
+    ? (a.dist ?? 99) - (b.dist ?? 99)
+    : (b[key] ?? -Infinity) - (a[key] ?? -Infinity));
+  if (!items.length)
+    return `<div class="empty">${q ? `找不到「${esc(S.query)}」（只搜尋今天接近前高的名單）。` : `今天沒有「${S.group}」的股票。`}</div>`;
+  return (q ? `<div class="lbl">搜尋結果 ${items.length} 檔（跨分組）</div>` : "") +
+    items.map(stockCard).join("");
+}
+
+function validationHTML(v) {
+  if (!v || !v.groups) return "";
+  const line = (g) => {
+    const hs = v.groups[g] || {};
+    const parts = [1, 5, 10].map((h) => {
+      const x = hs[h] || hs[String(h)];
+      return x && x.count ? `${h}日 ${x.count}檔・站上前高 ${x.broke_rate}%・平均 ${sign(x.avg_chg)}%` : `${h}日 累積中`;
+    });
+    return `<div style="font-size:13.5px">${g}：${parts.join("；")}</div>`;
+  };
+  return `<div class="card"><div class="row"><span class="sub">累計驗證</span>
+    <span class="mute">共 ${v.reports ?? 0} 份報告</span></div>
+    ${line("優質觀察")}${line("紅色警報")}
+    <div class="mute" style="margin-top:2px">舊分類期間的警報併入紅色警報；樣本累積中，數字僅供檢視規則，不是績效保證。</div></div>`;
 }
 
 function prevHTML(p) {
@@ -143,16 +191,22 @@ function prevHTML(p) {
     return `${g} ${x.count} 檔 → ${x.close_above_high} 檔站上前高，平均 <span class="${cls(x.avg_chg)}">${sign(x.avg_chg)}%</span>`;
   };
   return `<div class="card"><div class="row"><span class="sub">昨日名單驗證</span><span class="mute">${esc((p.date || "").slice(5).replace("-", "/"))} 名單</span></div>
-    <div style="font-size:14px">${line("優質觀察")}</div><div style="font-size:14px">${line("警報")}</div></div>`;
+    <div style="font-size:14px">${line("優質觀察")}</div>
+    <div style="font-size:14px">${(p.groups["紅色警報"]?.count ? line("紅色警報") : line("警報"))}</div></div>`;
 }
 
 function stockCard(i) {
   const open = S.open === i.code;
   const chips = i.positives.map((t) => `<span class="chip g">${esc(t)}</span>`).join("") +
-    i.warnings.map((t) => `<span class="chip w">${esc(t)}</span>`).join("");
-  let h = `<div class="card stock" data-code="${i.code}">
-    <div class="row"><span><span class="name">${i.code} ${esc(i.name)}</span><span class="state">${esc(i.state)}</span></span>
+    (i.red_warnings || []).map((t) => `<span class="chip r">${esc(t)}</span>`).join("") +
+    (i.yellow_warnings || (i.red_warnings ? [] : i.warnings)).map((t) => `<span class="chip w">${esc(t)}</span>`).join("") +
+    (i.missing || []).map((t) => `<span class="chip n">差：${esc(t)}</span>`).join("");
+  const gcls = i.group === "優質觀察" ? "q" : i.group === "紅色警報" ? "red" : i.group === "黃色留意" ? "yellow" : "";
+  const barCls = i.group === "紅色警報" ? "r" : i.group === "黃色留意" ? "y" : "";
+  let h = `<div class="card stock ${gcls}" data-code="${i.code}">
+    <div class="row"><span><span class="name">${i.code} ${esc(i.name)}</span><span class="state">${esc(i.state)}</span>${i.counter_trend ? `<span class="state">逆勢</span>` : ""}</span>
     <span class="price ${cls(i.chg)}">${num(i.close)} ${sign(i.chg)}%</span></div>
+    ${i.score != null ? `<div class="score"><span>評分</span><div class="bar"><i class="${barCls}" style="width:${i.score}%"></i></div><b>${i.score}</b></div>` : ""}
     <div class="row sub"><span>前高 ${num(i.high60_prev)}・${i.dist <= 0 ? "已突破 " + num(-i.dist) : "距前高 " + num(i.dist)}%</span><span>量比 ${num(i.vol_r5, 1)}</span></div>
     <div class="row sub"><span>外資 ${net(i.foreign)}・投信 ${net(i.trust)}</span><span>RSI ${num(i.rsi6, 0)}/${num(i.rsi12, 0)}</span></div>
     ${chips}`;
@@ -169,7 +223,10 @@ function stockCard(i) {
         <div><span>背離</span><span>${esc(i.divergence.join("、") || "無")}</span></div>
         <div><span>月線／季線</span><span>${num(i.ma20)}／${num(i.ma60)}</span></div>
         <div><span>前高日期</span><span>${esc(i.prev_high_date.slice(5).replace("-", "/"))}</span></div>
+        <div><span>分組</span><span>${esc(i.group)}</span></div>
       </div>
+      ${i.score_breakdown ? `<div class="sub" style="margin-top:6px">評分明細：${Object.entries(i.score_breakdown)
+        .map(([k, v]) => `${esc(k)} ${v > 0 ? "+" : ""}${v}`).join("・")}</div>` : ""}
       ${i.patterns.length ? `<div class="sub" style="margin-top:6px">型態：${esc(i.patterns.join("、"))}</div>` : ""}
       ${i.news.length ? `<div class="sub" style="margin-top:6px">公告：${i.news.map(esc).join("；")}</div>` : ""}
     </div>`;
@@ -489,6 +546,8 @@ document.addEventListener("click", (e) => {
   if (yr) { S.yearOpen = S.yearOpen === yr.dataset.year ? null : yr.dataset.year; return renderETF(); }
   const grp = e.target.closest("[data-group]");
   if (grp) { S.group = grp.dataset.group; S.open = null; return render(); }
+  const srt = e.target.closest("[data-sort]");
+  if (srt) { S.sort = srt.dataset.sort; return render(); }
   const st = e.target.closest(".stock");
   if (st) { S.open = S.open === st.dataset.code ? null : st.dataset.code; render(); }
 });
@@ -497,6 +556,11 @@ window.addEventListener("resize", () => {
   else if (S.open) drawChart(S.open, openLevel());
 });
 document.addEventListener("input", (e) => {
+  if (e.target.id === "stockq") {
+    S.query = e.target.value.trim();
+    $("#stockBody").innerHTML = stockBodyHTML();
+    return;
+  }
   if (e.target.id !== "etfq") return;
   S.etfQuery = e.target.value.trim();
   $("#etfBody").innerHTML = etfBodyHTML();

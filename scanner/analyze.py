@@ -159,7 +159,8 @@ def make_pool(ind, names, markets, problems, insti_hist, news):
 
 
 # ---------------------------------------------------------------- 盤後分析
-def analyze_report(ind, names, markets, problems, insti_hist, news, min_vol=None, is_etf=False, codes=None):
+def analyze_report(ind, names, markets, problems, insti_hist, news, min_vol=None, is_etf=False, codes=None,
+                   market_weak=False):
     min_vol = C.MIN_AVG_VOL if min_vol is None else min_vol
     t = len(ind["close"]) - 1
     dates = ind["close"].index
@@ -251,11 +252,16 @@ def analyze_report(ind, names, markets, problems, insti_hist, news, min_vol=None
         hot = not is_etf and c >= C.HOT_PRICE and ind["ret20"][code].iloc[t] >= C.HOT_RET20
         locked = c >= limit_up(prev) and c == h
 
-        positives, warnings, severe = [], [], []
+        dist = (hp - c) / hp
+        insti_today = (foreign + trust) if ins else None
+        # 法人標籤看強度：合計太小（例如 +27 張）不標買超，避免誤導
+        insti_buy = bool(insti_today is not None and insti_today >= C.INSTI_BUY_MIN
+                         and v > 0 and insti_today / v >= C.INSTI_BUY_VOL_RATIO)
+        positives, yellow, red = [], [], []
         if r5 >= C.VOL_BREAKOUT_RATIO:
             positives.append(f"增量 {r5:.1f} 倍")
-        if ins and foreign + trust > 0:
-            positives.append("外資＋投信買超")
+        if insti_buy:
+            positives.append("法人買超")
         if r6 < C.RSI_OVERBOUGHT and cross:
             positives.append(f"RSI {cross}")
         if macd_state.startswith("紅柱放大") or macd_state.startswith("綠柱縮小"):
@@ -265,41 +271,85 @@ def analyze_report(ind, names, markets, problems, insti_hist, news, min_vol=None
         if not np.isnan(ma60) and c > ma20 > ma60:
             positives.append("站上月季線")
 
+        # 紅色警報：真的危險（問題股、利空、縮量突破／試壓、法人連賣、RSI 極高）
+        # 黃色留意：要小心但不至於直接排除（背離、長上影、RSI 偏高、單日法人賣超等）
         if r5 < C.VOL_SHRINK_RATIO and state != "即將挑戰":
-            severe.append("縮量" + ("突破" if state == "突破收盤" else "試壓"))
-        if divergence:
-            severe += divergence
-        if r6 >= C.RSI_OVERBOUGHT or r12 >= C.RSI_OVERBOUGHT:
-            warnings.append("RSI 過熱")
+            red.append("縮量" + ("突破" if state == "突破收盤" else "試壓"))
+        yellow += divergence
+        if r6 >= C.RSI_SEVERE or r12 >= C.RSI_SEVERE:
+            red.append("RSI 過熱")
+        elif r6 >= C.RSI_OVERBOUGHT or r12 >= C.RSI_OVERBOUGHT:
+            yellow.append("RSI 過熱")
         if state == "觸壓回落" and "帶上影線測壓" in patterns:
-            warnings.append("長上影回落")
+            yellow.append("長上影回落")
         if streak >= C.INSTI_SELL_STREAK:
-            severe.append(f"法人連 {streak} 日賣超")
-        elif ins and foreign + trust < 0:
-            warnings.append("外資＋投信賣超")
+            red.append(f"法人連 {streak} 日賣超")
+        elif insti_today is not None and insti_today < 0:
+            yellow.append("外資＋投信賣超")
         if not np.isnan(ma20) and c < ma20:
-            warnings.append("跌破月線" + ("、季線" if not np.isnan(ma60) and c < ma60 else ""))
+            yellow.append("跌破月線" + ("、季線" if not np.isnan(ma60) and c < ma60 else ""))
         if hot:
-            warnings.append("高價飆股")
+            yellow.append("高價飆股")
         if locked:
-            warnings.append("漲停鎖死")
+            yellow.append("漲停鎖死")
         if news_bad:
-            severe.append("利空公告")
+            red.append("利空公告")
         if code in problems:
-            severe += problems[code]
+            red += problems[code]
+        warnings = red + yellow
 
-        if severe or len(warnings) >= 2:
-            group = "警報"
-        elif len(positives) >= 3 and "RSI 過熱" not in warnings and r5 >= C.VOL_SHRINK_RATIO:
+        if red:
+            group = "紅色警報"
+        elif (dist <= C.QUALITY_MAX_DIST and len(positives) >= 3
+              and r6 < C.RSI_OVERBOUGHT and r12 < C.RSI_OVERBOUGHT
+              and r5 >= C.VOL_SHRINK_RATIO and not yellow):
             group = "優質觀察"
+        elif yellow:
+            group = "黃色留意"
         else:
             group = "待觀察"
+
+        # 評分 0–100：距前高 25＋量能 20＋法人 20＋趨勢型態 20＋RSI 健康 15，再扣警訊
+        def clamp(x, lo, hi):
+            return max(lo, min(hi, x))
+        trend_pos = [p for p in positives if not p.startswith("增量") and p != "法人買超"]
+        insti_ref = insti3 if insti3 is not None else insti_today
+        rsi_max = max(r6, r12)
+        breakdown = {
+            "距前高": round(clamp(25 * (1 - dist / C.REPORT_MAX_DIST), 0, 25), 1),
+            "量能": round(clamp((r5 or 0) * 10, 0, 20), 1),
+            "法人": round(clamp(10 + (insti_ref / v * 10 if insti_ref is not None and v > 0 else 0), 0, 20), 1),
+            "趨勢型態": round(min(20, len(trend_pos) * 5), 1),
+            "RSI健康": round(15 if rsi_max < 50 else
+                             clamp(15 - (rsi_max - 50) * 0.35, 0, 15) if rsi_max < C.RSI_SEVERE else 0, 1),
+            "警訊扣分": -min(30, len(red) * 8) - min(12, len(yellow) * 4),
+        }
+        score = int(round(clamp(sum(breakdown.values()), 0, 100)))
+
+        missing = []
+        if group != "優質觀察":
+            if dist > C.QUALITY_MAX_DIST:
+                missing.append("距前高超過 3%")
+            if r5 < C.VOL_SHRINK_RATIO:
+                missing.append("量比未達 1")
+            if len(positives) < 3:
+                missing.append("好訊號不足 3 個")
+            if r6 >= C.RSI_OVERBOUGHT or r12 >= C.RSI_OVERBOUGHT:
+                missing.append("RSI 過熱")
+            if red:
+                missing.append("有紅色警報")
+            elif yellow:
+                missing.append("有黃色留意")
+        else:
+            missing.append("收盤站上前高" if dist > 0 else "隔日量能確認")
 
         items.append({
             "code": code, "name": names.get(code, ""), "market": markets.get(code, ""),
             "group": group, "state": state,
             "close": _f(c), "chg": _f(chg * 100), "high60_prev": _f(hp),
-            "dist": _f((hp - c) / hp * 100),
+            "dist": _f(dist * 100),
+            "score": score, "score_breakdown": breakdown, "missing": missing,
+            "counter_trend": bool(market_weak and group == "優質觀察"),
             "vol": _f(v, 0), "vol_r5": _f(r5), "vol_r10": _f(r10),
             "patterns": patterns,
             "foreign": foreign, "trust": trust, "insti3": insti3,
@@ -308,11 +358,12 @@ def analyze_report(ind, names, markets, problems, insti_hist, news, min_vol=None
             "divergence": divergence,
             "ma20": _f(ma20), "ma60": _f(ma60),
             "prev_high_date": hi_day.strftime("%Y-%m-%d") if hasattr(hi_day, "strftime") else str(hi_day),
-            "positives": positives, "warnings": severe + warnings,
+            "positives": positives, "warnings": warnings,
+            "red_warnings": red, "yellow_warnings": yellow,
             "news": news_bad[:3],
         })
-    order = {"優質觀察": 0, "警報": 1, "待觀察": 2}
-    items.sort(key=lambda x: (order[x["group"]], -len(x["positives"]), x["dist"]))
+    order = {"優質觀察": 0, "紅色警報": 1, "黃色留意": 2, "待觀察": 3}
+    items.sort(key=lambda x: (order[x["group"]], -x["score"], x["dist"]))
     return items
 
 

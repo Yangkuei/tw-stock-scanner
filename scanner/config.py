@@ -15,13 +15,17 @@ MIN_AVG_VOL = 500           # 5 日均量至少 500 張，排除冷門股
 
 # ---- 盤後分析 ----
 REPORT_MAX_DIST = 0.05      # 收盤距前高 5% 以內（含已突破）
+QUALITY_MAX_DIST = 0.03     # 優質觀察：距前高 3% 以內（或已突破），更遠的先列待觀察／黃色留意
 VOL_BREAKOUT_RATIO = 1.5    # 今日量 / 5 日均量 >= 1.5 視為有效增量
 VOL_SHRINK_RATIO = 1.0      # 今日量 < 5 日均量 視為縮量
+INSTI_BUY_MIN = 50          # 外資＋投信合計至少買超 50 張，且佔今日成交量比例達門檻，才標「法人買超」
+INSTI_BUY_VOL_RATIO = 0.03  # 法人買超佔今日成交量 >= 3%（避免合計 +27 張也標買超）
 
 # ---- 指標 ----
 RSI_FAST = 6
 RSI_SLOW = 12
 RSI_OVERBOUGHT = 70
+RSI_SEVERE = 85             # RSI6 或 RSI12 >= 85 列紅色警報；70–85 只列黃色留意
 RSI_CROSS_MAX = 50          # RSI6 上穿 RSI12 時 RSI6 < 50 才算低檔正交叉
 RSI_CROSS_LOOKBACK = 3      # 近 3 日內發生交叉都算
 
