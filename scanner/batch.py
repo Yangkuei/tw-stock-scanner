@@ -337,19 +337,24 @@ def main():
     run_info = {"run_at": now.isoformat(timespec="seconds"), "warnings": []}
 
     if not args.offline:
-        if today not in stored_dates(DAILY):
+        before = set(stored_dates(DAILY))
+        if today not in before:
             r = fetch_day(today, status)
             if r is not True:
-                log.info("%s 沒有今日行情（休市、尚未公布或連線失敗：%s），本次不更新", today, r)
-                save_json(STATUS, status)
-                return 0
-        backfill(today, status)
+                log.info("%s 沒有今日行情（休市、尚未公布或連線失敗：%s），改為補齊之前漏掉的日子", today, r)
+        backfill(today, status)            # 不管何時被叫起來，都把漏掉的交易日補齊
         retry_tpex(status)
         save_json(STATUS, status)
+        added = set(stored_dates(DAILY)) - before
+        latest = max(stored_dates(DAILY), default=None)
+        published = load_json(OUT / "report.json", {}).get("date")
+        if not added and latest and published == latest.isoformat() and not args.date:
+            log.info("資料已是最新（%s），不用重算", latest)
+            return 0
 
     days = [d for d in stored_dates(DAILY) if d <= today]
-    if not days or days[-1] != today and not args.offline:
-        log.error("沒有 %s 的資料", today)
+    if not days:
+        log.error("沒有任何行情資料")
         return 1
     today = days[-1]
     if len(days) < C.HIGH_LOOKBACK + 2:

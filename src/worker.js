@@ -240,11 +240,24 @@ async function noonPush(env) {
 /* ---------------- 備援：定時叫 GitHub 跑盤後批次 ---------------- */
 async function kickBatch(env) {
   if (!env.GITHUB_TOKEN) return;
-  await fetch("https://api.github.com/repos/Yangkuei/tw-stock-scanner/actions/workflows/batch.yml/dispatches", {
-    method: "POST",
-    headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "tw-stock-scanner" },
-    body: JSON.stringify({ ref: "main" }),
-  });
+  let msg = "";
+  for (let attempt = 0; attempt < 3; attempt++) {
+    if (attempt) await new Promise((res) => setTimeout(res, 3000 * attempt));
+    try {
+      const r = await fetch("https://api.github.com/repos/Yangkuei/tw-stock-scanner/actions/workflows/batch.yml/dispatches", {
+        method: "POST",
+        headers: { Authorization: `Bearer ${env.GITHUB_TOKEN}`, Accept: "application/vnd.github+json", "User-Agent": "tw-stock-scanner" },
+        body: JSON.stringify({ ref: "main" }),
+      });
+      if (r.ok) return;
+      msg = `GitHub 回應 ${r.status}：${(await r.text()).slice(0, 120)}`;
+    } catch (e) { msg = String(e.message || e); }
+  }
+  console.log("kickBatch failed", msg);
+  if (env.TELEGRAM_BOT_TOKEN && env.TELEGRAM_CHAT_ID) {     // 失敗就通知貴，不再悄悄漏掉
+    await tg(env, "sendMessage", { chat_id: env.TELEGRAM_CHAT_ID,
+      text: `⚠️ 台股掃描：盤後資料自動更新沒有啟動（${msg}）。下次排程會自動補齊；若連續出現請告訴 Claude。` });
+  }
 }
 
 /* ---------------- 狀態檢查（不會觸發任何動作） ---------------- */
