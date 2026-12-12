@@ -129,7 +129,24 @@ def retry_tpex(status, limit=10):
             log.info("%s 上櫃補抓成功", d)
 
 
+def fill_gaps(today, status, lookback=14):
+    """最近兩週內，平日卻沒有資料、也不是已知休市的日子 → 補抓（處理某天排程漏跑）"""
+    have = set(stored_dates(DAILY))
+    holidays = set(status.get("holidays", []))
+    for k in range(1, lookback + 1):
+        d = today - dt.timedelta(days=k)
+        if d.weekday() >= 5 or d in have or d.isoformat() in holidays:
+            continue
+        r = fetch_day(d, status)
+        if r is True:
+            log.info("%s 補上漏掉的交易日", d)
+        elif r is False:
+            holidays.add(d.isoformat())
+    status["holidays"] = sorted(holidays)
+
+
 def backfill(today, status, max_calendar_days=260):
+    fill_gaps(today, status)
     have = set(stored_dates(DAILY))
     holidays = set(status.get("holidays", []))
     need = C.HISTORY_DAYS
