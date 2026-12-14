@@ -111,7 +111,7 @@ async function load() {
   const c = S.report.counts || {};
   S.group = GROUPS.find((g) => c[g] > 0) || "優質觀察";
   const d = S.report.date.slice(5).replace("-", "/");
-  $("#dataDate").textContent = `${d} 收盤資料`;
+  $("#dataDate").textContent = `盤後基準 ${d}`;
   render();
 }
 
@@ -430,7 +430,7 @@ function intraHTML() {
   if (S.scanErr) h += `<div class="banner">${esc(S.scanErr)}</div>`;
   if (!L) {
     const P = S.pool;
-    h += `<div class="sub" style="margin:8px 2px">按「立即掃描」撈候選池 ${P.count} 檔的最新報價（約 2～3 秒）。候選池＝${esc(md(P.date))} 收盤距 60 日前高 12% 內的股票，今天可能亮燈的都在裡面。</div>`;
+    h += `<div class="sub" style="margin:8px 2px">按「立即掃描」撈候選池 ${P.count} 檔的即時報價（約 2～3 秒）。候選池以盤後基準 ${esc(md(P.date))} 收盤選出（距 60 日前高 12% 內），價格與量是今天即時的。</div>`;
     h += `<div class="lbl">候選池（依 ${esc(md(P.date))} 收盤）</div><div class="card" style="padding:2px 12px">`;
     P.stocks.forEach((s) => {
       h += `<div class="lrow stock" data-code="${s.code}" style="${S.open === s.code ? "border-bottom:none" : ""}"><div>

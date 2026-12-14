@@ -173,10 +173,12 @@ def backfill(today, status, max_calendar_days=260):
     status["holidays"] = sorted(holidays)
 
 
-def ensure_insti(trading_days):
-    """法人資料檔格式 {"twse": {...}|null, "tpex": {...}|null}，缺的部分下次再補"""
+def ensure_insti(trading_days, refresh_latest=False):
+    """法人資料檔格式 {"twse": {...}|null, "tpex": {...}|null}，缺的部分下次再補。
+    refresh_latest：17:10 補跑班次重抓最新一天法人（15:25 抓到的可能是未齊的版本），
+    抓到新資料才覆蓋，抓不到保留舊的。"""
     out = []
-    for d in sorted(trading_days, reverse=True)[: C.INSTI_DAYS]:
+    for i, d in enumerate(sorted(trading_days, reverse=True)[: C.INSTI_DAYS]):
         path = INSTI / f"{d:%Y%m%d}.json"
         saved = load_json(path, {"twse": None, "tpex": None})
         changed = False
@@ -186,10 +188,12 @@ def ensure_insti(trading_days):
         for mk, fn in (("twse", fetch.twse_insti), ("tpex", fetch.tpex_insti)):
             if mk == "tpex" and not tpex_ok():
                 continue
-            if not saved.get(mk):
-                saved[mk] = fn(d)
-                changed = changed or bool(saved[mk])
-                if not saved[mk]:
+            if not saved.get(mk) or (refresh_latest and i == 0):
+                got = fn(d)
+                if got:
+                    saved[mk] = got
+                    changed = True
+                elif not saved.get(mk):
                     log.warning("%s %s 法人資料抓不到", d, "上市" if mk == "twse" else "上櫃")
         if changed:
             save_json(path, saved)
@@ -408,8 +412,18 @@ def main():
         save_json(STATUS, status)
         added = set(stored_dates(DAILY)) - before
         latest = max(stored_dates(DAILY), default=None)
-        published = load_json(OUT / "report.json", {}).get("date")
-        if not added and latest and published == latest.isoformat() and not args.date:
+        published_rep = load_json(OUT / "report.json", {})
+        published = published_rep.get("date")
+        # 提前結束只適用於重複班次：17:00 前已發布可跳過；17:10 補跑班次一定要重算
+        # （補較晚公布的法人等資料），今天已在 17:00 後跑過的，之後保險班次才跳過。
+        # 否則 15:25 寫入當日資料後，17:10 會命中「已是最新」而空跑。
+        try:
+            last_run = dt.datetime.fromisoformat(published_rep.get("run_at", ""))
+        except ValueError:
+            last_run = None
+        evening_done = bool(last_run and last_run.date() == today and last_run.hour >= 17)
+        if (not added and latest and published == latest.isoformat() and not args.date
+                and (now.hour < 17 or evening_done)):
             log.info("資料已是最新（%s），不用重算", latest)
             return 0
 
@@ -422,7 +436,7 @@ def main():
         log.error("歷史資料只有 %d 天，不足 %d 天，無法計算", len(days), C.HIGH_LOOKBACK + 2)
         return 1
 
-    insti_hist = [] if args.offline else ensure_insti(days)
+    insti_hist = [] if args.offline else ensure_insti(days, refresh_latest=now.hour >= 17)
     if args.offline:
         insti_hist = [merge_insti(load_json(INSTI / f"{d:%Y%m%d}.json", {}))
                       for d in sorted(days, reverse=True)[: C.INSTI_DAYS]]
