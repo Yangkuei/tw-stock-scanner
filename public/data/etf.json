@@ -26,11 +26,11 @@
    "chg": 2.75,
    "high60_prev": 15.75,
    "dist": 2.73,
-   "score": 58,
+   "score": 68,
    "score_breakdown": {
     "距前高": 11.3,
     "量能": 12.7,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 20,
     "RSI健康": 12.1,
     "警訊扣分": -8
@@ -45,9 +45,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 2940,
+   "trust": 0,
+   "insti3": 9997,
    "rsi6": 58.4,
    "rsi12": 54.1,
    "rsi_cross": "正交叉",
@@ -65,6 +65,7 @@
    "ma60": 15.12,
    "prev_high_date": "2026-11-06",
    "positives": [
+    "法人買超",
     "RSI 正交叉",
     "MACD 綠柱縮小",
     "型態佳",
