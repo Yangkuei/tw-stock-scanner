@@ -1,5 +1,11012 @@
 {
  "v": 2,
- "twse": null,
- "tpex": null
+ "twse": {
+  "00406A": {
+   "foreign": 64225,
+   "trust": 0,
+   "dealer": 9121
+  },
+  "00685L": {
+   "foreign": -2368,
+   "trust": 0,
+   "dealer": 66621
+  },
+  "00631L": {
+   "foreign": 17596,
+   "trust": 0,
+   "dealer": 45661
+  },
+  "00403A": {
+   "foreign": 23150,
+   "trust": 0,
+   "dealer": 16108
+  },
+  "009828": {
+   "foreign": 27743,
+   "trust": 0,
+   "dealer": 516
+  },
+  "0050": {
+   "foreign": 8560,
+   "trust": 2760,
+   "dealer": 9399
+  },
+  "2344": {
+   "foreign": -10153,
+   "trust": 25092,
+   "dealer": 396
+  },
+  "00405A": {
+   "foreign": -11555,
+   "trust": 0,
+   "dealer": 26776
+  },
+  "2609": {
+   "foreign": 6115,
+   "trust": 2721,
+   "dealer": 169
+  },
+  "00686R": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 8234
+  },
+  "00929": {
+   "foreign": 6585,
+   "trust": 0,
+   "dealer": 1633
+  },
+  "00407A": {
+   "foreign": 4726,
+   "trust": 0,
+   "dealer": 3279
+  },
+  "00400A": {
+   "foreign": -387,
+   "trust": 0,
+   "dealer": 7872
+  },
+  "2027": {
+   "foreign": 1581,
+   "trust": 4248,
+   "dealer": 733
+  },
+  "00982A": {
+   "foreign": 11215,
+   "trust": 0,
+   "dealer": -5275
+  },
+  "2317": {
+   "foreign": 4636,
+   "trust": 67,
+   "dealer": 733
+  },
+  "2615": {
+   "foreign": 5144,
+   "trust": -239,
+   "dealer": 191
+  },
+  "2881": {
+   "foreign": 4902,
+   "trust": 955,
+   "dealer": -801
+  },
+  "00404A": {
+   "foreign": 3486,
+   "trust": 0,
+   "dealer": 909
+  },
+  "3706": {
+   "foreign": 3939,
+   "trust": 425,
+   "dealer": 21
+  },
+  "00940": {
+   "foreign": 3363,
+   "trust": 0,
+   "dealer": 819
+  },
+  "2464": {
+   "foreign": 4009,
+   "trust": 20,
+   "dealer": 22
+  },
+  "3704": {
+   "foreign": 3988,
+   "trust": 0,
+   "dealer": -34
+  },
+  "2610": {
+   "foreign": 660,
+   "trust": 2884,
+   "dealer": 33
+  },
+  "00988A": {
+   "foreign": -380,
+   "trust": 0,
+   "dealer": 3721
+  },
+  "8926": {
+   "foreign": -1170,
+   "trust": 4358,
+   "dealer": 18
+  },
+  "2301": {
+   "foreign": 2764,
+   "trust": 382,
+   "dealer": 28
+  },
+  "0052": {
+   "foreign": -1280,
+   "trust": -185,
+   "dealer": 4528
+  },
+  "00415A": {
+   "foreign": 3151,
+   "trust": 0,
+   "dealer": -239
+  },
+  "6285": {
+   "foreign": 2296,
+   "trust": 503,
+   "dealer": -73
+  },
+  "00882": {
+   "foreign": 1072,
+   "trust": 0,
+   "dealer": 1648
+  },
+  "2332": {
+   "foreign": 2654,
+   "trust": 0,
+   "dealer": 58
+  },
+  "5388": {
+   "foreign": 2627,
+   "trust": -3,
+   "dealer": -7
+  },
+  "00919": {
+   "foreign": 6842,
+   "trust": -600,
+   "dealer": -3661
+  },
+  "2633": {
+   "foreign": 5571,
+   "trust": -3064,
+   "dealer": 0
+  },
+  "006208": {
+   "foreign": 1286,
+   "trust": 0,
+   "dealer": 1193
+  },
+  "4916": {
+   "foreign": 2358,
+   "trust": 0,
+   "dealer": 23
+  },
+  "00999A": {
+   "foreign": 3611,
+   "trust": 0,
+   "dealer": -1247
+  },
+  "2882": {
+   "foreign": 1744,
+   "trust": 468,
+   "dealer": 122
+  },
+  "2323": {
+   "foreign": 1906,
+   "trust": 0,
+   "dealer": 397
+  },
+  "00990A": {
+   "foreign": -10825,
+   "trust": 0,
+   "dealer": 13107
+  },
+  "00680L": {
+   "foreign": 580,
+   "trust": 0,
+   "dealer": 1664
+  },
+  "2449": {
+   "foreign": 765,
+   "trust": 1284,
+   "dealer": 154
+  },
+  "2376": {
+   "foreign": -2406,
+   "trust": 4533,
+   "dealer": 36
+  },
+  "00663L": {
+   "foreign": 72,
+   "trust": 0,
+   "dealer": 2049
+  },
+  "1795": {
+   "foreign": 2104,
+   "trust": -3,
+   "dealer": -42
+  },
+  "00409A": {
+   "foreign": 279,
+   "trust": 0,
+   "dealer": 1718
+  },
+  "00881": {
+   "foreign": 1892,
+   "trust": 0,
+   "dealer": 29
+  },
+  "6505": {
+   "foreign": 2098,
+   "trust": -437,
+   "dealer": 195
+  },
+  "00997A": {
+   "foreign": 633,
+   "trust": 0,
+   "dealer": 1206
+  },
+  "2603": {
+   "foreign": 151,
+   "trust": 1379,
+   "dealer": 277
+  },
+  "2371": {
+   "foreign": 1623,
+   "trust": 0,
+   "dealer": 172
+  },
+  "2548": {
+   "foreign": -1435,
+   "trust": 3219,
+   "dealer": -12
+  },
+  "3036": {
+   "foreign": -12139,
+   "trust": 14141,
+   "dealer": -258
+  },
+  "00892": {
+   "foreign": 1198,
+   "trust": 0,
+   "dealer": 490
+  },
+  "00671R": {
+   "foreign": -105,
+   "trust": 0,
+   "dealer": 1782
+  },
+  "2377": {
+   "foreign": 41,
+   "trust": 1544,
+   "dealer": 76
+  },
+  "2412": {
+   "foreign": 1484,
+   "trust": 84,
+   "dealer": 58
+  },
+  "8422": {
+   "foreign": 1599,
+   "trust": -6,
+   "dealer": 4
+  },
+  "00961": {
+   "foreign": 1184,
+   "trust": 0,
+   "dealer": 385
+  },
+  "4540": {
+   "foreign": 1540,
+   "trust": 0,
+   "dealer": 12
+  },
+  "00896": {
+   "foreign": 639,
+   "trust": 0,
+   "dealer": 820
+  },
+  "6919": {
+   "foreign": 1431,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00980A": {
+   "foreign": 2342,
+   "trust": 0,
+   "dealer": -911
+  },
+  "1477": {
+   "foreign": 665,
+   "trust": 645,
+   "dealer": 77
+  },
+  "00951": {
+   "foreign": 660,
+   "trust": 0,
+   "dealer": 712
+  },
+  "1605": {
+   "foreign": 1332,
+   "trust": -40,
+   "dealer": 66
+  },
+  "2395": {
+   "foreign": 1022,
+   "trust": 196,
+   "dealer": 121
+  },
+  "00401A": {
+   "foreign": 1174,
+   "trust": 0,
+   "dealer": 104
+  },
+  "3022": {
+   "foreign": 1278,
+   "trust": 0,
+   "dealer": -2
+  },
+  "00412A": {
+   "foreign": 4202,
+   "trust": 0,
+   "dealer": -2957
+  },
+  "4938": {
+   "foreign": 1113,
+   "trust": -31,
+   "dealer": 158
+  },
+  "2303": {
+   "foreign": 1685,
+   "trust": -1141,
+   "dealer": 688
+  },
+  "9910": {
+   "foreign": 1275,
+   "trust": -9,
+   "dealer": -39
+  },
+  "2851": {
+   "foreign": -3447,
+   "trust": 4801,
+   "dealer": -146
+  },
+  "2382": {
+   "foreign": -929,
+   "trust": 2096,
+   "dealer": -19
+  },
+  "009819": {
+   "foreign": 796,
+   "trust": 0,
+   "dealer": 341
+  },
+  "00962": {
+   "foreign": 286,
+   "trust": 0,
+   "dealer": 849
+  },
+  "5258": {
+   "foreign": 1104,
+   "trust": 0,
+   "dealer": 15
+  },
+  "1504": {
+   "foreign": 1048,
+   "trust": -41,
+   "dealer": 110
+  },
+  "2049": {
+   "foreign": 829,
+   "trust": 65,
+   "dealer": 193
+  },
+  "009803": {
+   "foreign": 346,
+   "trust": 0,
+   "dealer": 727
+  },
+  "1301": {
+   "foreign": 1659,
+   "trust": -446,
+   "dealer": -157
+  },
+  "4576": {
+   "foreign": 1026,
+   "trust": -17,
+   "dealer": 33
+  },
+  "9933": {
+   "foreign": 525,
+   "trust": 723,
+   "dealer": -209
+  },
+  "2454": {
+   "foreign": 1550,
+   "trust": -560,
+   "dealer": 16
+  },
+  "2426": {
+   "foreign": 1001,
+   "trust": 0,
+   "dealer": 5
+  },
+  "4906": {
+   "foreign": 1070,
+   "trust": 0,
+   "dealer": -65
+  },
+  "6456": {
+   "foreign": 924,
+   "trust": 0,
+   "dealer": 70
+  },
+  "00875": {
+   "foreign": 1742,
+   "trust": 0,
+   "dealer": -782
+  },
+  "3044": {
+   "foreign": 581,
+   "trust": 326,
+   "dealer": 34
+  },
+  "1711": {
+   "foreign": 855,
+   "trust": 0,
+   "dealer": 65
+  },
+  "3006": {
+   "foreign": 993,
+   "trust": 26,
+   "dealer": -139
+  },
+  "2308": {
+   "foreign": 481,
+   "trust": 337,
+   "dealer": 38
+  },
+  "00934": {
+   "foreign": 714,
+   "trust": 0,
+   "dealer": 136
+  },
+  "00985A": {
+   "foreign": 2253,
+   "trust": 0,
+   "dealer": -1415
+  },
+  "3673": {
+   "foreign": 598,
+   "trust": 0,
+   "dealer": 215
+  },
+  "2495": {
+   "foreign": 791,
+   "trust": -2,
+   "dealer": 7
+  },
+  "2465": {
+   "foreign": 796,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3059": {
+   "foreign": 762,
+   "trust": -2,
+   "dealer": 34
+  },
+  "4566": {
+   "foreign": 784,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3717": {
+   "foreign": 818,
+   "trust": 0,
+   "dealer": -34
+  },
+  "00642U": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 777
+  },
+  "2345": {
+   "foreign": -350,
+   "trust": 1135,
+   "dealer": -16
+  },
+  "8112": {
+   "foreign": 46,
+   "trust": 775,
+   "dealer": -52
+  },
+  "1519": {
+   "foreign": 481,
+   "trust": 184,
+   "dealer": 90
+  },
+  "2352": {
+   "foreign": 768,
+   "trust": -9,
+   "dealer": -5
+  },
+  "6770": {
+   "foreign": 209,
+   "trust": 206,
+   "dealer": 334
+  },
+  "6672": {
+   "foreign": 653,
+   "trust": -5,
+   "dealer": 67
+  },
+  "3035": {
+   "foreign": 356,
+   "trust": 31,
+   "dealer": 326
+  },
+  "6166": {
+   "foreign": 594,
+   "trust": 0,
+   "dealer": 111
+  },
+  "1416": {
+   "foreign": 702,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6277": {
+   "foreign": 688,
+   "trust": -1,
+   "dealer": 10
+  },
+  "3711": {
+   "foreign": -12,
+   "trust": 536,
+   "dealer": 161
+  },
+  "8150": {
+   "foreign": 751,
+   "trust": -109,
+   "dealer": 23
+  },
+  "00984A": {
+   "foreign": 887,
+   "trust": 0,
+   "dealer": -226
+  },
+  "6834": {
+   "foreign": 654,
+   "trust": 0,
+   "dealer": 5
+  },
+  "2646": {
+   "foreign": 666,
+   "trust": -12,
+   "dealer": 0
+  },
+  "2468": {
+   "foreign": 643,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2405": {
+   "foreign": 638,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7765": {
+   "foreign": 562,
+   "trust": 0,
+   "dealer": 69
+  },
+  "00939": {
+   "foreign": 130,
+   "trust": 0,
+   "dealer": 491
+  },
+  "009821": {
+   "foreign": 1068,
+   "trust": 0,
+   "dealer": -454
+  },
+  "3045": {
+   "foreign": 3518,
+   "trust": -3254,
+   "dealer": 342
+  },
+  "1597": {
+   "foreign": 603,
+   "trust": 0,
+   "dealer": 3
+  },
+  "2347": {
+   "foreign": -76,
+   "trust": 523,
+   "dealer": 144
+  },
+  "9939": {
+   "foreign": 95,
+   "trust": 373,
+   "dealer": 121
+  },
+  "2453": {
+   "foreign": 582,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6112": {
+   "foreign": 574,
+   "trust": 0,
+   "dealer": 9
+  },
+  "9938": {
+   "foreign": 622,
+   "trust": 1,
+   "dealer": -47
+  },
+  "3023": {
+   "foreign": 568,
+   "trust": 4,
+   "dealer": 1
+  },
+  "2365": {
+   "foreign": 565,
+   "trust": 0,
+   "dealer": 7
+  },
+  "3090": {
+   "foreign": 587,
+   "trust": -2,
+   "dealer": -14
+  },
+  "1528": {
+   "foreign": 565,
+   "trust": 0,
+   "dealer": 4
+  },
+  "3376": {
+   "foreign": 529,
+   "trust": -1,
+   "dealer": 41
+  },
+  "4526": {
+   "foreign": 583,
+   "trust": 0,
+   "dealer": -15
+  },
+  "2305": {
+   "foreign": 554,
+   "trust": 0,
+   "dealer": 14
+  },
+  "00996A": {
+   "foreign": 440,
+   "trust": 0,
+   "dealer": 117
+  },
+  "1536": {
+   "foreign": 538,
+   "trust": 0,
+   "dealer": 15
+  },
+  "3042": {
+   "foreign": 418,
+   "trust": -6,
+   "dealer": 122
+  },
+  "2006": {
+   "foreign": 105,
+   "trust": 402,
+   "dealer": 14
+  },
+  "00865B": {
+   "foreign": 112,
+   "trust": 0,
+   "dealer": 408
+  },
+  "00949": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 477
+  },
+  "00946": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": 520
+  },
+  "6446": {
+   "foreign": 437,
+   "trust": 58,
+   "dealer": 2
+  },
+  "3019": {
+   "foreign": 421,
+   "trust": 0,
+   "dealer": 76
+  },
+  "3005": {
+   "foreign": -1570,
+   "trust": 2072,
+   "dealer": -7
+  },
+  "00915": {
+   "foreign": -53,
+   "trust": 0,
+   "dealer": 547
+  },
+  "00900": {
+   "foreign": 467,
+   "trust": 0,
+   "dealer": 26
+  },
+  "1714": {
+   "foreign": 423,
+   "trust": 0,
+   "dealer": 69
+  },
+  "2634": {
+   "foreign": 432,
+   "trust": -12,
+   "dealer": 64
+  },
+  "2637": {
+   "foreign": 426,
+   "trust": 60,
+   "dealer": -1
+  },
+  "3037": {
+   "foreign": 400,
+   "trust": 158,
+   "dealer": -75
+  },
+  "00936": {
+   "foreign": 315,
+   "trust": 0,
+   "dealer": 166
+  },
+  "6191": {
+   "foreign": 471,
+   "trust": -1,
+   "dealer": 10
+  },
+  "3034": {
+   "foreign": 494,
+   "trust": -68,
+   "dealer": 37
+  },
+  "6239": {
+   "foreign": 405,
+   "trust": -44,
+   "dealer": 96
+  },
+  "1312": {
+   "foreign": 234,
+   "trust": 0,
+   "dealer": 218
+  },
+  "1409": {
+   "foreign": 545,
+   "trust": -7,
+   "dealer": -87
+  },
+  "6152": {
+   "foreign": 437,
+   "trust": 0,
+   "dealer": 7
+  },
+  "00830": {
+   "foreign": 1248,
+   "trust": 0,
+   "dealer": -806
+  },
+  "8454": {
+   "foreign": 444,
+   "trust": 5,
+   "dealer": -8
+  },
+  "00669R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 431
+  },
+  "00715L": {
+   "foreign": -29,
+   "trust": 0,
+   "dealer": 459
+  },
+  "9958": {
+   "foreign": 436,
+   "trust": 0,
+   "dealer": -9
+  },
+  "00422A": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 417
+  },
+  "00413A": {
+   "foreign": 41,
+   "trust": 0,
+   "dealer": 376
+  },
+  "2330": {
+   "foreign": -837,
+   "trust": 469,
+   "dealer": 782
+  },
+  "2630": {
+   "foreign": 422,
+   "trust": 0,
+   "dealer": -15
+  },
+  "6472": {
+   "foreign": 412,
+   "trust": -2,
+   "dealer": -5
+  },
+  "3583": {
+   "foreign": 396,
+   "trust": -1,
+   "dealer": 2
+  },
+  "6670": {
+   "foreign": 238,
+   "trust": 123,
+   "dealer": 32
+  },
+  "1709": {
+   "foreign": 383,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2302": {
+   "foreign": 377,
+   "trust": 0,
+   "dealer": 6
+  },
+  "2855": {
+   "foreign": 445,
+   "trust": -66,
+   "dealer": 0
+  },
+  "3714": {
+   "foreign": 345,
+   "trust": -3,
+   "dealer": 34
+  },
+  "6168": {
+   "foreign": 374,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3047": {
+   "foreign": 369,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6206": {
+   "foreign": 239,
+   "trust": 0,
+   "dealer": 128
+  },
+  "6278": {
+   "foreign": 385,
+   "trust": -21,
+   "dealer": 3
+  },
+  "2033": {
+   "foreign": 358,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3661": {
+   "foreign": 386,
+   "trust": -48,
+   "dealer": 17
+  },
+  "3209": {
+   "foreign": 349,
+   "trust": 0,
+   "dealer": 4
+  },
+  "009811": {
+   "foreign": -67,
+   "trust": 0,
+   "dealer": 419
+  },
+  "00941": {
+   "foreign": 270,
+   "trust": 0,
+   "dealer": 77
+  },
+  "2402": {
+   "foreign": 340,
+   "trust": 0,
+   "dealer": 6
+  },
+  "5521": {
+   "foreign": 366,
+   "trust": 0,
+   "dealer": -22
+  },
+  "4927": {
+   "foreign": 311,
+   "trust": 0,
+   "dealer": 31
+  },
+  "2480": {
+   "foreign": 331,
+   "trust": -1,
+   "dealer": 11
+  },
+  "2340": {
+   "foreign": 250,
+   "trust": 0,
+   "dealer": 87
+  },
+  "00757": {
+   "foreign": 28,
+   "trust": 0,
+   "dealer": 304
+  },
+  "2451": {
+   "foreign": -123,
+   "trust": 371,
+   "dealer": 80
+  },
+  "3062": {
+   "foreign": 325,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2607": {
+   "foreign": -1042,
+   "trust": 1405,
+   "dealer": -37
+  },
+  "6215": {
+   "foreign": 318,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2471": {
+   "foreign": 344,
+   "trust": 0,
+   "dealer": -24
+  },
+  "1319": {
+   "foreign": -87,
+   "trust": 382,
+   "dealer": 24
+  },
+  "2606": {
+   "foreign": -491,
+   "trust": 801,
+   "dealer": 9
+  },
+  "6205": {
+   "foreign": 317,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2385": {
+   "foreign": 183,
+   "trust": 122,
+   "dealer": 6
+  },
+  "1609": {
+   "foreign": 304,
+   "trust": 0,
+   "dealer": 7
+  },
+  "2363": {
+   "foreign": 273,
+   "trust": 29,
+   "dealer": 8
+  },
+  "2357": {
+   "foreign": -83,
+   "trust": 390,
+   "dealer": 1
+  },
+  "00952": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 307
+  },
+  "6139": {
+   "foreign": 93,
+   "trust": 170,
+   "dealer": 42
+  },
+  "3563": {
+   "foreign": 285,
+   "trust": 0,
+   "dealer": 18
+  },
+  "00994A": {
+   "foreign": 208,
+   "trust": 0,
+   "dealer": 89
+  },
+  "3532": {
+   "foreign": -76,
+   "trust": 286,
+   "dealer": 85
+  },
+  "00964": {
+   "foreign": 77,
+   "trust": 0,
+   "dealer": 216
+  },
+  "00402A": {
+   "foreign": -476,
+   "trust": 0,
+   "dealer": 769
+  },
+  "4562": {
+   "foreign": 291,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2605": {
+   "foreign": 198,
+   "trust": 0,
+   "dealer": 92
+  },
+  "3305": {
+   "foreign": 271,
+   "trust": 0,
+   "dealer": 16
+  },
+  "2331": {
+   "foreign": 288,
+   "trust": 0,
+   "dealer": -6
+  },
+  "00420A": {
+   "foreign": 1814,
+   "trust": 0,
+   "dealer": -1535
+  },
+  "00653L": {
+   "foreign": 56,
+   "trust": 0,
+   "dealer": 218
+  },
+  "3048": {
+   "foreign": 269,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2481": {
+   "foreign": 1443,
+   "trust": -1220,
+   "dealer": 46
+  },
+  "00926": {
+   "foreign": 705,
+   "trust": 0,
+   "dealer": -440
+  },
+  "6589": {
+   "foreign": 267,
+   "trust": 0,
+   "dealer": -3
+  },
+  "8011": {
+   "foreign": 264,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6689": {
+   "foreign": 260,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3033": {
+   "foreign": 292,
+   "trust": 0,
+   "dealer": -35
+  },
+  "6550": {
+   "foreign": 257,
+   "trust": 0,
+   "dealer": -4
+  },
+  "00954": {
+   "foreign": -55,
+   "trust": 0,
+   "dealer": 305
+  },
+  "8213": {
+   "foreign": 222,
+   "trust": 0,
+   "dealer": 21
+  },
+  "7710": {
+   "foreign": 239,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00425A": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 239
+  },
+  "00909": {
+   "foreign": 215,
+   "trust": 0,
+   "dealer": 22
+  },
+  "2406": {
+   "foreign": 244,
+   "trust": 0,
+   "dealer": -7
+  },
+  "2441": {
+   "foreign": 285,
+   "trust": -83,
+   "dealer": 35
+  },
+  "2478": {
+   "foreign": 231,
+   "trust": 0,
+   "dealer": 5
+  },
+  "2504": {
+   "foreign": -32,
+   "trust": 316,
+   "dealer": -48
+  },
+  "009804": {
+   "foreign": 2,
+   "trust": 10000,
+   "dealer": -9767
+  },
+  "00421A": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 233
+  },
+  "00901": {
+   "foreign": 108,
+   "trust": 0,
+   "dealer": 123
+  },
+  "8261": {
+   "foreign": 229,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2417": {
+   "foreign": 232,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6579": {
+   "foreign": 224,
+   "trust": 0,
+   "dealer": 3
+  },
+  "2375": {
+   "foreign": 223,
+   "trust": 0,
+   "dealer": 3
+  },
+  "3055": {
+   "foreign": 222,
+   "trust": 0,
+   "dealer": 3
+  },
+  "3051": {
+   "foreign": 226,
+   "trust": 0,
+   "dealer": -4
+  },
+  "2207": {
+   "foreign": 91,
+   "trust": 128,
+   "dealer": 0
+  },
+  "8215": {
+   "foreign": 215,
+   "trust": 0,
+   "dealer": 3
+  },
+  "8033": {
+   "foreign": 196,
+   "trust": 0,
+   "dealer": 22
+  },
+  "009801": {
+   "foreign": -95,
+   "trust": 0,
+   "dealer": 313
+  },
+  "2364": {
+   "foreign": 213,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2211": {
+   "foreign": 399,
+   "trust": -153,
+   "dealer": -29
+  },
+  "2254": {
+   "foreign": 216,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00904": {
+   "foreign": 169,
+   "trust": 0,
+   "dealer": 46
+  },
+  "2388": {
+   "foreign": 181,
+   "trust": 18,
+   "dealer": 15
+  },
+  "3030": {
+   "foreign": 159,
+   "trust": -5,
+   "dealer": 60
+  },
+  "9917": {
+   "foreign": 204,
+   "trust": 0,
+   "dealer": 8
+  },
+  "8222": {
+   "foreign": 212,
+   "trust": 0,
+   "dealer": -2
+  },
+  "2421": {
+   "foreign": 227,
+   "trust": -7,
+   "dealer": -11
+  },
+  "2543": {
+   "foreign": 190,
+   "trust": 0,
+   "dealer": 18
+  },
+  "3356": {
+   "foreign": 207,
+   "trust": 0,
+   "dealer": -4
+  },
+  "00923": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 210
+  },
+  "1232": {
+   "foreign": -143,
+   "trust": 345,
+   "dealer": -3
+  },
+  "3533": {
+   "foreign": -141,
+   "trust": 310,
+   "dealer": 28
+  },
+  "4571": {
+   "foreign": 157,
+   "trust": 0,
+   "dealer": 40
+  },
+  "00943": {
+   "foreign": 88,
+   "trust": 0,
+   "dealer": 106
+  },
+  "2542": {
+   "foreign": 862,
+   "trust": -658,
+   "dealer": -10
+  },
+  "6706": {
+   "foreign": 367,
+   "trust": -200,
+   "dealer": 23
+  },
+  "6120": {
+   "foreign": 188,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3013": {
+   "foreign": 183,
+   "trust": -3,
+   "dealer": 7
+  },
+  "3380": {
+   "foreign": 213,
+   "trust": -8,
+   "dealer": -18
+  },
+  "00692": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": 131
+  },
+  "8374": {
+   "foreign": 181,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1210": {
+   "foreign": 0,
+   "trust": 162,
+   "dealer": 18
+  },
+  "6994": {
+   "foreign": 177,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5469": {
+   "foreign": 169,
+   "trust": 0,
+   "dealer": 8
+  },
+  "6743": {
+   "foreign": 176,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2312": {
+   "foreign": 247,
+   "trust": -26,
+   "dealer": -49
+  },
+  "1717": {
+   "foreign": 771,
+   "trust": -715,
+   "dealer": 116
+  },
+  "4746": {
+   "foreign": 173,
+   "trust": 0,
+   "dealer": -9
+  },
+  "00850": {
+   "foreign": 173,
+   "trust": 0,
+   "dealer": -11
+  },
+  "2539": {
+   "foreign": 162,
+   "trust": -1,
+   "dealer": 0
+  },
+  "2233": {
+   "foreign": 152,
+   "trust": 0,
+   "dealer": 9
+  },
+  "00921": {
+   "foreign": 227,
+   "trust": 0,
+   "dealer": -69
+  },
+  "009827": {
+   "foreign": 40,
+   "trust": 0,
+   "dealer": 114
+  },
+  "6885": {
+   "foreign": 149,
+   "trust": 0,
+   "dealer": 4
+  },
+  "3504": {
+   "foreign": 149,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1215": {
+   "foreign": 411,
+   "trust": -265,
+   "dealer": 4
+  },
+  "00995A": {
+   "foreign": 539,
+   "trust": 0,
+   "dealer": -389
+  },
+  "1736": {
+   "foreign": 150,
+   "trust": -1,
+   "dealer": 0
+  },
+  "6214": {
+   "foreign": 327,
+   "trust": -189,
+   "dealer": 8
+  },
+  "009820": {
+   "foreign": 828,
+   "trust": 0,
+   "dealer": -682
+  },
+  "9914": {
+   "foreign": 141,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6235": {
+   "foreign": 141,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6155": {
+   "foreign": 139,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6742": {
+   "foreign": 136,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4551": {
+   "foreign": 133,
+   "trust": 0,
+   "dealer": 3
+  },
+  "00418A": {
+   "foreign": 3487,
+   "trust": 0,
+   "dealer": -3352
+  },
+  "6830": {
+   "foreign": 121,
+   "trust": 0,
+   "dealer": 14
+  },
+  "1524": {
+   "foreign": 143,
+   "trust": 0,
+   "dealer": -8
+  },
+  "5243": {
+   "foreign": 133,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6183": {
+   "foreign": 134,
+   "trust": 0,
+   "dealer": 0
+  },
+  "009818": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 134
+  },
+  "8110": {
+   "foreign": 131,
+   "trust": 0,
+   "dealer": 2
+  },
+  "3715": {
+   "foreign": 264,
+   "trust": 0,
+   "dealer": -132
+  },
+  "3413": {
+   "foreign": 121,
+   "trust": 0,
+   "dealer": 10
+  },
+  "2419": {
+   "foreign": 130,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2457": {
+   "foreign": 134,
+   "trust": 0,
+   "dealer": -6
+  },
+  "00634R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 128
+  },
+  "00651R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 126
+  },
+  "8114": {
+   "foreign": 125,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6153": {
+   "foreign": 122,
+   "trust": 0,
+   "dealer": 3
+  },
+  "6412": {
+   "foreign": 125,
+   "trust": -1,
+   "dealer": 0
+  },
+  "2427": {
+   "foreign": 123,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00674R": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": 144
+  },
+  "6869": {
+   "foreign": 122,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6541": {
+   "foreign": 119,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00905": {
+   "foreign": -55,
+   "trust": 0,
+   "dealer": 174
+  },
+  "2337": {
+   "foreign": -155,
+   "trust": 121,
+   "dealer": 151
+  },
+  "00930": {
+   "foreign": -15,
+   "trust": 0,
+   "dealer": 132
+  },
+  "4956": {
+   "foreign": 117,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3645": {
+   "foreign": 114,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2484": {
+   "foreign": 95,
+   "trust": 0,
+   "dealer": 20
+  },
+  "6585": {
+   "foreign": 116,
+   "trust": 0,
+   "dealer": -2
+  },
+  "8210": {
+   "foreign": 114,
+   "trust": -2,
+   "dealer": 2
+  },
+  "1514": {
+   "foreign": 112,
+   "trust": -2,
+   "dealer": 2
+  },
+  "4552": {
+   "foreign": 111,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6209": {
+   "foreign": 118,
+   "trust": 0,
+   "dealer": -7
+  },
+  "1513": {
+   "foreign": 17,
+   "trust": -6,
+   "dealer": 100
+  },
+  "00893": {
+   "foreign": 311,
+   "trust": 0,
+   "dealer": -202
+  },
+  "4977": {
+   "foreign": 82,
+   "trust": 0,
+   "dealer": 27
+  },
+  "009802": {
+   "foreign": 225,
+   "trust": 0,
+   "dealer": -116
+  },
+  "2439": {
+   "foreign": 106,
+   "trust": -1,
+   "dealer": 3
+  },
+  "00730": {
+   "foreign": 113,
+   "trust": 0,
+   "dealer": -5
+  },
+  "3550": {
+   "foreign": 108,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1582": {
+   "foreign": 109,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00690": {
+   "foreign": 67,
+   "trust": 0,
+   "dealer": 41
+  },
+  "2356": {
+   "foreign": -423,
+   "trust": 85,
+   "dealer": 444
+  },
+  "3416": {
+   "foreign": 106,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6271": {
+   "foreign": -28,
+   "trust": -2,
+   "dealer": 136
+  },
+  "4590": {
+   "foreign": 92,
+   "trust": 0,
+   "dealer": 13
+  },
+  "2072": {
+   "foreign": 108,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2436": {
+   "foreign": 90,
+   "trust": 13,
+   "dealer": 1
+  },
+  "6414": {
+   "foreign": 75,
+   "trust": 27,
+   "dealer": 2
+  },
+  "3024": {
+   "foreign": 101,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00688L": {
+   "foreign": -86,
+   "trust": 0,
+   "dealer": 188
+  },
+  "00675L": {
+   "foreign": 83,
+   "trust": 0,
+   "dealer": 18
+  },
+  "009805": {
+   "foreign": -275,
+   "trust": 0,
+   "dealer": 376
+  },
+  "00944": {
+   "foreign": 82,
+   "trust": 0,
+   "dealer": 18
+  },
+  "1809": {
+   "foreign": 102,
+   "trust": 0,
+   "dealer": -2
+  },
+  "8028": {
+   "foreign": 108,
+   "trust": -1,
+   "dealer": -8
+  },
+  "00938": {
+   "foreign": -18,
+   "trust": 0,
+   "dealer": 116
+  },
+  "2404": {
+   "foreign": 126,
+   "trust": -29,
+   "dealer": 1
+  },
+  "6189": {
+   "foreign": 86,
+   "trust": 0,
+   "dealer": 11
+  },
+  "1503": {
+   "foreign": 335,
+   "trust": -223,
+   "dealer": -15
+  },
+  "6658": {
+   "foreign": 96,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00652": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": 45
+  },
+  "00655L": {
+   "foreign": 190,
+   "trust": 0,
+   "dealer": -94
+  },
+  "2351": {
+   "foreign": 90,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6197": {
+   "foreign": 99,
+   "trust": 0,
+   "dealer": -5
+  },
+  "3312": {
+   "foreign": 122,
+   "trust": 0,
+   "dealer": -29
+  },
+  "3025": {
+   "foreign": 93,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2408": {
+   "foreign": -502,
+   "trust": 190,
+   "dealer": 404
+  },
+  "1810": {
+   "foreign": 92,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3515": {
+   "foreign": 89,
+   "trust": -1,
+   "dealer": 2
+  },
+  "5471": {
+   "foreign": 91,
+   "trust": 0,
+   "dealer": -1
+  },
+  "009812": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": 74
+  },
+  "2597": {
+   "foreign": -395,
+   "trust": 489,
+   "dealer": -6
+  },
+  "1515": {
+   "foreign": 90,
+   "trust": 0,
+   "dealer": -2
+  },
+  "8131": {
+   "foreign": 90,
+   "trust": 0,
+   "dealer": -3
+  },
+  "4722": {
+   "foreign": 83,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6757": {
+   "foreign": 113,
+   "trust": 0,
+   "dealer": -28
+  },
+  "00965": {
+   "foreign": -775,
+   "trust": 110,
+   "dealer": 749
+  },
+  "8016": {
+   "foreign": 90,
+   "trust": -5,
+   "dealer": -2
+  },
+  "3694": {
+   "foreign": 89,
+   "trust": 0,
+   "dealer": -6
+  },
+  "7823": {
+   "foreign": 85,
+   "trust": 0,
+   "dealer": -2
+  },
+  "2390": {
+   "foreign": 78,
+   "trust": 0,
+   "dealer": 5
+  },
+  "00902": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": 48
+  },
+  "4164": {
+   "foreign": 81,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2020": {
+   "foreign": 106,
+   "trust": 0,
+   "dealer": -26
+  },
+  "2444": {
+   "foreign": 81,
+   "trust": 0,
+   "dealer": -1
+  },
+  "009832": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 83
+  },
+  "6902": {
+   "foreign": 79,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6531": {
+   "foreign": 76,
+   "trust": -15,
+   "dealer": 18
+  },
+  "2069": {
+   "foreign": 75,
+   "trust": 0,
+   "dealer": 4
+  },
+  "00762": {
+   "foreign": 172,
+   "trust": 0,
+   "dealer": -94
+  },
+  "00898": {
+   "foreign": 172,
+   "trust": 0,
+   "dealer": -95
+  },
+  "00408A": {
+   "foreign": 93,
+   "trust": 0,
+   "dealer": -17
+  },
+  "1410": {
+   "foreign": 74,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6719": {
+   "foreign": 66,
+   "trust": 0,
+   "dealer": 9
+  },
+  "6668": {
+   "foreign": 75,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3311": {
+   "foreign": 70,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2614": {
+   "foreign": 69,
+   "trust": 0,
+   "dealer": 4
+  },
+  "3004": {
+   "foreign": 84,
+   "trust": 0,
+   "dealer": -12
+  },
+  "8163": {
+   "foreign": 74,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3703": {
+   "foreign": 85,
+   "trust": 0,
+   "dealer": -14
+  },
+  "2485": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 78
+  },
+  "3046": {
+   "foreign": 70,
+   "trust": 0,
+   "dealer": 0
+  },
+  "009835": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 92
+  },
+  "2342": {
+   "foreign": 69,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1789": {
+   "foreign": 62,
+   "trust": 0,
+   "dealer": 7
+  },
+  "3708": {
+   "foreign": 55,
+   "trust": 0,
+   "dealer": 12
+  },
+  "3094": {
+   "foreign": 67,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8103": {
+   "foreign": 68,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00894": {
+   "foreign": 488,
+   "trust": 0,
+   "dealer": -421
+  },
+  "5284": {
+   "foreign": 66,
+   "trust": 0,
+   "dealer": 1
+  },
+  "1444": {
+   "foreign": 66,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00709": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 66
+  },
+  "6605": {
+   "foreign": 65,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6202": {
+   "foreign": 58,
+   "trust": 6,
+   "dealer": 0
+  },
+  "5484": {
+   "foreign": 65,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3031": {
+   "foreign": 62,
+   "trust": 0,
+   "dealer": 2
+  },
+  "4585": {
+   "foreign": 69,
+   "trust": 0,
+   "dealer": -5
+  },
+  "5234": {
+   "foreign": 63,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6272": {
+   "foreign": 61,
+   "trust": 0,
+   "dealer": 2
+  },
+  "00733": {
+   "foreign": 356,
+   "trust": 0,
+   "dealer": -294
+  },
+  "2885": {
+   "foreign": 1606,
+   "trust": -2150,
+   "dealer": 605
+  },
+  "5203": {
+   "foreign": 64,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2401": {
+   "foreign": 165,
+   "trust": 13,
+   "dealer": -117
+  },
+  "6117": {
+   "foreign": 59,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3060": {
+   "foreign": 60,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4968": {
+   "foreign": 58,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3056": {
+   "foreign": 57,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2031": {
+   "foreign": 46,
+   "trust": 0,
+   "dealer": 11
+  },
+  "6005": {
+   "foreign": 80,
+   "trust": -24,
+   "dealer": 0
+  },
+  "3712": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7721": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4739": {
+   "foreign": 48,
+   "trust": 0,
+   "dealer": 5
+  },
+  "6515": {
+   "foreign": -38,
+   "trust": 89,
+   "dealer": 2
+  },
+  "8473": {
+   "foreign": 61,
+   "trust": 0,
+   "dealer": -10
+  },
+  "9935": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3528": {
+   "foreign": 53,
+   "trust": 0,
+   "dealer": -2
+  },
+  "1786": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8478": {
+   "foreign": 50,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9907": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 12
+  },
+  "3622": {
+   "foreign": 49,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9802": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6405": {
+   "foreign": 48,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3052": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00717": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 46
+  },
+  "6909": {
+   "foreign": 46,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2032": {
+   "foreign": 44,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2493": {
+   "foreign": 28,
+   "trust": 10,
+   "dealer": 8
+  },
+  "4169": {
+   "foreign": 45,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4583": {
+   "foreign": 43,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3545": {
+   "foreign": 44,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5871": {
+   "foreign": -600,
+   "trust": 650,
+   "dealer": -6
+  },
+  "4766": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2425": {
+   "foreign": 44,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8072": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": -4
+  },
+  "8404": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": -4
+  },
+  "4949": {
+   "foreign": 43,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6438": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": 7
+  },
+  "5288": {
+   "foreign": 42,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00982D": {
+   "foreign": -78,
+   "trust": 0,
+   "dealer": 120
+  },
+  "2511": {
+   "foreign": -33,
+   "trust": 0,
+   "dealer": 75
+  },
+  "2483": {
+   "foreign": 42,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6863": {
+   "foreign": 41,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6491": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": 2
+  },
+  "8249": {
+   "foreign": 41,
+   "trust": 0,
+   "dealer": -2
+  },
+  "4108": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9136": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4967": {
+   "foreign": 54,
+   "trust": 26,
+   "dealer": -42
+  },
+  "1563": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6467": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8429": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6224": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00910": {
+   "foreign": -143,
+   "trust": 0,
+   "dealer": 180
+  },
+  "1522": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00770": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 26
+  },
+  "1530": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": -3
+  },
+  "1727": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": -3
+  },
+  "00711B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 36
+  },
+  "1337": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6782": {
+   "foreign": 32,
+   "trust": 0,
+   "dealer": 3
+  },
+  "2472": {
+   "foreign": 25,
+   "trust": 0,
+   "dealer": 9
+  },
+  "2428": {
+   "foreign": 32,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6838": {
+   "foreign": 33,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4545": {
+   "foreign": 33,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1414": {
+   "foreign": 31,
+   "trust": 0,
+   "dealer": 2
+  },
+  "00908": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 37
+  },
+  "3138": {
+   "foreign": 32,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9955": {
+   "foreign": 33,
+   "trust": 0,
+   "dealer": -1
+  },
+  "0051": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 19
+  },
+  "2062": {
+   "foreign": 31,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6449": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 12
+  },
+  "1463": {
+   "foreign": 30,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7786": {
+   "foreign": 32,
+   "trust": 0,
+   "dealer": -2
+  },
+  "8081": {
+   "foreign": 0,
+   "trust": 30,
+   "dealer": -1
+  },
+  "00638R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 29
+  },
+  "8442": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3447": {
+   "foreign": 30,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00666R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 29
+  },
+  "1615": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4555": {
+   "foreign": 28,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6192": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": -6
+  },
+  "3003": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00932": {
+   "foreign": 70,
+   "trust": 0,
+   "dealer": -42
+  },
+  "6525": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": 4
+  },
+  "3443": {
+   "foreign": -376,
+   "trust": 389,
+   "dealer": 14
+  },
+  "4770": {
+   "foreign": 21,
+   "trust": -1,
+   "dealer": 7
+  },
+  "1721": {
+   "foreign": 28,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6164": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9911": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7855": {
+   "foreign": 26,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2423": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2540": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 40
+  },
+  "7610": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 6
+  },
+  "3054": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": -2
+  },
+  "00911": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 7
+  },
+  "1568": {
+   "foreign": 25,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3543": {
+   "foreign": 28,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2546": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6409": {
+   "foreign": 109,
+   "trust": -85,
+   "dealer": 0
+  },
+  "2369": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": -12
+  },
+  "6862": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3011": {
+   "foreign": 24,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00895": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": -5
+  },
+  "6937": {
+   "foreign": 26,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6854": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 4
+  },
+  "5292": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 5
+  },
+  "6283": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2393": {
+   "foreign": -940,
+   "trust": 1004,
+   "dealer": -41
+  },
+  "9906": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3596": {
+   "foreign": -577,
+   "trust": 595,
+   "dealer": 5
+  },
+  "5222": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6756": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7711": {
+   "foreign": 24,
+   "trust": 0,
+   "dealer": -2
+  },
+  "7821": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6128": {
+   "foreign": 25,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2250": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 2
+  },
+  "3015": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3588": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": -5
+  },
+  "00861": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 17
+  },
+  "3338": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3535": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 5
+  },
+  "5225": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6625": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1436": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 14
+  },
+  "8438": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2415": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4942": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1713": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4536": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00912": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00661": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 16
+  },
+  "3021": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2497": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00640L": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 18
+  },
+  "3229": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1733": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2007": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2482": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "006207": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 9
+  },
+  "009808": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 18
+  },
+  "2038": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1325": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3530": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00693U": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 12
+  },
+  "2367": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 16
+  },
+  "4441": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 5
+  },
+  "8499": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9924": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7791": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": -2
+  },
+  "1432": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3130": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6861": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": -2
+  },
+  "3591": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": -5
+  },
+  "2645": {
+   "foreign": 6,
+   "trust": -2,
+   "dealer": 11
+  },
+  "3437": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4560": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00763U": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 11
+  },
+  "00920": {
+   "foreign": 94,
+   "trust": 0,
+   "dealer": -80
+  },
+  "2243": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "009817": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 28
+  },
+  "009809": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 10
+  },
+  "5519": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3032": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3028": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6918": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 2
+  },
+  "9946": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2414": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3027": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7795": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4133": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4737": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1467": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1806": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3057": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5236": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2702": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1533": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1526": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3002": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6533": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 16
+  },
+  "4952": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6133": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6216": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2616": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4582": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1723": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 1
+  },
+  "9941": {
+   "foreign": -153,
+   "trust": 171,
+   "dealer": -8
+  },
+  "00645": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 7
+  },
+  "8105": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "0057": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 2
+  },
+  "8201": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1731": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6657": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3346": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1776": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2462": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1540": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": -9
+  },
+  "2906": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3296": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6933": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2612": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 8
+  },
+  "6781": {
+   "foreign": 8,
+   "trust": -1,
+   "dealer": 2
+  },
+  "00731": {
+   "foreign": 137,
+   "trust": 0,
+   "dealer": -129
+  },
+  "2429": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2430": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2608": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 3
+  },
+  "1906": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6914": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3043": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": -6
+  },
+  "3617": {
+   "foreign": 128,
+   "trust": -119,
+   "dealer": -1
+  },
+  "2731": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4764": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": -2
+  },
+  "4178": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 2
+  },
+  "5244": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6534": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": -2
+  },
+  "9930": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7835": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1417": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4414": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4532": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 21
+  },
+  "6831": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 4
+  },
+  "7730": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": -3
+  },
+  "00982T": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 6
+  },
+  "1466": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00643": {
+   "foreign": -80,
+   "trust": 0,
+   "dealer": 86
+  },
+  "8462": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2030": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1903": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2748": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2450": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1438": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1445": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6794": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6591": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3607": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1735": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2399": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00903": {
+   "foreign": 667,
+   "trust": 0,
+   "dealer": -662
+  },
+  "7631": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3038": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2642": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1539": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1783": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1762": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2237": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4557": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 2
+  },
+  "5215": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2739": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": -1
+  },
+  "009831": {
+   "foreign": -740,
+   "trust": 0,
+   "dealer": 744
+  },
+  "2236": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2636": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3041": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3016": {
+   "foreign": -30,
+   "trust": 0,
+   "dealer": 34
+  },
+  "2929": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6243": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2239": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4930": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1531": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00714": {
+   "foreign": -151,
+   "trust": 0,
+   "dealer": 155
+  },
+  "6906": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7768": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6776": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6698": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8463": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00736": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 8
+  },
+  "1219": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1340": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1465": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1473": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2433": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": -3
+  },
+  "1446": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6582": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2387": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "006205": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 5
+  },
+  "8464": {
+   "foreign": -205,
+   "trust": 208,
+   "dealer": 0
+  },
+  "6947": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8341": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 1
+  },
+  "8467": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9928": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2945": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3557": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3168": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6230": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4572": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4148": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2762": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1725": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1324": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1339": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -2
+  },
+  "4588": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6573": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6931": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -2
+  },
+  "4771": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "006204": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00657": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": -53
+  },
+  "3018": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1730": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9912": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8443": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8481": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7818": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6796": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6934": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6768": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6281": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6504": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4438": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4190": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6165": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": -4
+  },
+  "3501": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1256": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1338": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1752": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2024": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2722": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2440": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2496": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00907": {
+   "foreign": 127,
+   "trust": 0,
+   "dealer": -126
+  },
+  "1321": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1707": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1590": {
+   "foreign": 92,
+   "trust": -92,
+   "dealer": 0
+  },
+  "00899": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2247": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00702": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2022": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8045": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6771": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1418": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00689R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00660": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1471": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2115": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2506": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3669": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": -9
+  },
+  "3679": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3686": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 3
+  },
+  "5907": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5007": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6671": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6792": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8466": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8940": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6753": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 11
+  },
+  "1235": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "006203": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00682U": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "009824": {
+   "foreign": 65,
+   "trust": 0,
+   "dealer": -65
+  },
+  "2939": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 1
+  },
+  "8487": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2208": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00703": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2477": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 4
+  },
+  "00775B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00851": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -2
+  },
+  "00681R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1236": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1220": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1512": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1475": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -2
+  },
+  "1541": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1525": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1435": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2109": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 4
+  },
+  "2012": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2712": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2424": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6916": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6924": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7705": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -4
+  },
+  "2904": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6201": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4912": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2380": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1470": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9929": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6807": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7740": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -5
+  },
+  "6951": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -3
+  },
+  "009810": {
+   "foreign": 102,
+   "trust": 0,
+   "dealer": -103
+  },
+  "2432": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -2
+  },
+  "00876": {
+   "foreign": 129,
+   "trust": 0,
+   "dealer": -130
+  },
+  "1558": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1468": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1423": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1453": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -2
+  },
+  "1203": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2524": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 1
+  },
+  "1817": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1626": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2227": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6969": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": -9
+  },
+  "6754": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6431": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9918": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9931": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2911": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3419": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 3
+  },
+  "3150": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -5
+  },
+  "3164": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2705": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6952": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1413": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1443": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6581": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1516": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8482": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2459": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6936": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1109": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6552": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6789": {
+   "foreign": -5,
+   "trust": -2,
+   "dealer": 4
+  },
+  "6887": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7736": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7760": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6666": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2910": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4994": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5538": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5546": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 5
+  },
+  "1454": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1506": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 1
+  },
+  "1732": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1805": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3266": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 1
+  },
+  "1233": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7722": {
+   "foreign": 0,
+   "trust": -2,
+   "dealer": -1
+  },
+  "6923": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2029": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3014": {
+   "foreign": 37,
+   "trust": -40,
+   "dealer": -1
+  },
+  "00683L": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -4
+  },
+  "2514": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2438": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -4
+  },
+  "6606": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 1
+  },
+  "1583": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1535": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2373": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3308": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3652": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6965": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6955": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6655": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6722": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8908": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9927": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00971": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -4
+  },
+  "2431": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1603": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2028": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00739": {
+   "foreign": -30,
+   "trust": 0,
+   "dealer": 25
+  },
+  "9926": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8367": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8411": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 5
+  },
+  "6464": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -2
+  },
+  "7803": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6115": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4440": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -3
+  },
+  "1537": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1449": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2228": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2509": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": -12
+  },
+  "4569": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6835": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6645": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2488": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1442": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00700": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -3
+  },
+  "3008": {
+   "foreign": -9,
+   "trust": 2,
+   "dealer": 2
+  },
+  "1342": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9942": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6873": {
+   "foreign": -6,
+   "trust": -1,
+   "dealer": 0
+  },
+  "6790": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9937": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1474": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 1
+  },
+  "1234": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -7
+  },
+  "1437": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -6
+  },
+  "1614": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2348": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1623": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8476": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6799": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6908": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 4
+  },
+  "4439": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2753": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2901": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6426": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2535": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3592": {
+   "foreign": -28,
+   "trust": 20,
+   "dealer": 0
+  },
+  "7689": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": -5
+  },
+  "8104": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6674": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4807": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1452": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": -4
+  },
+  "1315": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": -3
+  },
+  "1323": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": -4
+  },
+  "1456": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": -5
+  },
+  "1587": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4195": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -8
+  },
+  "7827": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1517": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6958": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 5
+  },
+  "9943": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "0061": {
+   "foreign": 265,
+   "trust": -900,
+   "dealer": 624
+  },
+  "7822": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2420": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": -8
+  },
+  "5525": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1472": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1451": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1604": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2017": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2231": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": -6
+  },
+  "5706": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6928": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2008": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1225": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6901": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 3
+  },
+  "006206": {
+   "foreign": -41,
+   "trust": 0,
+   "dealer": 28
+  },
+  "1760": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1110": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6184": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1419": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00897": {
+   "foreign": 131,
+   "trust": 0,
+   "dealer": -145
+  },
+  "2723": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4736": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": -5
+  },
+  "00668": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -15
+  },
+  "2701": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": -6
+  },
+  "1726": {
+   "foreign": -15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2460": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00913": {
+   "foreign": 101,
+   "trust": 0,
+   "dealer": -117
+  },
+  "00670L": {
+   "foreign": 42,
+   "trust": 0,
+   "dealer": -58
+  },
+  "1464": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5306": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3321": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9103": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1532": {
+   "foreign": -18,
+   "trust": 0,
+   "dealer": 2
+  },
+  "1309": {
+   "foreign": -72,
+   "trust": 0,
+   "dealer": 56
+  },
+  "4961": {
+   "foreign": 52,
+   "trust": -66,
+   "dealer": -3
+  },
+  "2013": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2114": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2852": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00783": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -17
+  },
+  "009834": {
+   "foreign": 69,
+   "trust": 0,
+   "dealer": -86
+  },
+  "3702": {
+   "foreign": -14166,
+   "trust": 13730,
+   "dealer": 418
+  },
+  "00710B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -18
+  },
+  "7812": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -15
+  },
+  "6695": {
+   "foreign": -18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1231": {
+   "foreign": -19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00684R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -19
+  },
+  "2461": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": -38
+  },
+  "6592": {
+   "foreign": -15,
+   "trust": 0,
+   "dealer": -4
+  },
+  "4119": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2613": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6024": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3257": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7867": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": -29
+  },
+  "1617": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4755": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": -15
+  },
+  "6136": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2707": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5269": {
+   "foreign": -99,
+   "trust": 94,
+   "dealer": -17
+  },
+  "6225": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3058": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6558": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1201": {
+   "foreign": -26,
+   "trust": 0,
+   "dealer": 3
+  },
+  "1598": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2816": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": -19
+  },
+  "2316": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": -3
+  },
+  "4935": {
+   "foreign": -31,
+   "trust": 0,
+   "dealer": 5
+  },
+  "4426": {
+   "foreign": -26,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2442": {
+   "foreign": -26,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4137": {
+   "foreign": -19,
+   "trust": 0,
+   "dealer": -8
+  },
+  "4104": {
+   "foreign": -27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4106": {
+   "foreign": -26,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1108": {
+   "foreign": -25,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6691": {
+   "foreign": -28,
+   "trust": -1,
+   "dealer": 1
+  },
+  "2832": {
+   "foreign": -26,
+   "trust": 0,
+   "dealer": -2
+  },
+  "2537": {
+   "foreign": -28,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7780": {
+   "foreign": -60,
+   "trust": 0,
+   "dealer": 32
+  },
+  "00647L": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -31
+  },
+  "9905": {
+   "foreign": -29,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2849": {
+   "foreign": -31,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2704": {
+   "foreign": -29,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1737": {
+   "foreign": -30,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5283": {
+   "foreign": -31,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1529": {
+   "foreign": -31,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3092": {
+   "foreign": -31,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3705": {
+   "foreign": -32,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4989": {
+   "foreign": -33,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1618": {
+   "foreign": 44,
+   "trust": 0,
+   "dealer": -76
+  },
+  "5608": {
+   "foreign": -34,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1734": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": -17
+  },
+  "1773": {
+   "foreign": -3,
+   "trust": -30,
+   "dealer": -1
+  },
+  "1616": {
+   "foreign": -35,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2025": {
+   "foreign": -40,
+   "trust": 0,
+   "dealer": 4
+  },
+  "8162": {
+   "foreign": -28,
+   "trust": 0,
+   "dealer": -8
+  },
+  "7749": {
+   "foreign": -36,
+   "trust": 0,
+   "dealer": -1
+  },
+  "9908": {
+   "foreign": -38,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00989A": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -36
+  },
+  "1702": {
+   "foreign": -39,
+   "trust": 0,
+   "dealer": 0
+  },
+  "009830": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -42
+  },
+  "4999": {
+   "foreign": -40,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1460": {
+   "foreign": -42,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7799": {
+   "foreign": -45,
+   "trust": -1,
+   "dealer": 4
+  },
+  "4934": {
+   "foreign": -44,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00916": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": -30
+  },
+  "5285": {
+   "foreign": -43,
+   "trust": 0,
+   "dealer": -1
+  },
+  "5607": {
+   "foreign": -40,
+   "trust": 0,
+   "dealer": -5
+  },
+  "5533": {
+   "foreign": -40,
+   "trust": 0,
+   "dealer": -5
+  },
+  "6477": {
+   "foreign": -45,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6598": {
+   "foreign": -49,
+   "trust": 0,
+   "dealer": 3
+  },
+  "4720": {
+   "foreign": -49,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2498": {
+   "foreign": -42,
+   "trust": 0,
+   "dealer": -6
+  },
+  "2601": {
+   "foreign": -48,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00924": {
+   "foreign": -131,
+   "trust": 0,
+   "dealer": 83
+  },
+  "2516": {
+   "foreign": -46,
+   "trust": 0,
+   "dealer": -4
+  },
+  "2527": {
+   "foreign": -37,
+   "trust": 0,
+   "dealer": -13
+  },
+  "00678": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": -74
+  },
+  "2329": {
+   "foreign": -78,
+   "trust": 0,
+   "dealer": 27
+  },
+  "00983D": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": -39
+  },
+  "00771": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -52
+  },
+  "2023": {
+   "foreign": -59,
+   "trust": 0,
+   "dealer": 7
+  },
+  "6142": {
+   "foreign": -52,
+   "trust": 0,
+   "dealer": -1
+  },
+  "009800": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -50
+  },
+  "2476": {
+   "foreign": -60,
+   "trust": 0,
+   "dealer": 6
+  },
+  "9919": {
+   "foreign": -55,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2466": {
+   "foreign": -51,
+   "trust": 0,
+   "dealer": -4
+  },
+  "00636": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": -73
+  },
+  "00639": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": -84
+  },
+  "2103": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": -73
+  },
+  "2241": {
+   "foreign": -57,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2505": {
+   "foreign": -63,
+   "trust": 0,
+   "dealer": 6
+  },
+  "1608": {
+   "foreign": -35,
+   "trust": 0,
+   "dealer": -22
+  },
+  "2923": {
+   "foreign": -56,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6890": {
+   "foreign": 1036,
+   "trust": -1084,
+   "dealer": -10
+  },
+  "3716": {
+   "foreign": -43,
+   "trust": 0,
+   "dealer": -15
+  },
+  "2434": {
+   "foreign": -59,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2727": {
+   "foreign": -60,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00654R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -60
+  },
+  "3406": {
+   "foreign": -57,
+   "trust": -35,
+   "dealer": 32
+  },
+  "6451": {
+   "foreign": -77,
+   "trust": -1,
+   "dealer": 16
+  },
+  "2491": {
+   "foreign": -62,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2059": {
+   "foreign": -128,
+   "trust": 51,
+   "dealer": 15
+  },
+  "2908": {
+   "foreign": -52,
+   "trust": 0,
+   "dealer": -12
+  },
+  "00987A": {
+   "foreign": 87,
+   "trust": 0,
+   "dealer": -153
+  },
+  "2905": {
+   "foreign": -66,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2338": {
+   "foreign": -72,
+   "trust": 0,
+   "dealer": 5
+  },
+  "2258": {
+   "foreign": -65,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2009": {
+   "foreign": -54,
+   "trust": 0,
+   "dealer": -14
+  },
+  "1459": {
+   "foreign": -51,
+   "trust": 0,
+   "dealer": -18
+  },
+  "7750": {
+   "foreign": -151,
+   "trust": 62,
+   "dealer": 19
+  },
+  "1447": {
+   "foreign": -71,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1457": {
+   "foreign": -72,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2534": {
+   "foreign": -72,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2545": {
+   "foreign": -50,
+   "trust": 0,
+   "dealer": -22
+  },
+  "00917": {
+   "foreign": 26,
+   "trust": 0,
+   "dealer": -99
+  },
+  "2611": {
+   "foreign": -50,
+   "trust": 0,
+   "dealer": -24
+  },
+  "6226": {
+   "foreign": -75,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3049": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -75
+  },
+  "2010": {
+   "foreign": -76,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2349": {
+   "foreign": -77,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9925": {
+   "foreign": -81,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9940": {
+   "foreign": -82,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6944": {
+   "foreign": -87,
+   "trust": 5,
+   "dealer": 1
+  },
+  "2362": {
+   "foreign": -96,
+   "trust": 0,
+   "dealer": 13
+  },
+  "7788": {
+   "foreign": -79,
+   "trust": 0,
+   "dealer": -5
+  },
+  "2530": {
+   "foreign": -114,
+   "trust": 0,
+   "dealer": 28
+  },
+  "00960": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": -81
+  },
+  "4564": {
+   "foreign": -90,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3605": {
+   "foreign": -189,
+   "trust": 10,
+   "dealer": 86
+  },
+  "1217": {
+   "foreign": -73,
+   "trust": 0,
+   "dealer": -21
+  },
+  "2392": {
+   "foreign": -95,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1104": {
+   "foreign": -95,
+   "trust": 0,
+   "dealer": -2
+  },
+  "1527": {
+   "foreign": -99,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1434": {
+   "foreign": -99,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2107": {
+   "foreign": -75,
+   "trust": 0,
+   "dealer": -24
+  },
+  "1612": {
+   "foreign": -98,
+   "trust": 0,
+   "dealer": -3
+  },
+  "1712": {
+   "foreign": -101,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1316": {
+   "foreign": -101,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2706": {
+   "foreign": -91,
+   "trust": 0,
+   "dealer": -10
+  },
+  "3653": {
+   "foreign": -306,
+   "trust": 206,
+   "dealer": -6
+  },
+  "2467": {
+   "foreign": -163,
+   "trust": 33,
+   "dealer": 24
+  },
+  "3135": {
+   "foreign": -112,
+   "trust": 0,
+   "dealer": 5
+  },
+  "1808": {
+   "foreign": -109,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3017": {
+   "foreign": -592,
+   "trust": 499,
+   "dealer": -17
+  },
+  "6177": {
+   "foreign": -86,
+   "trust": 2,
+   "dealer": -27
+  },
+  "2102": {
+   "foreign": -112,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1720": {
+   "foreign": -114,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2536": {
+   "foreign": -114,
+   "trust": 0,
+   "dealer": -5
+  },
+  "9934": {
+   "foreign": -116,
+   "trust": 0,
+   "dealer": -3
+  },
+  "1229": {
+   "foreign": -4367,
+   "trust": 4337,
+   "dealer": -89
+  },
+  "0055": {
+   "foreign": -40,
+   "trust": 0,
+   "dealer": -83
+  },
+  "2617": {
+   "foreign": -99,
+   "trust": 1,
+   "dealer": -26
+  },
+  "2206": {
+   "foreign": -18,
+   "trust": -100,
+   "dealer": -7
+  },
+  "8996": {
+   "foreign": -132,
+   "trust": -16,
+   "dealer": 21
+  },
+  "2014": {
+   "foreign": -58,
+   "trust": 0,
+   "dealer": -70
+  },
+  "009813": {
+   "foreign": -58,
+   "trust": 0,
+   "dealer": -71
+  },
+  "1611": {
+   "foreign": -130,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00972": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": -119
+  },
+  "2528": {
+   "foreign": -137,
+   "trust": 0,
+   "dealer": 6
+  },
+  "3518": {
+   "foreign": -131,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2397": {
+   "foreign": -131,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2913": {
+   "foreign": -135,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2520": {
+   "foreign": -119,
+   "trust": 0,
+   "dealer": -17
+  },
+  "6962": {
+   "foreign": -124,
+   "trust": 0,
+   "dealer": -12
+  },
+  "1455": {
+   "foreign": -140,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1305": {
+   "foreign": -144,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00635U": {
+   "foreign": 135,
+   "trust": 0,
+   "dealer": -280
+  },
+  "3450": {
+   "foreign": 107,
+   "trust": -234,
+   "dealer": -17
+  },
+  "00986A": {
+   "foreign": -86,
+   "trust": 0,
+   "dealer": -59
+  },
+  "5434": {
+   "foreign": 87,
+   "trust": -240,
+   "dealer": 8
+  },
+  "9921": {
+   "foreign": -149,
+   "trust": -2,
+   "dealer": 1
+  },
+  "00738U": {
+   "foreign": 99,
+   "trust": 0,
+   "dealer": -249
+  },
+  "2204": {
+   "foreign": -151,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8039": {
+   "foreign": -366,
+   "trust": 298,
+   "dealer": -86
+  },
+  "1560": {
+   "foreign": 106,
+   "trust": -300,
+   "dealer": 40
+  },
+  "2106": {
+   "foreign": -155,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1227": {
+   "foreign": -157,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5531": {
+   "foreign": -157,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1708": {
+   "foreign": -159,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2836": {
+   "foreign": -161,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9105": {
+   "foreign": -162,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1218": {
+   "foreign": -164,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1310": {
+   "foreign": -168,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00737": {
+   "foreign": 78,
+   "trust": 0,
+   "dealer": -247
+  },
+  "5534": {
+   "foreign": -173,
+   "trust": 0,
+   "dealer": 2
+  },
+  "00983A": {
+   "foreign": 105,
+   "trust": 0,
+   "dealer": -278
+  },
+  "2108": {
+   "foreign": -190,
+   "trust": 0,
+   "dealer": 17
+  },
+  "4306": {
+   "foreign": -177,
+   "trust": 0,
+   "dealer": 2
+  },
+  "00752": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": -161
+  },
+  "3010": {
+   "foreign": -843,
+   "trust": 660,
+   "dealer": 2
+  },
+  "00935": {
+   "foreign": 490,
+   "trust": -220,
+   "dealer": -453
+  },
+  "3050": {
+   "foreign": -161,
+   "trust": 0,
+   "dealer": -23
+  },
+  "00735": {
+   "foreign": -43,
+   "trust": 0,
+   "dealer": -146
+  },
+  "5515": {
+   "foreign": -178,
+   "trust": 0,
+   "dealer": -11
+  },
+  "2850": {
+   "foreign": 418,
+   "trust": -598,
+   "dealer": -12
+  },
+  "2538": {
+   "foreign": -197,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2379": {
+   "foreign": 2491,
+   "trust": -2779,
+   "dealer": 91
+  },
+  "6949": {
+   "foreign": 1984,
+   "trust": -2,
+   "dealer": -2191
+  },
+  "6415": {
+   "foreign": -225,
+   "trust": -4,
+   "dealer": 19
+  },
+  "1476": {
+   "foreign": -762,
+   "trust": 525,
+   "dealer": 21
+  },
+  "4142": {
+   "foreign": -162,
+   "trust": 0,
+   "dealer": -59
+  },
+  "3167": {
+   "foreign": 389,
+   "trust": -637,
+   "dealer": 25
+  },
+  "009833": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -227
+  },
+  "00885": {
+   "foreign": -541,
+   "trust": 0,
+   "dealer": 307
+  },
+  "6526": {
+   "foreign": -216,
+   "trust": -117,
+   "dealer": 98
+  },
+  "00945B": {
+   "foreign": -1055,
+   "trust": 0,
+   "dealer": 819
+  },
+  "6176": {
+   "foreign": -249,
+   "trust": 0,
+   "dealer": 11
+  },
+  "2915": {
+   "foreign": -198,
+   "trust": 0,
+   "dealer": -43
+  },
+  "2547": {
+   "foreign": -219,
+   "trust": 0,
+   "dealer": -25
+  },
+  "00423A": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -243
+  },
+  "1307": {
+   "foreign": -268,
+   "trust": 0,
+   "dealer": 17
+  },
+  "4915": {
+   "foreign": 2940,
+   "trust": -3203,
+   "dealer": 7
+  },
+  "5522": {
+   "foreign": -184,
+   "trust": -6,
+   "dealer": -67
+  },
+  "00648R": {
+   "foreign": -68,
+   "trust": 0,
+   "dealer": -192
+  },
+  "2501": {
+   "foreign": -2381,
+   "trust": 2238,
+   "dealer": -118
+  },
+  "6442": {
+   "foreign": -278,
+   "trust": 0,
+   "dealer": 15
+  },
+  "2515": {
+   "foreign": -271,
+   "trust": 0,
+   "dealer": 8
+  },
+  "1710": {
+   "foreign": -263,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6715": {
+   "foreign": 439,
+   "trust": -680,
+   "dealer": -23
+  },
+  "00410A": {
+   "foreign": -441,
+   "trust": 0,
+   "dealer": 165
+  },
+  "6805": {
+   "foreign": -59,
+   "trust": -258,
+   "dealer": 40
+  },
+  "6257": {
+   "foreign": -920,
+   "trust": 529,
+   "dealer": 112
+  },
+  "2474": {
+   "foreign": -62,
+   "trust": -195,
+   "dealer": -23
+  },
+  "1440": {
+   "foreign": -282,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1905": {
+   "foreign": -235,
+   "trust": 0,
+   "dealer": -52
+  },
+  "00633L": {
+   "foreign": 65,
+   "trust": 0,
+   "dealer": -354
+  },
+  "1103": {
+   "foreign": -249,
+   "trust": 0,
+   "dealer": -42
+  },
+  "2383": {
+   "foreign": -570,
+   "trust": 186,
+   "dealer": 85
+  },
+  "4904": {
+   "foreign": 1910,
+   "trust": -1384,
+   "dealer": -838
+  },
+  "4155": {
+   "foreign": -302,
+   "trust": 0,
+   "dealer": -11
+  },
+  "1722": {
+   "foreign": -319,
+   "trust": -4,
+   "dealer": 0
+  },
+  "8271": {
+   "foreign": -311,
+   "trust": 0,
+   "dealer": -13
+  },
+  "00956": {
+   "foreign": -95,
+   "trust": 0,
+   "dealer": -232
+  },
+  "2458": {
+   "foreign": -401,
+   "trust": 110,
+   "dealer": -39
+  },
+  "4960": {
+   "foreign": -332,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2034": {
+   "foreign": -333,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6957": {
+   "foreign": -334,
+   "trust": 0,
+   "dealer": -7
+  },
+  "2359": {
+   "foreign": -420,
+   "trust": 0,
+   "dealer": 78
+  },
+  "00927": {
+   "foreign": -335,
+   "trust": 0,
+   "dealer": -8
+  },
+  "1904": {
+   "foreign": -328,
+   "trust": 0,
+   "dealer": -19
+  },
+  "2489": {
+   "foreign": -398,
+   "trust": 0,
+   "dealer": 46
+  },
+  "4976": {
+   "foreign": -366,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3665": {
+   "foreign": -283,
+   "trust": -146,
+   "dealer": 45
+  },
+  "1313": {
+   "foreign": -392,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2360": {
+   "foreign": -472,
+   "trust": 70,
+   "dealer": 0
+  },
+  "2354": {
+   "foreign": -530,
+   "trust": -29,
+   "dealer": 154
+  },
+  "7769": {
+   "foreign": -621,
+   "trust": 148,
+   "dealer": 58
+  },
+  "00706L": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -428
+  },
+  "4763": {
+   "foreign": 2070,
+   "trust": -2457,
+   "dealer": -48
+  },
+  "00641R": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -446
+  },
+  "00728": {
+   "foreign": -20,
+   "trust": 0,
+   "dealer": -434
+  },
+  "1907": {
+   "foreign": -432,
+   "trust": 0,
+   "dealer": -28
+  },
+  "3701": {
+   "foreign": -496,
+   "trust": 0,
+   "dealer": 16
+  },
+  "1304": {
+   "foreign": -515,
+   "trust": 0,
+   "dealer": 34
+  },
+  "00701": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": -518
+  },
+  "2104": {
+   "foreign": -489,
+   "trust": 0,
+   "dealer": -11
+  },
+  "3040": {
+   "foreign": -205,
+   "trust": 0,
+   "dealer": -299
+  },
+  "6669": {
+   "foreign": -2376,
+   "trust": 1863,
+   "dealer": 6
+  },
+  "2101": {
+   "foreign": -495,
+   "trust": 0,
+   "dealer": -17
+  },
+  "2838": {
+   "foreign": -496,
+   "trust": -4,
+   "dealer": -17
+  },
+  "00981T": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": -577
+  },
+  "00646": {
+   "foreign": -19,
+   "trust": 560,
+   "dealer": -1109
+  },
+  "6614": {
+   "foreign": -575,
+   "trust": 0,
+   "dealer": 1
+  },
+  "2486": {
+   "foreign": -617,
+   "trust": -2,
+   "dealer": 28
+  },
+  "4919": {
+   "foreign": -943,
+   "trust": -3,
+   "dealer": 354
+  },
+  "00852L": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -623
+  },
+  "2353": {
+   "foreign": -449,
+   "trust": -29,
+   "dealer": -158
+  },
+  "8046": {
+   "foreign": -289,
+   "trust": -365,
+   "dealer": 10
+  },
+  "2455": {
+   "foreign": 665,
+   "trust": -1486,
+   "dealer": 172
+  },
+  "2327": {
+   "foreign": -345,
+   "trust": -4,
+   "dealer": -305
+  },
+  "6269": {
+   "foreign": -766,
+   "trust": 0,
+   "dealer": 91
+  },
+  "1909": {
+   "foreign": -604,
+   "trust": 0,
+   "dealer": -83
+  },
+  "6196": {
+   "foreign": -744,
+   "trust": 33,
+   "dealer": -2
+  },
+  "00891": {
+   "foreign": -821,
+   "trust": 0,
+   "dealer": 98
+  },
+  "2201": {
+   "foreign": -740,
+   "trust": -5,
+   "dealer": 19
+  },
+  "3029": {
+   "foreign": -1404,
+   "trust": 400,
+   "dealer": 219
+  },
+  "00963": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": -784
+  },
+  "00419A": {
+   "foreign": 168,
+   "trust": 0,
+   "dealer": -962
+  },
+  "1303": {
+   "foreign": -1655,
+   "trust": -615,
+   "dealer": 1474
+  },
+  "2887": {
+   "foreign": 651,
+   "trust": -587,
+   "dealer": -876
+  },
+  "00992A": {
+   "foreign": 17906,
+   "trust": 0,
+   "dealer": -18734
+  },
+  "00708L": {
+   "foreign": 65,
+   "trust": 0,
+   "dealer": -896
+  },
+  "3149": {
+   "foreign": -784,
+   "trust": 0,
+   "dealer": -54
+  },
+  "3189": {
+   "foreign": -1955,
+   "trust": 624,
+   "dealer": 466
+  },
+  "1314": {
+   "foreign": -857,
+   "trust": 0,
+   "dealer": -8
+  },
+  "6416": {
+   "foreign": -914,
+   "trust": 0,
+   "dealer": 23
+  },
+  "2413": {
+   "foreign": -921,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6282": {
+   "foreign": -1141,
+   "trust": 0,
+   "dealer": 219
+  },
+  "6213": {
+   "foreign": -947,
+   "trust": -26,
+   "dealer": 29
+  },
+  "2912": {
+   "foreign": 97,
+   "trust": -1070,
+   "dealer": 9
+  },
+  "1308": {
+   "foreign": -975,
+   "trust": 0,
+   "dealer": -7
+  },
+  "1326": {
+   "foreign": -681,
+   "trust": -433,
+   "dealer": 127
+  },
+  "8021": {
+   "foreign": 292,
+   "trust": -1312,
+   "dealer": 32
+  },
+  "2492": {
+   "foreign": -1190,
+   "trust": -5,
+   "dealer": 201
+  },
+  "1718": {
+   "foreign": -1071,
+   "trust": 0,
+   "dealer": -4
+  },
+  "2015": {
+   "foreign": -191,
+   "trust": -919,
+   "dealer": 0
+  },
+  "00922": {
+   "foreign": 68,
+   "trust": 0,
+   "dealer": -1274
+  },
+  "00713": {
+   "foreign": 250,
+   "trust": 0,
+   "dealer": -1529
+  },
+  "00991B": {
+   "foreign": -552,
+   "trust": 0,
+   "dealer": -731
+  },
+  "2328": {
+   "foreign": -1396,
+   "trust": 0,
+   "dealer": 66
+  },
+  "00662": {
+   "foreign": -440,
+   "trust": 0,
+   "dealer": -904
+  },
+  "2374": {
+   "foreign": -1401,
+   "trust": 0,
+   "dealer": 26
+  },
+  "2105": {
+   "foreign": -1222,
+   "trust": -236,
+   "dealer": 41
+  },
+  "2890": {
+   "foreign": -5221,
+   "trust": 3560,
+   "dealer": 216
+  },
+  "2820": {
+   "foreign": -1170,
+   "trust": 0,
+   "dealer": -287
+  },
+  "5876": {
+   "foreign": -663,
+   "trust": -1072,
+   "dealer": 252
+  },
+  "2892": {
+   "foreign": 2863,
+   "trust": -4946,
+   "dealer": 523
+  },
+  "3026": {
+   "foreign": -1139,
+   "trust": -606,
+   "dealer": 27
+  },
+  "0053": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": -1834
+  },
+  "00650L": {
+   "foreign": -210,
+   "trust": 0,
+   "dealer": -1612
+  },
+  "6443": {
+   "foreign": -1836,
+   "trust": 0,
+   "dealer": -1
+  },
+  "9945": {
+   "foreign": -1620,
+   "trust": -5,
+   "dealer": -245
+  },
+  "2002": {
+   "foreign": -1791,
+   "trust": -76,
+   "dealer": -33
+  },
+  "1402": {
+   "foreign": 8162,
+   "trust": -10506,
+   "dealer": 395
+  },
+  "009829": {
+   "foreign": -1067,
+   "trust": 0,
+   "dealer": -883
+  },
+  "2884": {
+   "foreign": -5844,
+   "trust": 3454,
+   "dealer": 411
+  },
+  "00984D": {
+   "foreign": -1405,
+   "trust": 0,
+   "dealer": -614
+  },
+  "00673R": {
+   "foreign": -111,
+   "trust": 0,
+   "dealer": -2036
+  },
+  "2324": {
+   "foreign": -3463,
+   "trust": 154,
+   "dealer": 1062
+  },
+  "2897": {
+   "foreign": -2252,
+   "trust": 6,
+   "dealer": -15
+  },
+  "2812": {
+   "foreign": -2291,
+   "trust": -10,
+   "dealer": -1
+  },
+  "2889": {
+   "foreign": -2340,
+   "trust": 12,
+   "dealer": -12
+  },
+  "00665L": {
+   "foreign": -163,
+   "trust": 0,
+   "dealer": -2181
+  },
+  "1802": {
+   "foreign": -2527,
+   "trust": -3,
+   "dealer": 180
+  },
+  "2368": {
+   "foreign": -2705,
+   "trust": 212,
+   "dealer": 23
+  },
+  "2355": {
+   "foreign": -3346,
+   "trust": 520,
+   "dealer": 269
+  },
+  "00637L": {
+   "foreign": 378,
+   "trust": 0,
+   "dealer": -2950
+  },
+  "00416A": {
+   "foreign": -737,
+   "trust": 0,
+   "dealer": -1862
+  },
+  "6116": {
+   "foreign": -2333,
+   "trust": 0,
+   "dealer": -289
+  },
+  "2903": {
+   "foreign": 460,
+   "trust": -3244,
+   "dealer": -64
+  },
+  "00753L": {
+   "foreign": -491,
+   "trust": 0,
+   "dealer": -2462
+  },
+  "3576": {
+   "foreign": -2953,
+   "trust": 0,
+   "dealer": -20
+  },
+  "2801": {
+   "foreign": 5958,
+   "trust": -9017,
+   "dealer": 62
+  },
+  "0056": {
+   "foreign": 4353,
+   "trust": 0,
+   "dealer": -7570
+  },
+  "2886": {
+   "foreign": -1989,
+   "trust": -1707,
+   "dealer": 417
+  },
+  "00676R": {
+   "foreign": 44,
+   "trust": 0,
+   "dealer": -3465
+  },
+  "1102": {
+   "foreign": -3759,
+   "trust": 98,
+   "dealer": 53
+  },
+  "9904": {
+   "foreign": -3539,
+   "trust": -9,
+   "dealer": -106
+  },
+  "2880": {
+   "foreign": 4347,
+   "trust": -8562,
+   "dealer": 373
+  },
+  "1216": {
+   "foreign": 644,
+   "trust": -4959,
+   "dealer": 386
+  },
+  "2618": {
+   "foreign": 3282,
+   "trust": -8142,
+   "dealer": 703
+  },
+  "4958": {
+   "foreign": -3924,
+   "trust": -759,
+   "dealer": 230
+  },
+  "00664R": {
+   "foreign": -648,
+   "trust": 0,
+   "dealer": -3902
+  },
+  "009826": {
+   "foreign": 182,
+   "trust": 3199,
+   "dealer": -8156
+  },
+  "8070": {
+   "foreign": -4846,
+   "trust": 0,
+   "dealer": 32
+  },
+  "009816": {
+   "foreign": 9720,
+   "trust": 0,
+   "dealer": -15029
+  },
+  "1101": {
+   "foreign": -5820,
+   "trust": -38,
+   "dealer": 0
+  },
+  "00947": {
+   "foreign": -2239,
+   "trust": 0,
+   "dealer": -3843
+  },
+  "2834": {
+   "foreign": -6306,
+   "trust": -53,
+   "dealer": -36
+  },
+  "00993A": {
+   "foreign": 1754,
+   "trust": 0,
+   "dealer": -8309
+  },
+  "00985B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -7098
+  },
+  "5880": {
+   "foreign": -7771,
+   "trust": -25,
+   "dealer": 328
+  },
+  "00953B": {
+   "foreign": -320,
+   "trust": 0,
+   "dealer": -7381
+  },
+  "2883": {
+   "foreign": -19239,
+   "trust": 10578,
+   "dealer": 605
+  },
+  "2313": {
+   "foreign": -14469,
+   "trust": 6012,
+   "dealer": -407
+  },
+  "3231": {
+   "foreign": -11529,
+   "trust": 1332,
+   "dealer": 457
+  },
+  "2845": {
+   "foreign": 1164,
+   "trust": -11510,
+   "dealer": 0
+  },
+  "2409": {
+   "foreign": -9938,
+   "trust": 219,
+   "dealer": -666
+  },
+  "00878": {
+   "foreign": 827,
+   "trust": 0,
+   "dealer": -11476
+  },
+  "3481": {
+   "foreign": -10078,
+   "trust": 166,
+   "dealer": -863
+  },
+  "00632R": {
+   "foreign": -718,
+   "trust": 0,
+   "dealer": -16153
+  },
+  "00991A": {
+   "foreign": -11540,
+   "trust": 0,
+   "dealer": -6866
+  },
+  "00981A": {
+   "foreign": -28069,
+   "trust": 0,
+   "dealer": 5237
+  },
+  "00712": {
+   "foreign": -4958,
+   "trust": 0,
+   "dealer": -24839
+  },
+  "2891": {
+   "foreign": 12447,
+   "trust": -54067,
+   "dealer": 1893
+  },
+  "00918": {
+   "foreign": -12912,
+   "trust": 0,
+   "dealer": -51951
+  }
+ },
+ "tpex": {
+  "00411A": {
+   "foreign": -421,
+   "trust": 0,
+   "dealer": -1850
+  },
+  "006201": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 12
+  },
+  "00679B": {
+   "foreign": 281,
+   "trust": 0,
+   "dealer": 3136
+  },
+  "00687B": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": -2597
+  },
+  "00687C": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00694B": {
+   "foreign": 123,
+   "trust": 0,
+   "dealer": -106
+  },
+  "00695B": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 31
+  },
+  "00696B": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": -228
+  },
+  "00697B": {
+   "foreign": -18,
+   "trust": 0,
+   "dealer": -203
+  },
+  "00719B": {
+   "foreign": -89,
+   "trust": 0,
+   "dealer": -793
+  },
+  "00720B": {
+   "foreign": -556,
+   "trust": 0,
+   "dealer": 231
+  },
+  "00722B": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 13
+  },
+  "00723B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -8
+  },
+  "00724B": {
+   "foreign": -40,
+   "trust": 0,
+   "dealer": 26
+  },
+  "00725B": {
+   "foreign": -306,
+   "trust": 0,
+   "dealer": -218
+  },
+  "00726B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -118
+  },
+  "00727B": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -203
+  },
+  "00734B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00740B": {
+   "foreign": 155,
+   "trust": 0,
+   "dealer": -169
+  },
+  "00741B": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": 25
+  },
+  "00746B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 34
+  },
+  "00749B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00750B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00751B": {
+   "foreign": -2552,
+   "trust": 0,
+   "dealer": 763
+  },
+  "00754B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -17
+  },
+  "00755B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -11
+  },
+  "00756B": {
+   "foreign": -53,
+   "trust": 0,
+   "dealer": 46
+  },
+  "00758B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00759B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00760B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -3
+  },
+  "00761B": {
+   "foreign": 31,
+   "trust": 0,
+   "dealer": -28
+  },
+  "00764B": {
+   "foreign": 76,
+   "trust": 0,
+   "dealer": -96
+  },
+  "00768B": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 22
+  },
+  "00772B": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": -316
+  },
+  "00773B": {
+   "foreign": 122,
+   "trust": 0,
+   "dealer": -104
+  },
+  "00777B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00778B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00779B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00780B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00781B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -73
+  },
+  "00782B": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": -16
+  },
+  "00785B": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00786B": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 9
+  },
+  "00787B": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 17
+  },
+  "00788B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -2
+  },
+  "00789B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00791B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00792B": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": -21
+  },
+  "00795B": {
+   "foreign": 366,
+   "trust": 0,
+   "dealer": -675
+  },
+  "00799B": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00834B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00836B": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": -8
+  },
+  "00840B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00841B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00842B": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": -42
+  },
+  "00844B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "00845B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00846B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00848B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 3
+  },
+  "00849B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -6
+  },
+  "00853B": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 43
+  },
+  "00856B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00857B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 98
+  },
+  "00858": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": -131
+  },
+  "00859B": {
+   "foreign": 286,
+   "trust": 0,
+   "dealer": -742
+  },
+  "00860B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 3
+  },
+  "00862B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 4
+  },
+  "00863B": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -2
+  },
+  "00864B": {
+   "foreign": 457,
+   "trust": 0,
+   "dealer": 164
+  },
+  "00867B": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": -20
+  },
+  "00870B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00877": {
+   "foreign": -126,
+   "trust": 0,
+   "dealer": 243
+  },
+  "00884B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -195
+  },
+  "00886": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -10
+  },
+  "00887": {
+   "foreign": -938,
+   "trust": 0,
+   "dealer": 544
+  },
+  "00888": {
+   "foreign": 157,
+   "trust": 0,
+   "dealer": 404
+  },
+  "00890B": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": -8
+  },
+  "00928": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": -15
+  },
+  "00931B": {
+   "foreign": 692,
+   "trust": 0,
+   "dealer": -504
+  },
+  "00933B": {
+   "foreign": -299,
+   "trust": 0,
+   "dealer": -2009
+  },
+  "00937B": {
+   "foreign": -1412,
+   "trust": 0,
+   "dealer": -1490
+  },
+  "00942B": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 89
+  },
+  "00948B": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": -1666
+  },
+  "00950B": {
+   "foreign": -191,
+   "trust": 0,
+   "dealer": -1746
+  },
+  "00955": {
+   "foreign": 55,
+   "trust": 0,
+   "dealer": -542
+  },
+  "00957B": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "00958B": {
+   "foreign": 903,
+   "trust": 0,
+   "dealer": -794
+  },
+  "00959B": {
+   "foreign": -119,
+   "trust": 0,
+   "dealer": 405
+  },
+  "00966B": {
+   "foreign": -330,
+   "trust": 0,
+   "dealer": 340
+  },
+  "00967B": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -13
+  },
+  "00968B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1048
+  },
+  "00969B": {
+   "foreign": 635,
+   "trust": 0,
+   "dealer": -345
+  },
+  "00970B": {
+   "foreign": 287,
+   "trust": 0,
+   "dealer": 115
+  },
+  "009806": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 4
+  },
+  "009807": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 13
+  },
+  "00980B": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": -5
+  },
+  "00980D": {
+   "foreign": -26,
+   "trust": 0,
+   "dealer": -6
+  },
+  "00980T": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 18
+  },
+  "009814": {
+   "foreign": 58,
+   "trust": 0,
+   "dealer": 69
+  },
+  "009815": {
+   "foreign": 71,
+   "trust": 0,
+   "dealer": -46
+  },
+  "00981B": {
+   "foreign": -2517,
+   "trust": 0,
+   "dealer": -2502
+  },
+  "00981D": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -243
+  },
+  "009822": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 55
+  },
+  "009823": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": -644
+  },
+  "009825": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 97
+  },
+  "00982B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 1
+  },
+  "00983B": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": -22
+  },
+  "00984B": {
+   "foreign": -294,
+   "trust": 0,
+   "dealer": 263
+  },
+  "00985D": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": -305
+  },
+  "00986D": {
+   "foreign": -116,
+   "trust": 0,
+   "dealer": -166
+  },
+  "00987B": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -326
+  },
+  "00987D": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 6
+  },
+  "00988B": {
+   "foreign": -378,
+   "trust": 0,
+   "dealer": -39
+  },
+  "00989B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 202
+  },
+  "00990B": {
+   "foreign": -42,
+   "trust": 0,
+   "dealer": -73
+  },
+  "00992B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 5
+  },
+  "00993B": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -488
+  },
+  "00998A": {
+   "foreign": 339,
+   "trust": 0,
+   "dealer": -4476
+  },
+  "1240": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1264": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": -10
+  },
+  "1268": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1294": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1295": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1336": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1565": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1569": {
+   "foreign": -182,
+   "trust": 0,
+   "dealer": 6
+  },
+  "1570": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1580": {
+   "foreign": -15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1584": {
+   "foreign": -28,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1586": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1591": {
+   "foreign": 417,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1593": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1595": {
+   "foreign": 53,
+   "trust": 0,
+   "dealer": -2
+  },
+  "1599": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1742": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1777": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1780": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1781": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1784": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "1785": {
+   "foreign": 1093,
+   "trust": 0,
+   "dealer": 3
+  },
+  "1788": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1796": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "1815": {
+   "foreign": -1381,
+   "trust": -1025,
+   "dealer": 278
+  },
+  "2035": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2061": {
+   "foreign": 172,
+   "trust": 0,
+   "dealer": 3
+  },
+  "2063": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": -5
+  },
+  "2064": {
+   "foreign": -15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2065": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2066": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2070": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": -1
+  },
+  "2221": {
+   "foreign": -1979,
+   "trust": 0,
+   "dealer": -8
+  },
+  "2230": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2249": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": -3
+  },
+  "2596": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2640": {
+   "foreign": -48,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2641": {
+   "foreign": 72,
+   "trust": 0,
+   "dealer": 6
+  },
+  "2718": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2729": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2732": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2734": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2736": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2743": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2745": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2751": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2754": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2755": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 2
+  },
+  "2756": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2916": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2926": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "2949": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3066": {
+   "foreign": -30,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3071": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 4
+  },
+  "3073": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3078": {
+   "foreign": 117,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3081": {
+   "foreign": -459,
+   "trust": -49,
+   "dealer": 27
+  },
+  "3083": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3086": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3088": {
+   "foreign": 389,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3093": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3095": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3105": {
+   "foreign": -1118,
+   "trust": 301,
+   "dealer": 221
+  },
+  "3114": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3118": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3122": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3128": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3131": {
+   "foreign": -62,
+   "trust": -19,
+   "dealer": 0
+  },
+  "3141": {
+   "foreign": 81,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3147": {
+   "foreign": 507,
+   "trust": 0,
+   "dealer": 10
+  },
+  "3152": {
+   "foreign": 24,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3158": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3162": {
+   "foreign": 172,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3163": {
+   "foreign": -43,
+   "trust": 0,
+   "dealer": 52
+  },
+  "3169": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3171": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3176": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3178": {
+   "foreign": 25,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3188": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3191": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3205": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3206": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3207": {
+   "foreign": -66,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3211": {
+   "foreign": 137,
+   "trust": 0,
+   "dealer": 4
+  },
+  "3213": {
+   "foreign": 97,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3217": {
+   "foreign": 32,
+   "trust": 0,
+   "dealer": 9
+  },
+  "3218": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3219": {
+   "foreign": 61,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3221": {
+   "foreign": 83,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3224": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3226": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3227": {
+   "foreign": -429,
+   "trust": 139,
+   "dealer": -3
+  },
+  "3228": {
+   "foreign": -20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3230": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3232": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3234": {
+   "foreign": -158,
+   "trust": 0,
+   "dealer": -10
+  },
+  "3236": {
+   "foreign": 125,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3252": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3259": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3260": {
+   "foreign": -908,
+   "trust": 4745,
+   "dealer": 77
+  },
+  "3264": {
+   "foreign": -5306,
+   "trust": -269,
+   "dealer": -196
+  },
+  "3265": {
+   "foreign": -207,
+   "trust": 0,
+   "dealer": -16
+  },
+  "3268": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3272": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3276": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3284": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3285": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3287": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": -3
+  },
+  "3289": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": 7
+  },
+  "3290": {
+   "foreign": -23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3293": {
+   "foreign": 10,
+   "trust": -244,
+   "dealer": 86
+  },
+  "3294": {
+   "foreign": 99,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3297": {
+   "foreign": 26,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3303": {
+   "foreign": 45,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3306": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3310": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3313": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3317": {
+   "foreign": 66,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3322": {
+   "foreign": 97,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3323": {
+   "foreign": 33,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3324": {
+   "foreign": 698,
+   "trust": 0,
+   "dealer": 119
+  },
+  "3325": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3332": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -2
+  },
+  "3339": {
+   "foreign": 57,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3349": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3354": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 2
+  },
+  "3357": {
+   "foreign": 125,
+   "trust": 0,
+   "dealer": 7
+  },
+  "3360": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3362": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": 6
+  },
+  "3363": {
+   "foreign": -188,
+   "trust": 0,
+   "dealer": 5
+  },
+  "3372": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3373": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3374": {
+   "foreign": -155,
+   "trust": 0,
+   "dealer": 125
+  },
+  "3379": {
+   "foreign": 549,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3388": {
+   "foreign": 80,
+   "trust": 0,
+   "dealer": -1
+  },
+  "3390": {
+   "foreign": 24,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3402": {
+   "foreign": 25,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3430": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3434": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3438": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3441": {
+   "foreign": 26,
+   "trust": 0,
+   "dealer": 29
+  },
+  "3444": {
+   "foreign": -33,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3455": {
+   "foreign": 63,
+   "trust": 0,
+   "dealer": 30
+  },
+  "3465": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3466": {
+   "foreign": 76,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3467": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3479": {
+   "foreign": 230,
+   "trust": 0,
+   "dealer": -6
+  },
+  "3483": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3484": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3485": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3489": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3490": {
+   "foreign": 104,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3491": {
+   "foreign": -138,
+   "trust": 28,
+   "dealer": 26
+  },
+  "3498": {
+   "foreign": 106,
+   "trust": 0,
+   "dealer": 65
+  },
+  "3508": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3511": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3512": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3516": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3520": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3521": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3522": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3526": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 15
+  },
+  "3527": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3529": {
+   "foreign": -69,
+   "trust": 16,
+   "dealer": 43
+  },
+  "3531": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3537": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3540": {
+   "foreign": 72,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3541": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3546": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3548": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3551": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": 6
+  },
+  "3552": {
+   "foreign": 40,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3555": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3556": {
+   "foreign": 55,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3558": {
+   "foreign": 45,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3564": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3567": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3570": {
+   "foreign": 74,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3577": {
+   "foreign": 71,
+   "trust": 0,
+   "dealer": 3
+  },
+  "3580": {
+   "foreign": 117,
+   "trust": 0,
+   "dealer": 3
+  },
+  "3581": {
+   "foreign": 99,
+   "trust": 0,
+   "dealer": 2
+  },
+  "3587": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3594": {
+   "foreign": 1167,
+   "trust": 0,
+   "dealer": 13
+  },
+  "3597": {
+   "foreign": 77,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3609": {
+   "foreign": -53,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3611": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3615": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3623": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3624": {
+   "foreign": 483,
+   "trust": 0,
+   "dealer": 33
+  },
+  "3625": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3628": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3630": {
+   "foreign": 93,
+   "trust": 0,
+   "dealer": 2
+  },
+  "3631": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3663": {
+   "foreign": 33,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3666": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3672": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3675": {
+   "foreign": 126,
+   "trust": -151,
+   "dealer": -2
+  },
+  "3680": {
+   "foreign": 115,
+   "trust": 0,
+   "dealer": 3
+  },
+  "3684": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3685": {
+   "foreign": -232,
+   "trust": 0,
+   "dealer": 2
+  },
+  "3687": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3689": {
+   "foreign": 335,
+   "trust": 0,
+   "dealer": 47
+  },
+  "3691": {
+   "foreign": -84,
+   "trust": 0,
+   "dealer": 123
+  },
+  "3693": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 1
+  },
+  "3707": {
+   "foreign": 217,
+   "trust": 0,
+   "dealer": 11
+  },
+  "3709": {
+   "foreign": 182,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3710": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3713": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "3718": {
+   "foreign": -210,
+   "trust": 0,
+   "dealer": 16
+  },
+  "4102": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4105": {
+   "foreign": 504,
+   "trust": 0,
+   "dealer": 14
+  },
+  "4107": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4109": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4111": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4113": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4114": {
+   "foreign": -27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4116": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4121": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4123": {
+   "foreign": 602,
+   "trust": 0,
+   "dealer": -28
+  },
+  "4126": {
+   "foreign": -19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4127": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4128": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": -2
+  },
+  "4129": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4138": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4147": {
+   "foreign": 198,
+   "trust": 0,
+   "dealer": -7
+  },
+  "4153": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4157": {
+   "foreign": -480,
+   "trust": 0,
+   "dealer": 4
+  },
+  "4160": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4161": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4162": {
+   "foreign": 120,
+   "trust": 0,
+   "dealer": 60
+  },
+  "4163": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4166": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4167": {
+   "foreign": 164,
+   "trust": 0,
+   "dealer": 24
+  },
+  "4168": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4171": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4173": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4174": {
+   "foreign": -34,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4175": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4198": {
+   "foreign": 139,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4205": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4207": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4303": {
+   "foreign": 112,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4304": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4401": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4402": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4406": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4416": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4430": {
+   "foreign": -18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4432": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4433": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4442": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4502": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4503": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4506": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4510": {
+   "foreign": 70,
+   "trust": 0,
+   "dealer": 12
+  },
+  "4513": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4523": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4527": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4530": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4533": {
+   "foreign": 1029,
+   "trust": 0,
+   "dealer": 17
+  },
+  "4534": {
+   "foreign": 59,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4538": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4541": {
+   "foreign": 440,
+   "trust": 0,
+   "dealer": -31
+  },
+  "4542": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4543": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4549": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4550": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4554": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4556": {
+   "foreign": -114,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4561": {
+   "foreign": 434,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4563": {
+   "foreign": 141,
+   "trust": 0,
+   "dealer": 2
+  },
+  "4568": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4577": {
+   "foreign": 85,
+   "trust": 0,
+   "dealer": 12
+  },
+  "4580": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4584": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4702": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4706": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4707": {
+   "foreign": 103,
+   "trust": 0,
+   "dealer": 18
+  },
+  "4711": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4714": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4716": {
+   "foreign": -28,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4721": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 2
+  },
+  "4726": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4728": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4729": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4735": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4741": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4743": {
+   "foreign": 140,
+   "trust": 0,
+   "dealer": 36
+  },
+  "4744": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4745": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4747": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4749": {
+   "foreign": 68,
+   "trust": 0,
+   "dealer": 6
+  },
+  "4760": {
+   "foreign": 61,
+   "trust": 0,
+   "dealer": -38
+  },
+  "4767": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4768": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 15
+  },
+  "4772": {
+   "foreign": -69,
+   "trust": 0,
+   "dealer": 5
+  },
+  "4903": {
+   "foreign": 349,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4905": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4907": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4908": {
+   "foreign": 90,
+   "trust": 0,
+   "dealer": 6
+  },
+  "4909": {
+   "foreign": 237,
+   "trust": 0,
+   "dealer": 7
+  },
+  "4911": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4923": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4924": {
+   "foreign": -207,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4931": {
+   "foreign": 111,
+   "trust": 0,
+   "dealer": 38
+  },
+  "4933": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4939": {
+   "foreign": 138,
+   "trust": 0,
+   "dealer": 5
+  },
+  "4946": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4950": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4951": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4953": {
+   "foreign": 135,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4966": {
+   "foreign": 25,
+   "trust": 30,
+   "dealer": 10
+  },
+  "4971": {
+   "foreign": -133,
+   "trust": 0,
+   "dealer": 1
+  },
+  "4972": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4973": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "4974": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": -2
+  },
+  "4979": {
+   "foreign": 150,
+   "trust": 0,
+   "dealer": -1
+  },
+  "4991": {
+   "foreign": 229,
+   "trust": -209,
+   "dealer": 0
+  },
+  "4995": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": -2
+  },
+  "5009": {
+   "foreign": 131,
+   "trust": 0,
+   "dealer": 11
+  },
+  "5011": {
+   "foreign": -158,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5013": {
+   "foreign": -85,
+   "trust": 0,
+   "dealer": -6
+  },
+  "5014": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5015": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5016": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5201": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5202": {
+   "foreign": 713,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5206": {
+   "foreign": 49,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5209": {
+   "foreign": 46,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5210": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5211": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5212": {
+   "foreign": 66,
+   "trust": 0,
+   "dealer": 2
+  },
+  "5213": {
+   "foreign": -18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5220": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5227": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5228": {
+   "foreign": 79,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5230": {
+   "foreign": 119,
+   "trust": 0,
+   "dealer": -1
+  },
+  "5245": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5251": {
+   "foreign": -71,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5263": {
+   "foreign": -66,
+   "trust": 206,
+   "dealer": 5
+  },
+  "5272": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5274": {
+   "foreign": -89,
+   "trust": 112,
+   "dealer": 8
+  },
+  "5278": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 3
+  },
+  "5287": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 1
+  },
+  "5289": {
+   "foreign": 254,
+   "trust": 0,
+   "dealer": -14
+  },
+  "5291": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5299": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5302": {
+   "foreign": -17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5309": {
+   "foreign": 685,
+   "trust": 0,
+   "dealer": 42
+  },
+  "5310": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5312": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5314": {
+   "foreign": -884,
+   "trust": 0,
+   "dealer": -9
+  },
+  "5315": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": -2
+  },
+  "5321": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5324": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5328": {
+   "foreign": 219,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5340": {
+   "foreign": -938,
+   "trust": 0,
+   "dealer": 17
+  },
+  "5347": {
+   "foreign": -228,
+   "trust": 882,
+   "dealer": -30
+  },
+  "5351": {
+   "foreign": -166,
+   "trust": 21,
+   "dealer": 24
+  },
+  "5353": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5355": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 2
+  },
+  "5356": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5381": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5386": {
+   "foreign": 48,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5392": {
+   "foreign": 290,
+   "trust": 0,
+   "dealer": -13
+  },
+  "5398": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -10
+  },
+  "5403": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5410": {
+   "foreign": 143,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5425": {
+   "foreign": 304,
+   "trust": 0,
+   "dealer": 99
+  },
+  "5426": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": -1
+  },
+  "5432": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5438": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "5439": {
+   "foreign": 305,
+   "trust": 0,
+   "dealer": -13
+  },
+  "5443": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 9
+  },
+  "5450": {
+   "foreign": -15,
+   "trust": 0,
+   "dealer": -10
+  },
+  "5452": {
+   "foreign": 32,
+   "trust": 0,
+   "dealer": 2
+  },
+  "5457": {
+   "foreign": -485,
+   "trust": 0,
+   "dealer": 45
+  },
+  "5460": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -1
+  },
+  "5464": {
+   "foreign": -58,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5465": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": -1
+  },
+  "5468": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5474": {
+   "foreign": 56,
+   "trust": 0,
+   "dealer": 2
+  },
+  "5475": {
+   "foreign": -126,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5478": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5481": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5483": {
+   "foreign": -3310,
+   "trust": -72,
+   "dealer": -2
+  },
+  "5487": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5488": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5489": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5490": {
+   "foreign": 79,
+   "trust": 0,
+   "dealer": 10
+  },
+  "5493": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5498": {
+   "foreign": -77,
+   "trust": 0,
+   "dealer": 3
+  },
+  "5508": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5511": {
+   "foreign": 40,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5512": {
+   "foreign": 45,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5523": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5529": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5530": {
+   "foreign": 50,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5536": {
+   "foreign": -105,
+   "trust": 69,
+   "dealer": 1
+  },
+  "5547": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5548": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5601": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5603": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 1
+  },
+  "5604": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5609": {
+   "foreign": -41,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5864": {
+   "foreign": 143,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5878": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -3
+  },
+  "5902": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 3
+  },
+  "5903": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "5904": {
+   "foreign": -338,
+   "trust": 0,
+   "dealer": -9
+  },
+  "5905": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": -7
+  },
+  "6015": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6016": {
+   "foreign": 177,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6021": {
+   "foreign": -39,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6023": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6026": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6101": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6104": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6109": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6111": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6113": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6114": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6118": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6121": {
+   "foreign": -352,
+   "trust": 774,
+   "dealer": -37
+  },
+  "6122": {
+   "foreign": 30,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6123": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6124": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6125": {
+   "foreign": 254,
+   "trust": 0,
+   "dealer": 19
+  },
+  "6126": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6127": {
+   "foreign": 221,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6129": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6130": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6134": {
+   "foreign": 91,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6138": {
+   "foreign": 60,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6140": {
+   "foreign": 269,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6143": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6146": {
+   "foreign": 42,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6147": {
+   "foreign": -2539,
+   "trust": 1247,
+   "dealer": 182
+  },
+  "6148": {
+   "foreign": 656,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6150": {
+   "foreign": 382,
+   "trust": 0,
+   "dealer": 52
+  },
+  "6151": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 3
+  },
+  "6156": {
+   "foreign": 151,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6158": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6160": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6161": {
+   "foreign": 56,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6163": {
+   "foreign": 1413,
+   "trust": 0,
+   "dealer": -320
+  },
+  "6167": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6170": {
+   "foreign": -20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6171": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6173": {
+   "foreign": -603,
+   "trust": 0,
+   "dealer": 111
+  },
+  "6174": {
+   "foreign": 45,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6175": {
+   "foreign": 113,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6179": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6180": {
+   "foreign": 40,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6182": {
+   "foreign": 1320,
+   "trust": 0,
+   "dealer": 381
+  },
+  "6185": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6186": {
+   "foreign": 31,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6187": {
+   "foreign": -34,
+   "trust": 13,
+   "dealer": 26
+  },
+  "6188": {
+   "foreign": 770,
+   "trust": -1,
+   "dealer": -4
+  },
+  "6190": {
+   "foreign": -1327,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6194": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6195": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6199": {
+   "foreign": 612,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6203": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6204": {
+   "foreign": 70,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6207": {
+   "foreign": 186,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6208": {
+   "foreign": 39,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6217": {
+   "foreign": 255,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6218": {
+   "foreign": 304,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6219": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6220": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6221": {
+   "foreign": -1335,
+   "trust": 0,
+   "dealer": 5
+  },
+  "6223": {
+   "foreign": -168,
+   "trust": -178,
+   "dealer": 30
+  },
+  "6227": {
+   "foreign": 59,
+   "trust": 0,
+   "dealer": 10
+  },
+  "6228": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6229": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6231": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 3
+  },
+  "6233": {
+   "foreign": 26,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6234": {
+   "foreign": 234,
+   "trust": 0,
+   "dealer": 11
+  },
+  "6237": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6240": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6241": {
+   "foreign": -27,
+   "trust": 0,
+   "dealer": -6
+  },
+  "6244": {
+   "foreign": 167,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6245": {
+   "foreign": 140,
+   "trust": 0,
+   "dealer": 721
+  },
+  "6248": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6259": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6261": {
+   "foreign": 34,
+   "trust": 0,
+   "dealer": -4
+  },
+  "6263": {
+   "foreign": 213,
+   "trust": 0,
+   "dealer": 3
+  },
+  "6264": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6265": {
+   "foreign": 146,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6266": {
+   "foreign": 28,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6270": {
+   "foreign": -55,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6274": {
+   "foreign": 204,
+   "trust": -41,
+   "dealer": 100
+  },
+  "6275": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6279": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6284": {
+   "foreign": 57,
+   "trust": -1,
+   "dealer": -5
+  },
+  "6290": {
+   "foreign": -243,
+   "trust": 0,
+   "dealer": 77
+  },
+  "6291": {
+   "foreign": 36,
+   "trust": 2,
+   "dealer": -3
+  },
+  "6292": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6294": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6411": {
+   "foreign": 31,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6417": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6418": {
+   "foreign": -195,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6419": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6423": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6425": {
+   "foreign": 164,
+   "trust": 0,
+   "dealer": 6
+  },
+  "6432": {
+   "foreign": 41,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6435": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6441": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6461": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6462": {
+   "foreign": 130,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6465": {
+   "foreign": -103,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6469": {
+   "foreign": 50,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6470": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6485": {
+   "foreign": 24,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6486": {
+   "foreign": -7,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6488": {
+   "foreign": -1333,
+   "trust": 119,
+   "dealer": 69
+  },
+  "6492": {
+   "foreign": -16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6494": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6496": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6498": {
+   "foreign": 48,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6499": {
+   "foreign": 36,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6506": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6508": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6509": {
+   "foreign": 272,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6510": {
+   "foreign": -69,
+   "trust": 52,
+   "dealer": 19
+  },
+  "6516": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6517": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6523": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6530": {
+   "foreign": 56,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6532": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6535": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6538": {
+   "foreign": -208,
+   "trust": 0,
+   "dealer": -17
+  },
+  "6542": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6546": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6547": {
+   "foreign": -277,
+   "trust": 0,
+   "dealer": 8
+  },
+  "6548": {
+   "foreign": 6,
+   "trust": -51,
+   "dealer": -101
+  },
+  "6556": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6560": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6561": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6568": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": -7
+  },
+  "6569": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": -5
+  },
+  "6570": {
+   "foreign": 51,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6576": {
+   "foreign": -20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6577": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6578": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6584": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6588": {
+   "foreign": 102,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6590": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 20
+  },
+  "6593": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6596": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6603": {
+   "foreign": 65,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6604": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -12
+  },
+  "6609": {
+   "foreign": 284,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6612": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6613": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6617": {
+   "foreign": 88,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6620": {
+   "foreign": 254,
+   "trust": 0,
+   "dealer": 205
+  },
+  "6624": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6629": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6637": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6640": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6642": {
+   "foreign": -32,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6643": {
+   "foreign": -3,
+   "trust": 5,
+   "dealer": 0
+  },
+  "6649": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6651": {
+   "foreign": 16,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6654": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6664": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6667": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6679": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 3
+  },
+  "6683": {
+   "foreign": 81,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6684": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6690": {
+   "foreign": -247,
+   "trust": 0,
+   "dealer": -26
+  },
+  "6692": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6693": {
+   "foreign": 62,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6697": {
+   "foreign": 766,
+   "trust": 0,
+   "dealer": -56
+  },
+  "6703": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6708": {
+   "foreign": 23,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6712": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6716": {
+   "foreign": 35,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6720": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6725": {
+   "foreign": 44,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6727": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 15
+  },
+  "6728": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6732": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6733": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6735": {
+   "foreign": 8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6739": {
+   "foreign": -21,
+   "trust": 0,
+   "dealer": 3
+  },
+  "6741": {
+   "foreign": 55,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6751": {
+   "foreign": 184,
+   "trust": 0,
+   "dealer": 7
+  },
+  "6752": {
+   "foreign": -47,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6761": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6763": {
+   "foreign": 69,
+   "trust": 0,
+   "dealer": -12
+  },
+  "6767": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6785": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6788": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6791": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6803": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": -8
+  },
+  "6804": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6811": {
+   "foreign": 158,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6821": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6823": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6825": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6829": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -13
+  },
+  "6840": {
+   "foreign": 29,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6841": {
+   "foreign": 56,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6843": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6844": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6846": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -2
+  },
+  "6859": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6865": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 35
+  },
+  "6872": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6874": {
+   "foreign": 88,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6875": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6877": {
+   "foreign": -12,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6884": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6894": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6895": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6898": {
+   "foreign": 52,
+   "trust": 0,
+   "dealer": -3
+  },
+  "6903": {
+   "foreign": 14,
+   "trust": 0,
+   "dealer": 2
+  },
+  "6907": {
+   "foreign": 68,
+   "trust": 11,
+   "dealer": 1
+  },
+  "6910": {
+   "foreign": -19,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6913": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 4
+  },
+  "6922": {
+   "foreign": 153,
+   "trust": 0,
+   "dealer": 17
+  },
+  "6925": {
+   "foreign": 144,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6938": {
+   "foreign": 27,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6945": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6953": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": -1
+  },
+  "6961": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6967": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6968": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6982": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6983": {
+   "foreign": 5,
+   "trust": 0,
+   "dealer": 1
+  },
+  "6986": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 0
+  },
+  "6996": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7402": {
+   "foreign": 30,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7547": {
+   "foreign": 25,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7556": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7584": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -1
+  },
+  "7642": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7703": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7704": {
+   "foreign": 43,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7709": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7712": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": -2
+  },
+  "7714": {
+   "foreign": 117,
+   "trust": 0,
+   "dealer": 9
+  },
+  "7715": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7717": {
+   "foreign": -158,
+   "trust": 10,
+   "dealer": -19
+  },
+  "7723": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7728": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7734": {
+   "foreign": 0,
+   "trust": -22,
+   "dealer": 0
+  },
+  "7738": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7744": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 1
+  },
+  "7751": {
+   "foreign": 48,
+   "trust": -33,
+   "dealer": 1
+  },
+  "7757": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7767": {
+   "foreign": -13,
+   "trust": 0,
+   "dealer": -3
+  },
+  "7772": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7777": {
+   "foreign": 126,
+   "trust": 0,
+   "dealer": 12
+  },
+  "7782": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7792": {
+   "foreign": 11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7794": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7805": {
+   "foreign": 19,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7806": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7810": {
+   "foreign": -5,
+   "trust": 0,
+   "dealer": 2
+  },
+  "7814": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7819": {
+   "foreign": 156,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7825": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7828": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 5
+  },
+  "7839": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7842": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7848": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "7856": {
+   "foreign": 47,
+   "trust": 0,
+   "dealer": -1
+  },
+  "7869": {
+   "foreign": 3,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8024": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8027": {
+   "foreign": 115,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8032": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8034": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8038": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8040": {
+   "foreign": 37,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8042": {
+   "foreign": -116,
+   "trust": 0,
+   "dealer": -27
+  },
+  "8043": {
+   "foreign": 52,
+   "trust": 0,
+   "dealer": 3
+  },
+  "8044": {
+   "foreign": 18,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8047": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 1
+  },
+  "8048": {
+   "foreign": -19,
+   "trust": 0,
+   "dealer": 1
+  },
+  "8049": {
+   "foreign": -14,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8050": {
+   "foreign": 900,
+   "trust": 0,
+   "dealer": 21
+  },
+  "8054": {
+   "foreign": 145,
+   "trust": 5,
+   "dealer": -14
+  },
+  "8059": {
+   "foreign": -4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8064": {
+   "foreign": 232,
+   "trust": 0,
+   "dealer": 10
+  },
+  "8066": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8068": {
+   "foreign": 17,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8069": {
+   "foreign": 826,
+   "trust": 449,
+   "dealer": 405
+  },
+  "8071": {
+   "foreign": 234,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8074": {
+   "foreign": 70,
+   "trust": 0,
+   "dealer": 5
+  },
+  "8076": {
+   "foreign": 203,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8083": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8085": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8086": {
+   "foreign": 521,
+   "trust": 0,
+   "dealer": 57
+  },
+  "8087": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8088": {
+   "foreign": 12,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8089": {
+   "foreign": 139,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8091": {
+   "foreign": 146,
+   "trust": 0,
+   "dealer": 5
+  },
+  "8092": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8093": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8096": {
+   "foreign": 182,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8097": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8099": {
+   "foreign": -289,
+   "trust": 0,
+   "dealer": 1
+  },
+  "8107": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8109": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": -3
+  },
+  "8111": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": 4
+  },
+  "8121": {
+   "foreign": -22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8147": {
+   "foreign": 20,
+   "trust": 0,
+   "dealer": 2
+  },
+  "8155": {
+   "foreign": 13,
+   "trust": 0,
+   "dealer": -3
+  },
+  "8171": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8176": {
+   "foreign": 21,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8182": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8227": {
+   "foreign": -8,
+   "trust": 33,
+   "dealer": -1
+  },
+  "8234": {
+   "foreign": 924,
+   "trust": 0,
+   "dealer": -11
+  },
+  "8240": {
+   "foreign": 10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8255": {
+   "foreign": 38,
+   "trust": 0,
+   "dealer": 1
+  },
+  "8272": {
+   "foreign": 371,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8277": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8279": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8289": {
+   "foreign": 119,
+   "trust": 0,
+   "dealer": 3
+  },
+  "8299": {
+   "foreign": -644,
+   "trust": 439,
+   "dealer": -39
+  },
+  "8342": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8349": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8354": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8358": {
+   "foreign": -377,
+   "trust": -333,
+   "dealer": 170
+  },
+  "8383": {
+   "foreign": 185,
+   "trust": 0,
+   "dealer": 8
+  },
+  "8390": {
+   "foreign": 102,
+   "trust": 0,
+   "dealer": -6
+  },
+  "8403": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8410": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": -2
+  },
+  "8415": {
+   "foreign": -116,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8421": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8423": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8424": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8426": {
+   "foreign": -3,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8431": {
+   "foreign": 217,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8432": {
+   "foreign": 54,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8433": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8435": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8436": {
+   "foreign": 136,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8437": {
+   "foreign": -11,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8440": {
+   "foreign": -6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8446": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8450": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8455": {
+   "foreign": 0,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8477": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8489": {
+   "foreign": 6,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8916": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8917": {
+   "foreign": -2,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8924": {
+   "foreign": -1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8927": {
+   "foreign": -28,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8928": {
+   "foreign": 4,
+   "trust": 0,
+   "dealer": -1
+  },
+  "8929": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8930": {
+   "foreign": 9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8931": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8932": {
+   "foreign": 9341,
+   "trust": 0,
+   "dealer": -997
+  },
+  "8935": {
+   "foreign": -8,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8936": {
+   "foreign": 198,
+   "trust": 0,
+   "dealer": -18
+  },
+  "8937": {
+   "foreign": 129,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8938": {
+   "foreign": 22,
+   "trust": 0,
+   "dealer": 0
+  },
+  "8942": {
+   "foreign": -47,
+   "trust": 0,
+   "dealer": -3
+  },
+  "9949": {
+   "foreign": -10,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9950": {
+   "foreign": -9,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9951": {
+   "foreign": 15,
+   "trust": 0,
+   "dealer": 0
+  },
+  "9962": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 0
+  }
+ }
 }
