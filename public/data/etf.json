@@ -26,14 +26,14 @@
    "chg": 6.47,
    "high60_prev": 73.4,
    "dist": -3.07,
-   "score": 70,
+   "score": 67,
    "score_breakdown": {
     "距前高": 25,
     "量能": 20,
-    "法人": 10,
+    "法人": 11.6,
     "趨勢型態": 15,
     "RSI健康": 3.6,
-    "警訊扣分": -4
+    "警訊扣分": -8
    },
    "missing": [
     "RSI 過熱",
@@ -47,9 +47,9 @@
     "帶上影線測壓",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -1153,
+   "trust": 0,
+   "insti3": 923,
    "rsi6": 82.7,
    "rsi12": 74.4,
    "rsi_cross": "走平向上",
@@ -70,11 +70,13 @@
     "站上月季線"
    ],
    "warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "red_warnings": [],
    "yellow_warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "news": [],
    "cat": "海外"
@@ -89,18 +91,17 @@
    "chg": -0.65,
    "high60_prev": 15.75,
    "dist": 2.98,
-   "score": 39,
+   "score": 47,
    "score_breakdown": {
     "距前高": 10.1,
     "量能": 3.2,
-    "法人": 10,
+    "法人": 17.8,
     "趨勢型態": 10,
     "RSI健康": 14.0,
     "警訊扣分": -8
    },
    "missing": [
     "量比未達 1",
-    "好訊號不足 3 個",
     "有黃色留意"
    ],
    "counter_trend": false,
@@ -110,9 +111,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 197,
+   "trust": 0,
+   "insti3": 1688,
    "rsi6": 52.7,
    "rsi12": 51.9,
    "rsi_cross": null,
@@ -130,6 +131,7 @@
    "ma60": 15.15,
    "prev_high_date": "2026-11-06",
    "positives": [
+    "法人買超",
     "型態佳",
     "站上月季線"
    ],
@@ -155,11 +157,11 @@
    "chg": 2.0,
    "high60_prev": 10.17,
    "dist": 4.82,
-   "score": 29,
+   "score": 39,
    "score_breakdown": {
     "距前高": 0.9,
     "量能": 12.8,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 5,
     "RSI健康": 4.5,
     "警訊扣分": -4
@@ -175,9 +177,9 @@
    "vol_r5": 1.28,
    "vol_r10": 1.69,
    "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 1929,
+   "trust": 0,
+   "insti3": 4319,
    "rsi6": 80.1,
    "rsi12": 66.4,
    "rsi_cross": "走平向上",
@@ -192,6 +194,7 @@
    "ma60": 9.31,
    "prev_high_date": "2026-10-07",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大"
    ],
    "warnings": [
@@ -214,11 +217,11 @@
    "chg": 1.56,
    "high60_prev": 10.22,
    "dist": 4.21,
-   "score": 51,
+   "score": 54,
    "score_breakdown": {
     "距前高": 4.0,
     "量能": 11.8,
-    "法人": 10,
+    "法人": 13.3,
     "趨勢型態": 15,
     "RSI健康": 10.4,
     "警訊扣分": 0
@@ -233,9 +236,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 0,
+   "trust": 0,
+   "insti3": 3380,
    "rsi6": 63.1,
    "rsi12": 52.8,
    "rsi_cross": "低檔正交叉",
@@ -270,11 +273,11 @@
    "chg": 1.87,
    "high60_prev": 79.7,
    "dist": 4.39,
-   "score": 49,
+   "score": 53,
    "score_breakdown": {
     "距前高": 3.0,
     "量能": 11.7,
-    "法人": 10,
+    "法人": 14.3,
     "趨勢型態": 15,
     "RSI健康": 9.1,
     "警訊扣分": 0
@@ -289,9 +292,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -7,
+   "trust": 390,
+   "insti3": 1347,
    "rsi6": 66.7,
    "rsi12": 55.5,
    "rsi_cross": "正交叉",
@@ -306,6 +309,7 @@
    "ma60": 76.93,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "法人買超",
     "RSI 正交叉",
     "MACD 紅柱放大",
     "型態佳"
