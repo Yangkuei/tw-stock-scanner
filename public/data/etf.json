@@ -17,6 +17,73 @@
  ],
  "near": [
   {
+   "code": "00882",
+   "name": "中信中國高股息",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 15.51,
+   "chg": 1.51,
+   "high60_prev": 15.75,
+   "dist": 1.52,
+   "score": 63,
+   "score_breakdown": {
+    "距前高": 17.4,
+    "量能": 10.3,
+    "法人": 13.7,
+    "趨勢型態": 20,
+    "RSI健康": 9.2,
+    "警訊扣分": -8
+   },
+   "missing": [
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 4595.0,
+   "vol_r5": 1.03,
+   "vol_r10": 0.8,
+   "patterns": [
+    "平台整理"
+   ],
+   "foreign": 1098,
+   "trust": 0,
+   "insti3": 1714,
+   "rsi6": 66.7,
+   "rsi12": 59.8,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 0.034,
+    "dea": 0.004,
+    "osc": 0.029,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [
+    "RSI頂背離",
+    "MACD頂背離"
+   ],
+   "ma20": 15.22,
+   "ma60": 15.17,
+   "prev_high_date": "2026-11-06",
+   "positives": [
+    "法人買超",
+    "RSI 走平向上",
+    "MACD 紅柱放大（零軸上）",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI頂背離",
+    "MACD頂背離"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI頂背離",
+    "MACD頂背離"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
    "code": "00875",
    "name": "國泰網路資安",
    "market": "上市",
@@ -26,14 +93,14 @@
    "chg": -0.2,
    "high60_prev": 76.9,
    "dist": 1.82,
-   "score": 61,
+   "score": 54,
    "score_breakdown": {
     "距前高": 15.9,
     "量能": 20,
-    "法人": 10,
+    "法人": 7.2,
     "趨勢型態": 15,
     "RSI健康": 4.0,
-    "警訊扣分": -4
+    "警訊扣分": -8
    },
    "missing": [
     "RSI 過熱",
@@ -46,9 +113,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -777,
+   "trust": 0,
+   "insti3": -1596,
    "rsi6": 81.4,
    "rsi12": 73.8,
    "rsi_cross": null,
@@ -69,77 +136,13 @@
     "站上月季線"
    ],
    "warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "red_warnings": [],
    "yellow_warnings": [
-    "RSI 過熱"
-   ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "00882",
-   "name": "中信中國高股息",
-   "market": "上市",
-   "group": "黃色留意",
-   "state": "即將挑戰",
-   "close": 15.51,
-   "chg": 1.51,
-   "high60_prev": 15.75,
-   "dist": 1.52,
-   "score": 59,
-   "score_breakdown": {
-    "距前高": 17.4,
-    "量能": 10.3,
-    "法人": 10,
-    "趨勢型態": 20,
-    "RSI健康": 9.2,
-    "警訊扣分": -8
-   },
-   "missing": [
-    "有黃色留意"
-   ],
-   "counter_trend": false,
-   "vol": 4595.0,
-   "vol_r5": 1.03,
-   "vol_r10": 0.8,
-   "patterns": [
-    "平台整理"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 66.7,
-   "rsi12": 59.8,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 0.034,
-    "dea": 0.004,
-    "osc": 0.029,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [
-    "RSI頂背離",
-    "MACD頂背離"
-   ],
-   "ma20": 15.22,
-   "ma60": 15.17,
-   "prev_high_date": "2026-11-06",
-   "positives": [
-    "RSI 走平向上",
-    "MACD 紅柱放大（零軸上）",
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI頂背離",
-    "MACD頂背離"
-   ],
-   "red_warnings": [],
-   "yellow_warnings": [
-    "RSI頂背離",
-    "MACD頂背離"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "news": [],
    "cat": "海外"
@@ -216,11 +219,11 @@
    "chg": 1.08,
    "high60_prev": 25.7,
    "dist": 4.94,
-   "score": 28,
+   "score": 38,
    "score_breakdown": {
     "距前高": 0.3,
     "量能": 5.9,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 10,
     "RSI健康": 5.6,
     "警訊扣分": -4
@@ -228,7 +231,6 @@
    "missing": [
     "距前高超過 3%",
     "量比未達 1",
-    "好訊號不足 3 個",
     "RSI 過熱",
     "有黃色留意"
    ],
@@ -240,9 +242,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 250,
+   "trust": 0,
+   "insti3": 1002,
    "rsi6": 76.9,
    "rsi12": 65.9,
    "rsi_cross": "正交叉",
@@ -257,6 +259,7 @@
    "ma60": 23.54,
    "prev_high_date": "2026-10-05",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大（零軸上）",
     "型態佳"
    ],
@@ -280,11 +283,11 @@
    "chg": 0.1,
    "high60_prev": 10.17,
    "dist": 4.72,
-   "score": 27,
+   "score": 37,
    "score_breakdown": {
     "距前高": 1.4,
     "量能": 10.2,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 5,
     "RSI健康": 4.4,
     "警訊扣分": -4
@@ -300,9 +303,9 @@
    "vol_r5": 1.02,
    "vol_r10": 1.43,
    "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 1776,
+   "trust": 0,
+   "insti3": 5299,
    "rsi6": 80.3,
    "rsi12": 66.5,
    "rsi_cross": "走平向上",
@@ -317,6 +320,7 @@
    "ma60": 9.31,
    "prev_high_date": "2026-10-07",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大"
    ],
    "warnings": [
@@ -326,6 +330,64 @@
    "yellow_warnings": [
     "RSI 過熱"
    ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
+   "code": "00646",
+   "name": "元大S&P500",
+   "market": "上市",
+   "group": "待觀察",
+   "state": "即將挑戰",
+   "close": 76.65,
+   "chg": 0.59,
+   "high60_prev": 79.7,
+   "dist": 3.83,
+   "score": 53,
+   "score_breakdown": {
+    "距前高": 5.9,
+    "量能": 5.5,
+    "法人": 18.9,
+    "趨勢型態": 15,
+    "RSI健康": 8.1,
+    "警訊扣分": 0
+   },
+   "missing": [
+    "距前高超過 3%",
+    "量比未達 1"
+   ],
+   "counter_trend": false,
+   "vol": 1348.0,
+   "vol_r5": 0.55,
+   "vol_r10": 0.47,
+   "patterns": [
+    "平台整理"
+   ],
+   "foreign": -11,
+   "trust": 400,
+   "insti3": 1195,
+   "rsi6": 69.6,
+   "rsi12": 57.6,
+   "rsi_cross": "正交叉",
+   "macd": {
+    "dif": -0.468,
+    "dea": -0.706,
+    "osc": 0.238,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 75.15,
+   "ma60": 76.92,
+   "prev_high_date": "2026-11-05",
+   "positives": [
+    "法人買超",
+    "RSI 正交叉",
+    "MACD 紅柱放大",
+    "型態佳"
+   ],
+   "warnings": [],
+   "red_warnings": [],
+   "yellow_warnings": [],
    "news": [],
    "cat": "海外"
   },
@@ -343,7 +405,7 @@
    "score_breakdown": {
     "距前高": 6.4,
     "量能": 7.5,
-    "法人": 10,
+    "法人": 10.0,
     "趨勢型態": 15,
     "RSI健康": 9.2,
     "警訊扣分": 0
@@ -359,9 +421,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 10,
+   "trust": 0,
+   "insti3": 9,
    "rsi6": 66.6,
    "rsi12": 55.2,
    "rsi_cross": "低檔正交叉",
@@ -377,63 +439,6 @@
    "prev_high_date": "2026-11-05",
    "positives": [
     "RSI 低檔正交叉",
-    "MACD 紅柱放大",
-    "型態佳"
-   ],
-   "warnings": [],
-   "red_warnings": [],
-   "yellow_warnings": [],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "00646",
-   "name": "元大S&P500",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 76.65,
-   "chg": 0.59,
-   "high60_prev": 79.7,
-   "dist": 3.83,
-   "score": 44,
-   "score_breakdown": {
-    "距前高": 5.9,
-    "量能": 5.5,
-    "法人": 10,
-    "趨勢型態": 15,
-    "RSI健康": 8.1,
-    "警訊扣分": 0
-   },
-   "missing": [
-    "距前高超過 3%",
-    "量比未達 1"
-   ],
-   "counter_trend": false,
-   "vol": 1348.0,
-   "vol_r5": 0.55,
-   "vol_r10": 0.47,
-   "patterns": [
-    "平台整理"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 69.6,
-   "rsi12": 57.6,
-   "rsi_cross": "正交叉",
-   "macd": {
-    "dif": -0.468,
-    "dea": -0.706,
-    "osc": 0.238,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 75.15,
-   "ma60": 76.92,
-   "prev_high_date": "2026-11-05",
-   "positives": [
-    "RSI 正交叉",
     "MACD 紅柱放大",
     "型態佳"
    ],
