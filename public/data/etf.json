@@ -26,11 +26,11 @@
    "chg": 0.0,
    "high60_prev": 15.75,
    "dist": 0.32,
-   "score": 51,
+   "score": 61,
    "score_breakdown": {
     "距前高": 23.4,
     "量能": 7.9,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 15,
     "RSI健康": 6.5,
     "警訊扣分": -12
@@ -47,9 +47,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 1107,
+   "trust": 0,
+   "insti3": 4072,
    "rsi6": 74.2,
    "rsi12": 65.0,
    "rsi_cross": "走平向上",
@@ -67,6 +67,7 @@
    "ma60": 15.2,
    "prev_high_date": "2026-11-06",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
     "站上月季線"
@@ -86,6 +87,129 @@
    "cat": "海外"
   },
   {
+   "code": "009819",
+   "name": "中信數據及電力",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 9.77,
+   "chg": 2.09,
+   "high60_prev": 10.17,
+   "dist": 3.93,
+   "score": 42,
+   "score_breakdown": {
+    "距前高": 5.3,
+    "量能": 10.2,
+    "法人": 20,
+    "趨勢型態": 5,
+    "RSI健康": 5.9,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 3462.0,
+   "vol_r5": 1.02,
+   "vol_r10": 1.25,
+   "patterns": [],
+   "foreign": 1791,
+   "trust": 0,
+   "insti3": 3996,
+   "rsi6": 76.0,
+   "rsi12": 66.2,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 0.144,
+    "dea": 0.023,
+    "osc": 0.121,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 9.08,
+   "ma60": 9.3,
+   "prev_high_date": "2026-10-07",
+   "positives": [
+    "法人買超",
+    "MACD 紅柱放大（零軸上）"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
+   "code": "00965",
+   "name": "元大航太防衛科技",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 24.63,
+   "chg": 1.03,
+   "high60_prev": 25.7,
+   "dist": 4.16,
+   "score": 42,
+   "score_breakdown": {
+    "距前高": 4.2,
+    "量能": 7.1,
+    "法人": 19.7,
+    "趨勢型態": 10,
+    "RSI健康": 5.1,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "量比未達 1",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 807.0,
+   "vol_r5": 0.71,
+   "vol_r10": 0.72,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": 338,
+   "trust": 0,
+   "insti3": 786,
+   "rsi6": 78.2,
+   "rsi12": 67.3,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 0.356,
+    "dea": 0.153,
+    "osc": 0.203,
+    "state": "紅柱放大（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 23.33,
+   "ma60": 23.51,
+   "prev_high_date": "2026-10-05",
+   "positives": [
+    "法人買超",
+    "MACD 紅柱放大（零軸上）",
+    "型態佳"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
    "code": "00875",
    "name": "國泰網路資安",
    "market": "上市",
@@ -95,18 +219,17 @@
    "chg": 1.07,
    "high60_prev": 76.9,
    "dist": 1.56,
-   "score": 43,
+   "score": 41,
    "score_breakdown": {
     "距前高": 17.2,
     "量能": 4.3,
-    "法人": 10,
+    "法人": 8.8,
     "趨勢型態": 10,
     "RSI健康": 5.1,
     "警訊扣分": -4
    },
    "missing": [
     "量比未達 1",
-    "好訊號不足 3 個",
     "RSI 過熱",
     "有黃色留意"
    ],
@@ -117,9 +240,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 329,
+   "trust": 0,
+   "insti3": -196,
    "rsi6": 78.2,
    "rsi12": 72.7,
    "rsi_cross": "走平向上",
@@ -134,6 +257,7 @@
    "ma60": 62.54,
    "prev_high_date": "2026-12-21",
    "positives": [
+    "法人買超",
     "型態佳",
     "站上月季線"
    ],
@@ -157,14 +281,14 @@
    "chg": 1.11,
    "high60_prev": 79.7,
    "dist": 3.26,
-   "score": 39,
+   "score": 38,
    "score_breakdown": {
     "距前高": 8.7,
     "量能": 6.4,
-    "法人": 10,
+    "法人": 12.7,
     "趨勢型態": 10,
     "RSI健康": 7.9,
-    "警訊扣分": -4
+    "警訊扣分": -8
    },
    "missing": [
     "距前高超過 3%",
@@ -180,9 +304,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -56,
+   "trust": 0,
+   "insti3": 329,
    "rsi6": 70.2,
    "rsi12": 59.2,
    "rsi_cross": "走平向上",
@@ -201,134 +325,71 @@
     "型態佳"
    ],
    "warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "red_warnings": [],
    "yellow_warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "news": [],
    "cat": "海外"
   },
   {
-   "code": "009819",
-   "name": "中信數據及電力",
+   "code": "009826",
+   "name": "貝萊德世界股票",
    "market": "上市",
-   "group": "黃色留意",
+   "group": "待觀察",
    "state": "即將挑戰",
-   "close": 9.77,
-   "chg": 2.09,
-   "high60_prev": 10.17,
-   "dist": 3.93,
-   "score": 32,
+   "close": 9.89,
+   "chg": 0.92,
+   "high60_prev": 10.22,
+   "dist": 3.23,
+   "score": 52,
    "score_breakdown": {
-    "距前高": 5.3,
-    "量能": 10.2,
-    "法人": 10,
-    "趨勢型態": 5,
-    "RSI健康": 5.9,
-    "警訊扣分": -4
+    "距前高": 8.9,
+    "量能": 3.7,
+    "法人": 15.6,
+    "趨勢型態": 15,
+    "RSI健康": 8.6,
+    "警訊扣分": 0
    },
    "missing": [
     "距前高超過 3%",
-    "好訊號不足 3 個",
-    "RSI 過熱",
-    "有黃色留意"
+    "量比未達 1"
    ],
    "counter_trend": false,
-   "vol": 3462.0,
-   "vol_r5": 1.02,
-   "vol_r10": 1.25,
-   "patterns": [],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 76.0,
-   "rsi12": 66.2,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 0.144,
-    "dea": 0.023,
-    "osc": 0.121,
-    "state": "紅柱放大（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 9.08,
-   "ma60": 9.3,
-   "prev_high_date": "2026-10-07",
-   "positives": [
-    "MACD 紅柱放大（零軸上）"
-   ],
-   "warnings": [
-    "RSI 過熱"
-   ],
-   "red_warnings": [],
-   "yellow_warnings": [
-    "RSI 過熱"
-   ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "00965",
-   "name": "元大航太防衛科技",
-   "market": "上市",
-   "group": "黃色留意",
-   "state": "即將挑戰",
-   "close": 24.63,
-   "chg": 1.03,
-   "high60_prev": 25.7,
-   "dist": 4.16,
-   "score": 32,
-   "score_breakdown": {
-    "距前高": 4.2,
-    "量能": 7.1,
-    "法人": 10,
-    "趨勢型態": 10,
-    "RSI健康": 5.1,
-    "警訊扣分": -4
-   },
-   "missing": [
-    "距前高超過 3%",
-    "量比未達 1",
-    "好訊號不足 3 個",
-    "RSI 過熱",
-    "有黃色留意"
-   ],
-   "counter_trend": false,
-   "vol": 807.0,
-   "vol_r5": 0.71,
-   "vol_r10": 0.72,
+   "vol": 3276.0,
+   "vol_r5": 0.37,
+   "vol_r10": 0.37,
    "patterns": [
-    "底部墊高"
+    "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 78.2,
-   "rsi12": 67.3,
+   "foreign": 0,
+   "trust": 0,
+   "insti3": 1820,
+   "rsi6": 68.2,
+   "rsi12": 57.3,
    "rsi_cross": "走平向上",
    "macd": {
-    "dif": 0.356,
-    "dea": 0.153,
-    "osc": 0.203,
-    "state": "紅柱放大（零軸上）"
+    "dif": -0.034,
+    "dea": -0.067,
+    "osc": 0.034,
+    "state": "紅柱放大"
    },
    "divergence": [],
-   "ma20": 23.33,
-   "ma60": 23.51,
-   "prev_high_date": "2026-10-05",
+   "ma20": 9.75,
+   "ma60": 9.93,
+   "prev_high_date": "2026-11-05",
    "positives": [
-    "MACD 紅柱放大（零軸上）",
+    "RSI 走平向上",
+    "MACD 紅柱放大",
     "型態佳"
    ],
-   "warnings": [
-    "RSI 過熱"
-   ],
+   "warnings": [],
    "red_warnings": [],
-   "yellow_warnings": [
-    "RSI 過熱"
-   ],
+   "yellow_warnings": [],
    "news": [],
    "cat": "海外"
   },
@@ -433,63 +494,6 @@
    "divergence": [],
    "ma20": 11.09,
    "ma60": 11.33,
-   "prev_high_date": "2026-11-05",
-   "positives": [
-    "RSI 走平向上",
-    "MACD 紅柱放大",
-    "型態佳"
-   ],
-   "warnings": [],
-   "red_warnings": [],
-   "yellow_warnings": [],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "009826",
-   "name": "貝萊德世界股票",
-   "market": "上市",
-   "group": "待觀察",
-   "state": "即將挑戰",
-   "close": 9.89,
-   "chg": 0.92,
-   "high60_prev": 10.22,
-   "dist": 3.23,
-   "score": 46,
-   "score_breakdown": {
-    "距前高": 8.9,
-    "量能": 3.7,
-    "法人": 10,
-    "趨勢型態": 15,
-    "RSI健康": 8.6,
-    "警訊扣分": 0
-   },
-   "missing": [
-    "距前高超過 3%",
-    "量比未達 1"
-   ],
-   "counter_trend": false,
-   "vol": 3276.0,
-   "vol_r5": 0.37,
-   "vol_r10": 0.37,
-   "patterns": [
-    "平台整理"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 68.2,
-   "rsi12": 57.3,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": -0.034,
-    "dea": -0.067,
-    "osc": 0.034,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 9.75,
-   "ma60": 9.93,
    "prev_high_date": "2026-11-05",
    "positives": [
     "RSI 走平向上",
