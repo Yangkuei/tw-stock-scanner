@@ -1,9 +1,7 @@
 {
  "date": "2026-12-24",
- "run_at": "2026-12-24T17:11:06+08:00",
- "warnings": [
-  "部分問題股／重大訊息來源抓不到：https://www.tpex.org.tw/openapi/v1/tpex_trading_warning_information"
- ],
+ "run_at": "2026-12-25T22:51:16+08:00",
+ "warnings": [],
  "market": {
   "up": 1131,
   "down": 632,
@@ -795,7 +793,7 @@
    "score_breakdown": {
     "距前高": 25,
     "量能": 9.6,
-    "法人": 19.9,
+    "法人": 20.0,
     "趨勢型態": 15,
     "RSI健康": 0,
     "警訊扣分": -16
@@ -813,8 +811,8 @@
     "底部墊高"
    ],
    "foreign": -951,
-   "trust": 3930,
-   "insti3": 8254,
+   "trust": 4031,
+   "insti3": 8355,
    "rsi6": 95.0,
    "rsi12": 87.1,
    "rsi_cross": "走平向上",
@@ -1809,7 +1807,7 @@
    "score_breakdown": {
     "距前高": 18.3,
     "量能": 3.3,
-    "法人": 14.0,
+    "法人": 14.7,
     "趨勢型態": 5,
     "RSI健康": 0,
     "警訊扣分": -16
@@ -1828,8 +1826,8 @@
     "底部墊高"
    ],
    "foreign": 130,
-   "trust": 0,
-   "insti3": 573,
+   "trust": 97,
+   "insti3": 670,
    "rsi6": 87.4,
    "rsi12": 77.4,
    "rsi_cross": "走平向上",
@@ -2619,7 +2617,7 @@
    "score_breakdown": {
     "距前高": 11.7,
     "量能": 2.4,
-    "法人": 14.6,
+    "法人": 13.9,
     "趨勢型態": 15,
     "RSI健康": 8.8,
     "警訊扣分": -8
@@ -2636,8 +2634,8 @@
     "底部墊高"
    ],
    "foreign": -82,
-   "trust": 175,
-   "insti3": 251,
+   "trust": 135,
+   "insti3": 211,
    "rsi6": 63.1,
    "rsi12": 67.8,
    "rsi_cross": "正交叉",
@@ -2985,6 +2983,66 @@
    "news": []
   },
   {
+   "code": "2379",
+   "name": "瑞昱",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 830.0,
+   "chg": -3.04,
+   "high60_prev": 867.0,
+   "dist": 4.27,
+   "score": 34,
+   "score_breakdown": {
+    "距前高": 3.7,
+    "量能": 6.6,
+    "法人": 15.7,
+    "趨勢型態": 5,
+    "RSI健康": 7.3,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "量比未達 1",
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 7325.0,
+   "vol_r5": 0.66,
+   "vol_r10": 0.92,
+   "patterns": [],
+   "foreign": 2059,
+   "trust": -1655,
+   "insti3": 4194,
+   "rsi6": 72.1,
+   "rsi12": 65.6,
+   "rsi_cross": null,
+   "macd": {
+    "dif": 20.944,
+    "dea": -0.127,
+    "osc": 21.071,
+    "state": "紅柱放大"
+   },
+   "divergence": [],
+   "ma20": 723.3,
+   "ma60": 740.65,
+   "prev_high_date": "2026-12-23",
+   "positives": [
+    "法人買超",
+    "MACD 紅柱放大"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
+   "news": []
+  },
+  {
    "code": "3227",
    "name": "原相",
    "market": "上櫃",
@@ -3038,67 +3096,6 @@
    ],
    "red_warnings": [],
    "yellow_warnings": [
-    "外資＋投信賣超"
-   ],
-   "news": []
-  },
-  {
-   "code": "2379",
-   "name": "瑞昱",
-   "market": "上市",
-   "group": "黃色留意",
-   "state": "即將挑戰",
-   "close": 830.0,
-   "chg": -3.04,
-   "high60_prev": 867.0,
-   "dist": 4.27,
-   "score": 30,
-   "score_breakdown": {
-    "距前高": 3.7,
-    "量能": 6.6,
-    "法人": 15.0,
-    "趨勢型態": 5,
-    "RSI健康": 7.3,
-    "警訊扣分": -8
-   },
-   "missing": [
-    "距前高超過 3%",
-    "量比未達 1",
-    "好訊號不足 3 個",
-    "RSI 過熱",
-    "有黃色留意"
-   ],
-   "counter_trend": false,
-   "vol": 7325.0,
-   "vol_r5": 0.66,
-   "vol_r10": 0.92,
-   "patterns": [],
-   "foreign": 2059,
-   "trust": -2162,
-   "insti3": 3687,
-   "rsi6": 72.1,
-   "rsi12": 65.6,
-   "rsi_cross": null,
-   "macd": {
-    "dif": 20.944,
-    "dea": -0.127,
-    "osc": 21.071,
-    "state": "紅柱放大"
-   },
-   "divergence": [],
-   "ma20": 723.3,
-   "ma60": 740.65,
-   "prev_high_date": "2026-12-23",
-   "positives": [
-    "MACD 紅柱放大"
-   ],
-   "warnings": [
-    "RSI 過熱",
-    "外資＋投信賣超"
-   ],
-   "red_warnings": [],
-   "yellow_warnings": [
-    "RSI 過熱",
     "外資＋投信賣超"
    ],
    "news": []
