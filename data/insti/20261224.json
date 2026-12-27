@@ -2821,15 +2821,15 @@
    "trust": 0,
    "dealer": 0
   },
-  "4582": {
-   "foreign": 7,
-   "trust": 0,
-   "dealer": -2
-  },
   "2380": {
    "foreign": 4,
    "trust": 0,
    "dealer": 1
+  },
+  "4582": {
+   "foreign": 7,
+   "trust": 0,
+   "dealer": -2
   },
   "2415": {
    "foreign": 5,
@@ -3041,15 +3041,15 @@
    "trust": 0,
    "dealer": 0
   },
-  "6958": {
-   "foreign": 1,
-   "trust": 0,
-   "dealer": 2
-  },
   "9943": {
    "foreign": 4,
    "trust": 0,
    "dealer": -1
+  },
+  "6958": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": 2
   },
   "2354": {
    "foreign": 3,
@@ -3211,17 +3211,17 @@
    "trust": 0,
    "dealer": -9
   },
+  "6807": {
+   "foreign": 2,
+   "trust": 0,
+   "dealer": 0
+  },
   "2514": {
    "foreign": 2,
    "trust": 0,
    "dealer": 0
   },
   "2017": {
-   "foreign": 2,
-   "trust": 0,
-   "dealer": 0
-  },
-  "6807": {
    "foreign": 2,
    "trust": 0,
    "dealer": 0
@@ -3726,15 +3726,15 @@
    "trust": 0,
    "dealer": -1
   },
-  "2438": {
-   "foreign": 1,
-   "trust": 0,
-   "dealer": -2
-  },
   "6272": {
    "foreign": -3,
    "trust": 0,
    "dealer": 2
+  },
+  "2438": {
+   "foreign": 1,
+   "trust": 0,
+   "dealer": -2
   },
   "3018": {
    "foreign": -1,
