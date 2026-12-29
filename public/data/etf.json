@@ -26,18 +26,17 @@
    "chg": 1.52,
    "high60_prev": 76.9,
    "dist": -0.13,
-   "score": 42,
+   "score": 48,
    "score_breakdown": {
     "距前高": 25,
     "量能": 5.6,
-    "法人": 10,
+    "法人": 15.3,
     "趨勢型態": 10,
     "RSI健康": 3.7,
     "警訊扣分": -12
    },
    "missing": [
     "量比未達 1",
-    "好訊號不足 3 個",
     "RSI 過熱",
     "有紅色警報"
    ],
@@ -48,9 +47,9 @@
    "patterns": [
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 701,
+   "trust": 0,
+   "insti3": 1134,
    "rsi6": 82.3,
    "rsi12": 74.9,
    "rsi_cross": "走平向上",
@@ -65,6 +64,7 @@
    "ma60": 63.19,
    "prev_high_date": "2026-12-21",
    "positives": [
+    "法人買超",
     "型態佳",
     "站上月季線"
    ],
@@ -91,11 +91,11 @@
    "chg": 0.7,
    "high60_prev": 15.76,
    "dist": -0.51,
-   "score": 63,
+   "score": 69,
    "score_breakdown": {
     "距前高": 25,
     "量能": 12.4,
-    "法人": 10,
+    "法人": 15.7,
     "趨勢型態": 15,
     "RSI健康": 4.6,
     "警訊扣分": -4
@@ -112,9 +112,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 806,
+   "trust": 0,
+   "insti3": 3040,
    "rsi6": 79.8,
    "rsi12": 68.7,
    "rsi_cross": "走平向上",
@@ -129,6 +129,7 @@
    "ma60": 15.23,
    "prev_high_date": "2026-12-28",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
     "站上月季線"
@@ -206,6 +207,68 @@
    "cat": "海外"
   },
   {
+   "code": "009819",
+   "name": "中信數據及電力",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 9.83,
+   "chg": 1.24,
+   "high60_prev": 10.17,
+   "dist": 3.34,
+   "score": 46,
+   "score_breakdown": {
+    "距前高": 8.3,
+    "量能": 10.6,
+    "法人": 20,
+    "趨勢型態": 5,
+    "RSI健康": 6.3,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "距前高超過 3%",
+    "好訊號不足 3 個",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 3077.0,
+   "vol_r5": 1.06,
+   "vol_r10": 1.06,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": 1955,
+   "trust": 0,
+   "insti3": 4212,
+   "rsi6": 74.9,
+   "rsi12": 66.4,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 0.186,
+    "dea": 0.078,
+    "osc": 0.108,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 9.17,
+   "ma60": 9.31,
+   "prev_high_date": "2026-10-07",
+   "positives": [
+    "法人買超",
+    "型態佳"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
    "code": "00646",
    "name": "元大S&P500",
    "market": "上市",
@@ -219,7 +282,7 @@
    "score_breakdown": {
     "距前高": 9.9,
     "量能": 8.3,
-    "法人": 10,
+    "法人": 10.1,
     "趨勢型態": 10,
     "RSI健康": 7.4,
     "警訊扣分": -4
@@ -227,7 +290,6 @@
    "missing": [
     "距前高超過 3%",
     "量比未達 1",
-    "好訊號不足 3 個",
     "RSI 過熱",
     "有黃色留意"
    ],
@@ -238,9 +300,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -11,
+   "trust": 120,
+   "insti3": 19,
    "rsi6": 71.8,
    "rsi12": 60.2,
    "rsi_cross": "走平向上",
@@ -255,6 +317,7 @@
    "ma60": 76.9,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大",
     "型態佳"
    ],
@@ -282,7 +345,7 @@
    "score_breakdown": {
     "距前高": 10.3,
     "量能": 6.1,
-    "法人": 10,
+    "法人": 10.0,
     "趨勢型態": 10,
     "RSI健康": 7.7,
     "警訊扣分": -8
@@ -300,9 +363,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 1,
+   "trust": 0,
+   "insti3": 4,
    "rsi6": 70.8,
    "rsi12": 58.9,
    "rsi_cross": "走平向上",
@@ -329,67 +392,6 @@
    "red_warnings": [],
    "yellow_warnings": [
     "MACD頂背離",
-    "RSI 過熱"
-   ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
-   "code": "009819",
-   "name": "中信數據及電力",
-   "market": "上市",
-   "group": "黃色留意",
-   "state": "即將挑戰",
-   "close": 9.83,
-   "chg": 1.24,
-   "high60_prev": 10.17,
-   "dist": 3.34,
-   "score": 36,
-   "score_breakdown": {
-    "距前高": 8.3,
-    "量能": 10.6,
-    "法人": 10,
-    "趨勢型態": 5,
-    "RSI健康": 6.3,
-    "警訊扣分": -4
-   },
-   "missing": [
-    "距前高超過 3%",
-    "好訊號不足 3 個",
-    "RSI 過熱",
-    "有黃色留意"
-   ],
-   "counter_trend": false,
-   "vol": 3077.0,
-   "vol_r5": 1.06,
-   "vol_r10": 1.06,
-   "patterns": [
-    "底部墊高"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 74.9,
-   "rsi12": 66.4,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 0.186,
-    "dea": 0.078,
-    "osc": 0.108,
-    "state": "紅柱縮小（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 9.17,
-   "ma60": 9.31,
-   "prev_high_date": "2026-10-07",
-   "positives": [
-    "型態佳"
-   ],
-   "warnings": [
-    "RSI 過熱"
-   ],
-   "red_warnings": [],
-   "yellow_warnings": [
     "RSI 過熱"
    ],
    "news": [],
