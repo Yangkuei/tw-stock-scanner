@@ -26,14 +26,14 @@
    "chg": 6.1,
    "high60_prev": 79.8,
    "dist": -4.64,
-   "score": 62,
+   "score": 58,
    "score_breakdown": {
     "距前高": 25,
     "量能": 20,
-    "法人": 10,
+    "法人": 10.0,
     "趨勢型態": 15,
     "RSI健康": 0,
-    "警訊扣分": -8
+    "警訊扣分": -12
    },
    "missing": [
     "RSI 過熱",
@@ -47,9 +47,9 @@
     "長紅突破",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -509,
+   "trust": 120,
+   "insti3": 19,
    "rsi6": 92.3,
    "rsi12": 83.1,
    "rsi_cross": "走平向上",
@@ -70,12 +70,15 @@
     "站上月季線"
    ],
    "warnings": [
-    "RSI 過熱"
+    "RSI 過熱",
+    "外資＋投信賣超"
    ],
    "red_warnings": [
     "RSI 過熱"
    ],
-   "yellow_warnings": [],
+   "yellow_warnings": [
+    "外資＋投信賣超"
+   ],
    "news": [],
    "cat": "海外"
   },
@@ -89,11 +92,11 @@
    "chg": 0.37,
    "high60_prev": 16.1,
    "dist": -0.12,
-   "score": 44,
+   "score": 54,
    "score_breakdown": {
     "距前高": 25,
     "量能": 9.5,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 15,
     "RSI健康": 0,
     "警訊扣分": -16
@@ -111,9 +114,9 @@
     "平台整理",
     "底部墊高"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 2723,
+   "trust": 0,
+   "insti3": 7998,
    "rsi6": 87.1,
    "rsi12": 74.9,
    "rsi_cross": "走平向上",
@@ -128,6 +131,7 @@
    "ma60": 15.27,
    "prev_high_date": "2026-12-30",
    "positives": [
+    "法人買超",
     "MACD 紅柱放大（零軸上）",
     "型態佳",
     "站上月季線"
@@ -145,89 +149,28 @@
    "cat": "海外"
   },
   {
-   "code": "00965",
-   "name": "元大航太防衛科技",
-   "market": "上市",
-   "group": "黃色留意",
-   "state": "即將挑戰",
-   "close": 24.98,
-   "chg": 0.0,
-   "high60_prev": 25.7,
-   "dist": 2.8,
-   "score": 36,
-   "score_breakdown": {
-    "距前高": 11.0,
-    "量能": 4.8,
-    "法人": 10,
-    "趨勢型態": 10,
-    "RSI健康": 3.9,
-    "警訊扣分": -4
-   },
-   "missing": [
-    "量比未達 1",
-    "好訊號不足 3 個",
-    "RSI 過熱",
-    "有黃色留意"
-   ],
-   "counter_trend": false,
-   "vol": 503.0,
-   "vol_r5": 0.48,
-   "vol_r10": 0.43,
-   "patterns": [
-    "底部墊高"
-   ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
-   "rsi6": 81.6,
-   "rsi12": 70.1,
-   "rsi_cross": "走平向上",
-   "macd": {
-    "dif": 0.534,
-    "dea": 0.351,
-    "osc": 0.184,
-    "state": "紅柱縮小（零軸上）"
-   },
-   "divergence": [],
-   "ma20": 23.78,
-   "ma60": 23.48,
-   "prev_high_date": "2026-10-05",
-   "positives": [
-    "型態佳",
-    "站上月季線"
-   ],
-   "warnings": [
-    "RSI 過熱"
-   ],
-   "red_warnings": [],
-   "yellow_warnings": [
-    "RSI 過熱"
-   ],
-   "news": [],
-   "cat": "海外"
-  },
-  {
    "code": "009826",
    "name": "貝萊德世界股票",
    "market": "上市",
-   "group": "待觀察",
+   "group": "黃色留意",
    "state": "即將挑戰",
    "close": 9.86,
    "chg": -0.6,
    "high60_prev": 10.22,
    "dist": 3.52,
-   "score": 46,
+   "score": 47,
    "score_breakdown": {
     "距前高": 7.4,
     "量能": 10.7,
-    "法人": 10,
+    "法人": 15.8,
     "趨勢型態": 5,
     "RSI健康": 12.4,
-    "警訊扣分": 0
+    "警訊扣分": -4
    },
    "missing": [
     "距前高超過 3%",
-    "好訊號不足 3 個"
+    "好訊號不足 3 個",
+    "有黃色留意"
    ],
    "counter_trend": false,
    "vol": 5884.0,
@@ -236,9 +179,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -32,
+   "trust": 0,
+   "insti3": 3440,
    "rsi6": 57.4,
    "rsi12": 54.2,
    "rsi_cross": null,
@@ -255,9 +198,75 @@
    "positives": [
     "型態佳"
    ],
-   "warnings": [],
+   "warnings": [
+    "外資＋投信賣超"
+   ],
    "red_warnings": [],
-   "yellow_warnings": [],
+   "yellow_warnings": [
+    "外資＋投信賣超"
+   ],
+   "news": [],
+   "cat": "海外"
+  },
+  {
+   "code": "00965",
+   "name": "元大航太防衛科技",
+   "market": "上市",
+   "group": "黃色留意",
+   "state": "即將挑戰",
+   "close": 24.98,
+   "chg": 0.0,
+   "high60_prev": 25.7,
+   "dist": 2.8,
+   "score": 46,
+   "score_breakdown": {
+    "距前高": 11.0,
+    "量能": 4.8,
+    "法人": 20,
+    "趨勢型態": 10,
+    "RSI健康": 3.9,
+    "警訊扣分": -4
+   },
+   "missing": [
+    "量比未達 1",
+    "RSI 過熱",
+    "有黃色留意"
+   ],
+   "counter_trend": false,
+   "vol": 503.0,
+   "vol_r5": 0.48,
+   "vol_r10": 0.43,
+   "patterns": [
+    "底部墊高"
+   ],
+   "foreign": 359,
+   "trust": 0,
+   "insti3": 2284,
+   "rsi6": 81.6,
+   "rsi12": 70.1,
+   "rsi_cross": "走平向上",
+   "macd": {
+    "dif": 0.534,
+    "dea": 0.351,
+    "osc": 0.184,
+    "state": "紅柱縮小（零軸上）"
+   },
+   "divergence": [],
+   "ma20": 23.78,
+   "ma60": 23.48,
+   "prev_high_date": "2026-10-05",
+   "positives": [
+    "法人買超",
+    "型態佳",
+    "站上月季線"
+   ],
+   "warnings": [
+    "RSI 過熱"
+   ],
+   "red_warnings": [],
+   "yellow_warnings": [
+    "RSI 過熱"
+   ],
    "news": [],
    "cat": "海外"
   },
@@ -271,11 +280,11 @@
    "chg": -0.97,
    "high60_prev": 79.7,
    "dist": 4.2,
-   "score": 46,
+   "score": 51,
    "score_breakdown": {
     "距前高": 4.0,
     "量能": 13.5,
-    "法人": 10,
+    "法人": 14.8,
     "趨勢型態": 5,
     "RSI健康": 14.0,
     "警訊扣分": 0
@@ -291,9 +300,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": -7,
+   "trust": 340,
+   "insti3": 916,
    "rsi6": 52.2,
    "rsi12": 52.8,
    "rsi_cross": null,
@@ -308,6 +317,7 @@
    "ma60": 76.88,
    "prev_high_date": "2026-11-05",
    "positives": [
+    "法人買超",
     "型態佳"
    ],
    "warnings": [],
@@ -326,11 +336,11 @@
    "chg": -0.86,
    "high60_prev": 10.81,
    "dist": 4.44,
-   "score": 41,
+   "score": 51,
    "score_breakdown": {
     "距前高": 2.8,
     "量能": 10.0,
-    "法人": 10,
+    "法人": 20,
     "趨勢型態": 5,
     "RSI健康": 13.6,
     "警訊扣分": 0
@@ -346,9 +356,9 @@
    "patterns": [
     "平台整理"
    ],
-   "foreign": null,
-   "trust": null,
-   "insti3": null,
+   "foreign": 542,
+   "trust": 0,
+   "insti3": 2303,
    "rsi6": 54.0,
    "rsi12": 53.5,
    "rsi_cross": null,
@@ -363,6 +373,7 @@
    "ma60": 10.41,
    "prev_high_date": "2026-10-21",
    "positives": [
+    "法人買超",
     "型態佳"
    ],
    "warnings": [],
